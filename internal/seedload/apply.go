@@ -88,6 +88,8 @@ type run struct {
 	opt    Options
 	rep    *Report
 	ids    []string // question ids touched, for cache invalidation
+
+	publishedBefore int // published worlds before a real run: an admin may have closed some, the seed must not be blamed for that
 }
 
 func (r *run) note(kind, id, what string, counts *Counts) {
@@ -146,6 +148,7 @@ func Apply(ctx context.Context, repo *contentdb.Repo, assets *assetstore.Store, 
 		return rep, nil
 	}
 
+	_ = repo.DB.R.QueryRowContext(ctx, `SELECT COUNT(*) FROM worlds WHERE status = 'published'`).Scan(&r.publishedBefore)
 	if opt.Backup != nil {
 		path, err := opt.Backup(ctx)
 		if err != nil {
@@ -396,8 +399,8 @@ func (r *run) postChecks(ctx context.Context) error {
 				want++
 			}
 		}
-		if n < want {
-			return fmt.Errorf("expected at least %d published worlds, found %d", want, n)
+		if n < want && n < r.publishedBefore {
+			return fmt.Errorf("expected at least %d published worlds, found %d (it was %d before the run)", want, n, r.publishedBefore)
 		}
 	}
 	if r.opt.Strict {
