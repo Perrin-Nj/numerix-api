@@ -494,9 +494,20 @@ func paramsHash(skill, statement string) string {
 // (Postgres would use FOR UPDATE SKIP LOCKED here).
 func (s *Server) pickQuestion(ctx context.Context, tx *sql.Tx, sessionID, childID, world, skill string, grade int, avoidShape string) (id, shape string, err error) {
 	now := plTS(s.game().now())
-	id, shape, curated, err := s.pickCurated(ctx, tx, childID, world, skill, grade, avoidShape)
-	if err != nil {
-		return "", "", err
+	var curated bool
+	if sceneOnlyWorld(s.plConfig(ctx), world) { // only approved scene questions; ok is false when the world has none, then it plays as before
+		var reserved bool
+		if id, shape, reserved, curated, err = s.pickSceneOnly(ctx, tx, sessionID, childID, world, skill, grade, avoidShape); err != nil {
+			return "", "", err
+		}
+		if reserved {
+			return id, shape, nil
+		}
+	}
+	if !curated {
+		if id, shape, curated, err = s.pickCurated(ctx, tx, childID, world, skill, grade, avoidShape); err != nil {
+			return "", "", err
+		}
 	}
 	if !curated {
 		var reserved bool
