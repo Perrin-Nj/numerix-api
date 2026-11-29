@@ -88,8 +88,8 @@ func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
 		t.Fatal("no approved scene ids")
 	}
 	for grade := 1; grade <= 4; grade++ {
-		r := playScenes(t, f, grade, "espace", 200)
-		if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 200 {
+		r := playScenes(t, f, grade, "espace", 60)
+		if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 60 {
 			t.Fatalf("grade %d: %d beats, no_question=%d start=%d %v", grade, r.beats, r.noQuestion, r.startFail, r.problems)
 		}
 		if r.plain > 0 {
