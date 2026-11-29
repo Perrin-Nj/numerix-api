@@ -215,3 +215,21 @@ func TestPublicHidesDisabledAndHiddenItems(t *testing.T) {
 		t.Fatalf("public leak or gap: %s", body)
 	}
 }
+
+func TestScenesOnlyWorlds(t *testing.T) {
+	if got := platformDefault(false).ScenesOnlyWorlds; len(got) != 1 || got[0] != "espace" {
+		t.Fatalf("default scenes_only_worlds = %v", got)
+	}
+	s, _ := newStore(t)
+	for _, body := range []string{`{"scenes_only_worlds":["atlantis"]}`, `{"scenes_only_worlds":["Espace"]}`} {
+		var ve *ValidationError
+		if _, err := s.Set(context.Background(), NSPlatform, []byte(body), "admin", nil); !errors.As(err, &ve) {
+			t.Fatalf("%s: want ValidationError, got %v", body, err)
+		}
+	}
+	for _, body := range []string{`{"scenes_only_worlds":[]}`, `{"scenes_only_worlds":["espace","nature"]}`} {
+		if _, err := s.Set(context.Background(), NSPlatform, []byte(body), "admin", nil); err != nil {
+			t.Fatalf("%s: %v", body, err)
+		}
+	}
+}
