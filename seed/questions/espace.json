@@ -2976,8 +2976,8 @@
     "en": "Match each length of time to the right number of minutes."
    },
    "hint": {
-    "fr": "Une heure a soixante minutes.",
-    "en": "One hour has sixty minutes."
+    "fr": "Relie une durée à la fois. Commence par celle que tu connais le mieux.",
+    "en": "Match one at a time. Start with the one you know best."
    },
    "explain": {
     "fr": "Une demi-heure vaut 30 minutes. Une heure vaut 60. Un quart d’heure vaut 15. Deux heures valent 120.",
@@ -3485,8 +3485,8 @@
     "en": "The robot is at the bottom left. Columns go left to right and rows go top to bottom."
    },
    "prompt": {
-    "fr": "Zoé dit qu’il est en haut à droite. A-t-elle raison ?",
-    "en": "Zoe says it is at the top right. Is she right?"
+    "fr": "Zoé dit que le robot est en haut à droite. A-t-elle raison ?",
+    "en": "Zoe says the robot is at the top right. Is she right?"
    },
    "visual": {
     "kind": "grid",
@@ -5485,8 +5485,8 @@
     "en": "Match each wing to the right number of panels."
    },
    "hint": {
-    "fr": "Cherche une astuce. Pense à 5 fois, puis une rangée de plus.",
-    "en": "Look for a trick. Think 5 times, then one more row."
+    "fr": "Calcule chaque aile à part. Coupe en deux : 5 rangées, puis les rangées qui restent.",
+    "en": "Work out each wing alone. Split it: 5 rows, then the rows left."
    },
    "explain": {
     "fr": "6 fois 8 font 48. 7 fois 7 font 49. 9 fois 6 font 54. 8 fois 4 font 32.",
@@ -5856,8 +5856,8 @@
      "value": 800,
      "misconception": "mis_estimate_rounding",
      "feedback": {
-      "fr": "48 est plus près de 0 que de 100.",
-      "en": "48 is closer to 0 than to 100."
+      "fr": "748 est plus près de 700 que de 800.",
+      "en": "748 is closer to 700 than to 800."
      }
     },
     {
@@ -10423,8 +10423,8 @@
      "value": 1400,
      "misconception": "mis_estimate_rounding",
      "feedback": {
-      "fr": "49 est plus près de 0 que de 100.",
-      "en": "49 is closer to 0 than to 100."
+      "fr": "1 349 est plus près de 1 300 que de 1 400.",
+      "en": "1,349 is closer to 1,300 than to 1,400."
      }
     },
     {
