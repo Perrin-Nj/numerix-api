@@ -217,7 +217,7 @@ func TestPublicHidesDisabledAndHiddenItems(t *testing.T) {
 }
 
 func TestScenesOnlyWorlds(t *testing.T) {
-	if got := platformDefault(false).ScenesOnlyWorlds; len(got) != 1 || got[0] != "espace" {
+	if got := platformDefault(false).ScenesOnlyWorlds; len(got) != 3 || got[0] != "espace" || got[1] != "echecs" || got[2] != "medecine" {
 		t.Fatalf("default scenes_only_worlds = %v", got)
 	}
 	s, _ := newStore(t)
