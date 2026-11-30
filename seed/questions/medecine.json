@@ -10,12 +10,12 @@
    "grade": 2,
    "difficulty": 1,
    "story": {
-    "fr": "Léa aide à la clinique des animaux.",
-    "en": "Lea helps at the animal clinic."
+    "fr": "Léa aide dans le jardin de la classe.",
+    "en": "Lea helps in the class garden."
    },
    "prompt": {
-    "fr": "Un chiot doit prendre 20 gouttes. Il en a pris 12 : combien en reste-t-il ?",
-    "en": "A puppy must take 20 drops. He took 12: how many are left?"
+    "fr": "Une plante doit recevoir 20 gouttes d’engrais. Elle en a reçu 12 : combien en reste-t-il ?",
+    "en": "A plant must get 20 drops of plant food. It got 12: how many are left?"
    },
    "math_text": "12 + ? = 20",
    "answer": {
@@ -90,12 +90,12 @@
    },
    "reaction": {
     "right": {
-     "fr": "Tu as bien compté jusqu’à 20. Il reste 8 gouttes à donner au chiot.",
-     "en": "You counted up to 20 well. The puppy still needs 8 drops."
+     "fr": "Tu as bien compté jusqu’à 20. Il reste 8 gouttes d’engrais pour la plante.",
+     "en": "You counted up to 20 well. 8 drops of plant food are left for the plant."
     },
     "wrong": {
-     "fr": "Regarde le flacon : 12 gouttes sont déjà prises. Il en faut 20.",
-     "en": "Look at the bottle: 12 drops are already taken. It needs 20."
+     "fr": "Regarde le flacon : 12 gouttes sont déjà versées. Il en faut 20.",
+     "en": "Look at the bottle: 12 drops are already poured. It needs 20."
     }
    },
    "style": "drill"
@@ -206,12 +206,12 @@
    "grade": 2,
    "difficulty": 3,
    "story": {
-    "fr": "Le chat de la clinique reçoit ses gouttes en deux fois.",
-    "en": "The clinic cat gets its drops in two turns."
+    "fr": "Le robot jouet reçoit ses gouttes d’huile en deux fois.",
+    "en": "The toy robot gets its drops of oil in two turns."
    },
    "prompt": {
     "fr": "Il doit recevoir 30 gouttes en tout. Il en a eu 14 le matin : combien de gouttes le soir ?",
-    "en": "He must get 30 drops in all. He got 14 in the morning: how many drops in the evening?"
+    "en": "It must get 30 drops in all. It got 14 in the morning: how many drops in the evening?"
    },
    "math_text": "14 + ? = 30",
    "answer": {
@@ -224,8 +224,8 @@
      "value": 44,
      "misconception": "mis_add_instead_of_subtract",
      "feedback": {
-      "fr": "Tu as additionné. Le chat en reçoit 30 en tout, pas plus.",
-      "en": "You added. The cat gets 30 in all, not more."
+      "fr": "Tu as additionné. Le robot en reçoit 30 en tout, pas plus.",
+      "en": "You added. The robot gets 30 in all, not more."
      }
     },
     {
@@ -286,8 +286,8 @@
    },
    "reaction": {
     "right": {
-     "fr": "14 le matin, 16 le soir : le chat a ses 30 gouttes.",
-     "en": "14 in the morning, 16 in the evening: the cat gets its 30 drops."
+     "fr": "14 le matin, 16 le soir : le robot a ses 30 gouttes d’huile.",
+     "en": "14 and 16 make 30. The robot gets its 30 drops of oil."
     },
     "wrong": {
      "fr": "Cherche ce qui manque à 14 pour arriver à 30.",
@@ -304,12 +304,12 @@
    "grade": 2,
    "difficulty": 2,
    "story": {
-    "fr": "Léa remplit la fiche du chiot.",
-    "en": "Lea fills in the puppy’s card."
+    "fr": "Léa remplit la fiche de la plante.",
+    "en": "Lea fills in the plant’s card."
    },
    "prompt": {
-    "fr": "Le chiot doit recevoir 40 gouttes et en a eu 25. Combien de gouttes manquent-elles ?",
-    "en": "The puppy must get 40 drops and had 25. How many drops are missing?"
+    "fr": "La plante doit recevoir 40 gouttes d’engrais et en a eu 25. Combien de gouttes manquent-elles ?",
+    "en": "The plant must get 40 drops of plant food and had 25. How many drops are missing?"
    },
    "choices": [
     {
@@ -399,12 +399,12 @@
    },
    "reaction": {
     "right": {
-     "fr": "Il manque 15 gouttes pour arriver à 40. La fiche du chiot est juste !",
-     "en": "15 drops are missing to reach 40. The puppy’s chart is right!"
+     "fr": "Il manque 15 gouttes pour arriver à 40. La fiche de la plante est juste !",
+     "en": "15 drops are missing to reach 40. The plant’s card is right!"
     },
     "wrong": {
-     "fr": "Le chiot a eu 25 gouttes. Compte combien il en faut de plus pour arriver à 40.",
-     "en": "The puppy had 25 drops. Count how many more it takes to reach 40."
+     "fr": "La plante a eu 25 gouttes. Compte combien il en faut de plus pour arriver à 40.",
+     "en": "The plant had 25 drops. Count how many more it takes to reach 40."
     }
    },
    "style": "drill"
@@ -417,12 +417,12 @@
    "grade": 2,
    "difficulty": 3,
    "story": {
-    "fr": "Noah vérifie une dose complète.",
-    "en": "Noah checks a full dose."
+    "fr": "Noah vérifie l’engrais d’une plante.",
+    "en": "Noah checks the plant food of a plant."
    },
    "prompt": {
-    "fr": "La dose complète est de 50 gouttes et elle en a reçu 28. Combien lui en faut-il encore ?",
-    "en": "The full dose is 50 drops and she has had 28. How many more does she need?"
+    "fr": "La plante doit recevoir 50 gouttes d’engrais en tout et en a reçu 28. Combien lui en faut-il encore ?",
+    "en": "The plant needs 50 drops of plant food and had 28. How many more?"
    },
    "choices": [
     {
@@ -513,12 +513,12 @@
    },
    "reaction": {
     "right": {
-     "fr": "22 gouttes manquent pour faire les 50 de la dose complète.",
-     "en": "22 drops are missing to make the full dose of 50."
+     "fr": "22 gouttes manquent pour faire les 50 gouttes d’engrais.",
+     "en": "22 drops are missing to make the 50 drops of plant food."
     },
     "wrong": {
-     "fr": "Elle a reçu 28 gouttes. Cherche ce qui manque pour arriver à 50.",
-     "en": "She got 28 drops. Find what is missing to reach 50."
+     "fr": "La plante a reçu 28 gouttes. Cherche ce qui manque pour arriver à 50.",
+     "en": "The plant got 28 drops. Find what is missing to reach 50."
     }
    },
    "style": "drill"
@@ -628,12 +628,12 @@
    "grade": 2,
    "difficulty": 4,
    "story": {
-    "fr": "Léa soigne un lapin enrhumé pendant trois jours.",
-    "en": "Lea cares for a rabbit with a cold for three days."
+    "fr": "Léa arrose un petit cactus avec son arrosoir pendant trois jours.",
+    "en": "Lea waters a small cactus with her watering can for three days."
    },
    "prompt": {
-    "fr": "Sur 70 gouttes, Léa en donne 30, puis 25. Combien de gouttes reste-t-il ?",
-    "en": "Out of 70 drops, Lea gives 30, then 25. How many drops are left?"
+    "fr": "Sur 70 gouttes d’engrais, Léa en verse 30, puis 25. Combien de gouttes reste-t-il ?",
+    "en": "Out of 70 drops of plant food, Lea pours 30, then 25. How many drops are left?"
    },
    "answer": {
     "kind": "numeric",
@@ -653,8 +653,8 @@
      "value": 125,
      "misconception": "mis_add_instead_of_subtract",
      "feedback": {
-      "fr": "Les gouttes données quittent le flacon. On les enlève, on ne les ajoute pas.",
-      "en": "The drops given leave the bottle. We take them away, not add them."
+      "fr": "Les gouttes versées quittent le flacon. On les enlève, on ne les ajoute pas.",
+      "en": "The drops poured leave the bottle. We take them away, not add them."
      }
     }
    ],
@@ -711,12 +711,12 @@
    },
    "reaction": {
     "right": {
-     "fr": "70 moins 30, puis moins 25 : il reste 15 gouttes pour le lapin.",
-     "en": "70 minus 30, then minus 25: 15 drops are left for the rabbit."
+     "fr": "70 moins 30, puis moins 25 : il reste 15 gouttes pour le cactus.",
+     "en": "70 minus 30, then minus 25: 15 drops are left for the cactus."
     },
     "wrong": {
-     "fr": "Il y en avait 70. Léa en donne 30, puis 25. Qu’est-ce qui reste ?",
-     "en": "There were 70. Léa gives 30, then 25. What is left?"
+     "fr": "Il y en avait 70. Léa en verse 30, puis 25. Qu’est-ce qui reste ?",
+     "en": "There were 70. Lea pours 30, then 25. What is left?"
     }
    },
    "style": "context"
@@ -729,8 +729,8 @@
    "grade": 2,
    "difficulty": 2,
    "story": {
-    "fr": "Le chat a reçu 24 gouttes sur 30.",
-    "en": "The cat has had 24 drops out of 30."
+    "fr": "La plante a reçu 24 gouttes d’engrais sur 30.",
+    "en": "The plant has had 24 drops of plant food out of 30."
    },
    "prompt": {
     "fr": "Noah dit qu’il en manque 6. A-t-il raison ?",
@@ -807,8 +807,8 @@
    "grade": 2,
    "difficulty": 3,
    "story": {
-    "fr": "Trois chiots prennent chacun des gouttes d’un flacon plein de 30.",
-    "en": "Three puppies each take drops from a full bottle of 30."
+    "fr": "Trois plantes ont chacune un flacon d’engrais de 30 gouttes. Chaque plante en reçoit un peu.",
+    "en": "Three plants each have a bottle of plant food with 30 drops. Each plant gets some."
    },
    "prompt": {
     "fr": "Combien en reste-t-il dans chaque flacon ? Range les restes du plus petit au plus grand.",
@@ -851,8 +851,8 @@
     "misconception": "mis_order_reversed"
    },
    "hint": {
-    "fr": "Plus on en donne, moins il en reste.",
-    "en": "The more we give, the fewer are left."
+    "fr": "Plus on en verse, moins il en reste.",
+    "en": "The more we pour, the fewer are left."
    },
    "explain": {
     "fr": "Il reste 5, 18 et 22 gouttes. Le plus petit reste est après 25 gouttes.",
@@ -4414,8 +4414,8 @@
    "grade": 2,
    "difficulty": 2,
    "story": {
-    "fr": "Le diagramme montre les visites de la semaine.",
-    "en": "The chart shows the week’s visits."
+    "fr": "Le diagramme montre les visites de la semaine suivante.",
+    "en": "The chart shows the visits of the following week."
    },
    "prompt": {
     "fr": "Quel jour y a-t-il eu le plus de visites ?",

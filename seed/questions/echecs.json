@@ -3003,6 +3003,14 @@
             "en": "a2"
           },
           "key": "2"
+        },
+        {
+          "id": "e",
+          "text": {
+            "fr": "a4",
+            "en": "a4"
+          },
+          "key": "4"
         }
       ],
       "answer": {
@@ -3011,6 +3019,7 @@
           "b",
           "d",
           "a",
+          "e",
           "c"
         ],
         "by": "asc",
@@ -3021,8 +3030,8 @@
         "en": "The smallest number comes first."
       },
       "explain": {
-        "fr": "Dans l’ordre : a1, a2, a3 puis a5.",
-        "en": "In order: a1, a2, a3 then a5."
+        "fr": "Dans l’ordre : a1, a2, a3, a4 puis a5.",
+        "en": "In order: a1, a2, a3, a4 then a5."
       },
       "tags": [
         "path",
@@ -5073,8 +5082,8 @@
         "en": "Round 9 to 10."
       },
       "explain": {
-        "fr": "10 + 10 + 5 = 25, donc environ 25 points.",
-        "en": "10 + 10 + 5 = 25, so about 25 points."
+        "fr": "Une dame vaut environ 10 et la tour 5. 10 + 10 + 5 = 25. Le résultat est entre 21 et 25 points. Le calcul exact est 9 + 9 + 5 = 23.",
+        "en": "A queen is about 10 and the rook is 5. 10 + 10 + 5 = 25. The result is between 21 and 25 points. The exact check is 9 + 9 + 5 = 23."
       },
       "tags": [
         "pieces",
@@ -11710,8 +11719,8 @@
         "en": "Lea lines up her pieces in this order. Pawn, knight, knight, then it starts again."
       },
       "prompt": {
-        "fr": "Parmi les 9 premières pièces, combien sont des cavaliers ?",
-        "en": "Among the first 9 pieces, how many are knights?"
+        "fr": "Le dessin montre le début. Parmi les 9 premières pièces, combien sont des cavaliers ?",
+        "en": "The picture shows the start. Among the first 9 pieces, how many are knights?"
       },
       "answer": {
         "kind": "numeric",
@@ -14951,8 +14960,8 @@
         "en": "Lea lines up her pieces. She places pawn, pawn, knight, knight, knight, then the pattern starts again and again."
       },
       "prompt": {
-        "fr": "Parmi les 13 premières pièces, combien sont des cavaliers ?",
-        "en": "Among the first 13 pieces, how many are knights?"
+        "fr": "Le dessin montre le début. Parmi les 13 premières pièces, combien sont des cavaliers ?",
+        "en": "The picture shows the start. Among the first 13 pieces, how many are knights?"
       },
       "answer": {
         "kind": "numeric",
