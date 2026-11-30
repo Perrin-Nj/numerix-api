@@ -263,27 +263,31 @@ func (s *Server) pickCurated(ctx context.Context, tx *sql.Tx, childID, world, sk
 	if !found {
 		return "", "", false, nil
 	}
-	q, err := s.Content.LoadVersion(ctx, tx, best.ID, best.Version)
+	id, shape, err = s.serveBank(ctx, tx, best.ID, best.Version, skill)
+	return id, shape, err == nil, err
+}
+
+// serveBank copies one version of a bank question into `questions` (once) and returns its served id and shape.
+func (s *Server) serveBank(ctx context.Context, tx *sql.Tx, bankID string, version int, skill string) (id, shape string, err error) {
+	q, err := s.Content.LoadVersion(ctx, tx, bankID, version)
 	if err != nil {
-		return "", "", false, err
+		return "", "", err
 	}
-	p, err := curatedProblem(q, best.Version)
+	p, err := curatedProblem(q, version)
 	if err != nil {
-		return "", "", false, err
+		return "", "", err
 	}
 	raw, err := json.Marshal(p)
 	if err != nil {
-		return "", "", false, err
+		return "", "", err
 	}
-	hash := fmt.Sprintf("bank:%s:v%d", best.ID, best.Version)
+	hash := fmt.Sprintf("bank:%s:v%d", bankID, version)
 	if _, err = tx.ExecContext(ctx, `INSERT INTO questions (id, params_hash, skill_id, json, shape, bank_id, bank_version, origin) VALUES (?, ?, ?, ?, ?, ?, ?, 'curated')
-		ON CONFLICT(params_hash) DO NOTHING`, newID(), hash, skill, string(raw), q.Type, best.ID, best.Version); err != nil {
-		return "", "", false, err
+		ON CONFLICT(params_hash) DO NOTHING`, newID(), hash, skill, string(raw), q.Type, bankID, version); err != nil {
+		return "", "", err
 	}
-	if err = tx.QueryRowContext(ctx, `SELECT id, shape FROM questions WHERE params_hash = ?`, hash).Scan(&id, &shape); err != nil {
-		return "", "", false, err
-	}
-	return id, shape, true, nil
+	err = tx.QueryRowContext(ctx, `SELECT id, shape FROM questions WHERE params_hash = ?`, hash).Scan(&id, &shape)
+	return id, shape, err
 }
 
 // shuffled returns a copy of list in an order that depends only on the seed text, so a beat always shows the
