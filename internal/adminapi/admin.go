@@ -107,6 +107,7 @@ func New(d Deps) http.Handler {
 	mux.HandleFunc("GET /admin/v1/health", a.health)
 	// parents
 	mux.HandleFunc("GET /admin/v1/parents", a.listParents)
+	mux.HandleFunc("POST /admin/v1/parents/bulk-subscription", a.bulkSubscription)
 	mux.HandleFunc("GET /admin/v1/parents/{id}", a.getParent)
 	mux.HandleFunc("PATCH /admin/v1/parents/{id}", a.patchParent)
 	mux.HandleFunc("PUT /admin/v1/parents/{id}/free-access", a.putFreeAccess)
