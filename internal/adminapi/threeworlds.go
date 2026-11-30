@@ -118,42 +118,7 @@ func describe(f *freeAccess) string {
 // changeFreeAccess reads the subscription JSON of a parent, applies change and writes it back with an audit row.
 func (a *API) changeFreeAccess(w http.ResponseWriter, r *http.Request, parentID string, change func(old *freeAccess) (*freeAccess, string)) {
 	err := a.db.WithWriteTx(r.Context(), func(tx *sql.Tx) error {
-		var n int
-		if e := tx.QueryRow(`SELECT COUNT(*) FROM parents WHERE id = ?`, parentID).Scan(&n); e != nil {
-			return e
-		} else if n == 0 {
-			return httpapi.ErrNotFound
-		}
-		var subID, raw string
-		e := tx.QueryRow(`SELECT id, json FROM subscriptions WHERE parent_id = ? ORDER BY rowid DESC LIMIT 1`, parentID).Scan(&subID, &raw)
-		if errors.Is(e, sql.ErrNoRows) { // admin-created parent with no row yet: start one without trial dates
-			subID, raw = parentID+"-sub", "{}"
-			if _, e = tx.Exec(`INSERT INTO subscriptions (id, parent_id, plan_id, status) VALUES (?, ?, 'free', 'expired')`, subID, parentID); e != nil {
-				return e
-			}
-		} else if e != nil {
-			return e
-		}
-		doc := map[string]json.RawMessage{}
-		_ = json.Unmarshal([]byte(raw), &doc)
-		var old *freeAccess
-		if b, ok := doc["free_access"]; ok {
-			old = &freeAccess{}
-			if json.Unmarshal(b, old) != nil {
-				old = nil
-			}
-		}
-		next, note := change(old)
-		if next == nil {
-			delete(doc, "free_access")
-		} else {
-			doc["free_access"], _ = json.Marshal(next)
-		}
-		out, _ := json.Marshal(doc)
-		if _, e := tx.Exec(`UPDATE subscriptions SET json = ?, updated_at = ? WHERE id = ?`, string(out), a.stamp(), subID); e != nil {
-			return e
-		}
-		return a.writeAudit(tx, actor(r), "parent.free_access", "parent", parentID, note)
+		return a.applyFreeAccess(tx, actor(r), "", parentID, change)
 	})
 	if err != nil {
 		a.fail(w, r, err)
@@ -165,4 +130,48 @@ func (a *API) changeFreeAccess(w http.ResponseWriter, r *http.Request, parentID 
 		return
 	}
 	writeJSON(w, http.StatusOK, p)
+}
+
+// applyFreeAccess is the transactional part of changeFreeAccess, shared with the bulk endpoint. A non empty bulkID
+// prefixes the audit detail.
+func (a *API) applyFreeAccess(tx *sql.Tx, who, bulkID, parentID string, change func(old *freeAccess) (*freeAccess, string)) error {
+	var n int
+	if e := tx.QueryRow(`SELECT COUNT(*) FROM parents WHERE id = ?`, parentID).Scan(&n); e != nil {
+		return e
+	} else if n == 0 {
+		return httpapi.ErrNotFound
+	}
+	var subID, raw string
+	e := tx.QueryRow(`SELECT id, json FROM subscriptions WHERE parent_id = ? ORDER BY rowid DESC LIMIT 1`, parentID).Scan(&subID, &raw)
+	if errors.Is(e, sql.ErrNoRows) { // admin-created parent with no row yet: start one without trial dates
+		subID, raw = parentID+"-sub", "{}"
+		if _, e = tx.Exec(`INSERT INTO subscriptions (id, parent_id, plan_id, status) VALUES (?, ?, 'free', 'expired')`, subID, parentID); e != nil {
+			return e
+		}
+	} else if e != nil {
+		return e
+	}
+	doc := map[string]json.RawMessage{}
+	_ = json.Unmarshal([]byte(raw), &doc)
+	var old *freeAccess
+	if b, ok := doc["free_access"]; ok {
+		old = &freeAccess{}
+		if json.Unmarshal(b, old) != nil {
+			old = nil
+		}
+	}
+	next, note := change(old)
+	if next == nil {
+		delete(doc, "free_access")
+	} else {
+		doc["free_access"], _ = json.Marshal(next)
+	}
+	out, _ := json.Marshal(doc)
+	if _, e := tx.Exec(`UPDATE subscriptions SET json = ?, updated_at = ? WHERE id = ?`, string(out), a.stamp(), subID); e != nil {
+		return e
+	}
+	if bulkID != "" {
+		note = "bulk " + bulkID + ": " + note
+	}
+	return a.writeAudit(tx, who, "parent.free_access", "parent", parentID, note)
 }
