@@ -508,7 +508,7 @@
       "skill": "GEO-A01",
       "type": "numeric",
       "grade": 2,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Noah construit un petit échiquier pour s’entraîner.",
         "en": "Noah builds a small board to practise on."
@@ -882,7 +882,7 @@
       "skill": "GEO-A01",
       "type": "word",
       "grade": 2,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Léa prépare ses pions. Elle en met 3 dans la rangée 2 et 4 dans la rangée 3.",
         "en": "Lea sets up her pawns. She puts 3 on row 2 and 4 on row 3."
@@ -1037,9 +1037,9 @@
       "skill": "GEO-A01",
       "type": "word",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 1,
       "story": {
-        "fr": "L’échiquier a 8 rangées.",
+        "fr": "Le plateau a 8 rangées.",
         "en": "The board has 8 rows."
       },
       "prompt": {
@@ -1233,14 +1233,14 @@
       "skill": "GEO-A01",
       "type": "truefalse",
       "grade": 1,
-      "difficulty": 1,
+      "difficulty": 2,
       "story": {
         "fr": "Léa lit la case « colonne 3, rangée 1 ».",
         "en": "Lea reads the square “column 3, row 1”."
       },
       "prompt": {
-        "fr": "Noah dit « colonne 1, rangée 3 ». A-t-il raison ?",
-        "en": "Noah says “column 1, row 3”. Is he right?"
+        "fr": "Noah lit la même case : « colonne 1, rangée 3 ». A-t-il raison ?",
+        "en": "Noah reads the same square: \"column 1, row 3\". Is he right?"
       },
       "answer": {
         "kind": "truefalse",
@@ -1638,7 +1638,7 @@
       "skill": "GEO-A01",
       "type": "estimate",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Léa prépare un grand tapis de jeu au club.",
         "en": "Lea prepares a big play mat at the club."
@@ -1714,7 +1714,7 @@
       "skill": "GEO-A01",
       "type": "visual",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Les pions de Noah sont placés sur la grille.",
         "en": "Noah’s pawns are placed on the grid."
@@ -2076,7 +2076,7 @@
       "skill": "GEO-A02",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "La tour de Léa roule sur une rangée. Elle glisse de 4 cases, puis de 3.",
         "en": "Lea’s rook rolls along a row. It slides 4 squares, then 3 more."
@@ -2425,7 +2425,7 @@
       "skill": "GEO-A02",
       "type": "choice",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Noah déplace un pion. Il passe de la rangée 2 à la rangée 3.",
         "en": "Noah moves a pawn. It goes from row 2 to row 3."
@@ -2542,7 +2542,7 @@
       "skill": "GEO-A02",
       "type": "choice",
       "grade": 2,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Le cavalier de Léa part de b1. Il monte de 2 cases, puis va d’une case à droite.",
         "en": "Lea’s knight starts on b1. It goes up 2 squares, then 1 square to the right."
@@ -2779,14 +2779,14 @@
       "skill": "GEO-A02",
       "type": "word",
       "grade": 2,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
-        "fr": "Le pion de Léa se met en route. Il avance de 2 cases au 1er coup.",
-        "en": "Lea’s pawn sets off. It moves 2 squares on the 1st move."
+        "fr": "Le pion de Léa se met en route sur une colonne.",
+        "en": "Lea’s pawn sets off along a column."
       },
       "prompt": {
-        "fr": "Puis 1 case par coup pendant 4 coups. Combien en tout ?",
-        "en": "Then 1 square each move for 4 moves. How many in all?"
+        "fr": "Le pion avance de 2 cases, puis de 1 case pendant 4 coups. Combien de cases en tout ?",
+        "en": "The pawn moves 2 squares, then 1 square a move for 4 moves. How many squares in all?"
       },
       "answer": {
         "kind": "numeric",
@@ -2870,7 +2870,7 @@
       "skill": "GEO-A02",
       "type": "truefalse",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Noah fait monter son pion. Il dit qu’il se rapproche de la rangée 8.",
         "en": "Noah moves his pawn up. He says it gets closer to row 8."
@@ -2962,7 +2962,7 @@
       "skill": "GEO-A02",
       "type": "order",
       "grade": 2,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "La tour de Léa monte le long de la colonne a.",
         "en": "Lea’s rook goes up along column a."
@@ -3119,7 +3119,7 @@
       "skill": "GEO-A02",
       "type": "match",
       "grade": 2,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Noah décrit des déplacements à partir de b2.",
         "en": "Noah describes moves from b2."
@@ -3286,14 +3286,14 @@
       "skill": "GEO-A02",
       "type": "visual",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le fou de Léa va du départ à l’arrivée en diagonale.",
         "en": "Lea’s bishop goes from start to finish along a diagonal."
       },
       "prompt": {
-        "fr": "Combien de pas de 1 case en diagonale fait-il ?",
-        "en": "How many diagonal steps of 1 square does it make?"
+        "fr": "De combien de cases en diagonale le fou avance-t-il ?",
+        "en": "By how many squares along the diagonal does the bishop move?"
       },
       "visual": {
         "kind": "grid",
@@ -3359,8 +3359,8 @@
         }
       ],
       "hint": {
-        "fr": "Compte les sauts entre les cases, pas les cases elles-mêmes.",
-        "en": "Count the jumps between squares, not the squares themselves."
+        "fr": "Compte les sauts, pas les cases.",
+        "en": "Count the jumps, not the squares."
       },
       "explain": {
         "fr": "De la case 1 à la case 3, il y a 2 pas.",
@@ -3623,8 +3623,8 @@
         }
       ],
       "hint": {
-        "fr": "Place la dame et le pion côte à côte sur la droite numérique.",
-        "en": "Put the queen and the pawn side by side on the number line."
+        "fr": "Pars de 9 et ajoute 1.",
+        "en": "Start at 9 and add 1."
       },
       "explain": {
         "fr": "9 + 1 font 10 points.",
@@ -4474,7 +4474,7 @@
       "skill": "ARI-OPE-A04a",
       "type": "word",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Léa compare la dame et la tour. La dame vaut 9 points et la tour 5.",
         "en": "Lea compares the queen and the rook. The queen is worth 9 points and the rook 5."
@@ -4943,7 +4943,7 @@
       "skill": "ARI-OPE-A04a",
       "type": "visual",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le tableau montre les pièces prises pendant la partie.",
         "en": "The chart shows the pieces captured during the game."
@@ -5347,7 +5347,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 1,
+      "difficulty": 2,
       "story": {
         "fr": "Une rangée alterne noir et blanc. Elle a 8 cases.",
         "en": "A row alternates black and white. It has 8 squares."
@@ -5680,7 +5680,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 1,
       "story": {
         "fr": "Léa pose des pions. Elle en met 1, puis 2, puis 3, puis 4.",
         "en": "Lea lays down pawns. She puts 1, then 2, then 3, then 4."
@@ -5792,14 +5792,14 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
-        "fr": "Noah enfile 8 pions en collier. Un motif de 2 pions se répète.",
-        "en": "Noah threads 8 pawns into a necklace. A 2-pawn pattern repeats."
+        "fr": "Noah enfile 8 pions en collier.",
+        "en": "Noah threads 8 pawns into a necklace."
       },
       "prompt": {
-        "fr": "Combien de fois apparaît-il ?",
-        "en": "How many times does it appear?"
+        "fr": "Il met les pions par groupes de 2. Combien de groupes y a-t-il ?",
+        "en": "He puts the pawns in groups of 2. How many groups are there?"
       },
       "answer": {
         "kind": "numeric",
@@ -6164,7 +6164,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "order",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Noah note les numéros des cases noires d’une rangée.",
         "en": "Noah writes the numbers of the black squares in a row."
@@ -6300,7 +6300,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "match",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Léa associe chaque motif à sa règle.",
         "en": "Lea matches each pattern with its rule."
@@ -6448,7 +6448,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "word",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Léa pose 1 pion, puis 2, puis 3, puis 4.",
         "en": "Lea lays 1 pawn, then 2, then 3, then 4."
@@ -6577,7 +6577,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "estimate",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Un échiquier a 64 cases qui alternent.",
         "en": "A board has 64 alternating squares."
@@ -7160,7 +7160,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 1,
+      "difficulty": 2,
       "story": {
         "fr": "Léa prépare six rangées de pièces pour une démonstration.",
         "en": "Lea sets up six rows of pieces for a demonstration."
@@ -7626,7 +7626,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 1,
+      "difficulty": 2,
       "story": {
         "fr": "Noah compte les chaises du club d’échecs.",
         "en": "Noah counts the chairs of the chess club."
@@ -7659,8 +7659,8 @@
         }
       ],
       "hint": {
-        "fr": "Pense à 7 × 8 comme 7 × 10 moins 7 × 2.",
-        "en": "Think of 7 × 8 as 7 × 10 minus 7 × 2."
+        "fr": "Pense à 7 × 8 comme 5 × 8 plus 2 × 8. Tu sais que 5 × 8 = 40.",
+        "en": "Think of 7 × 8 as 5 × 8 plus 2 × 8. You know that 5 × 8 = 40."
       },
       "explain": {
         "fr": "70 - 14 = 56 chaises.",
@@ -8280,7 +8280,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "choice",
       "grade": 3,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Noah compte des pions par grands paquets.",
         "en": "Noah counts pawns in big bunches."
@@ -9345,7 +9345,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "word",
       "grade": 4,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "La salle du club a des rangées de chaises.",
         "en": "The club room has rows of chairs."
@@ -9826,7 +9826,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "word",
       "grade": 4,
-      "difficulty": 1,
+      "difficulty": 2,
       "story": {
         "fr": "Un grand tournoi réunit des équipes.",
         "en": "A big tournament brings teams together."
@@ -11227,7 +11227,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "estimate",
       "grade": 4,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Le tournoi de printemps a huit tables.",
         "en": "The spring tournament has eight tables."
@@ -11611,7 +11611,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 2,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Noah construit un escalier de pions. Les marches 1, 2 et 3 ont 2, 4 et 6 pions.",
         "en": "Noah builds a staircase of pawns. Steps 1, 2 and 3 have 2, 4 and 6 pawns."
@@ -11713,7 +11713,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 2,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
         "fr": "Léa aligne ses pièces dans cet ordre. Pion, cavalier, cavalier, puis ça recommence.",
         "en": "Lea lines up her pieces in this order. Pawn, knight, knight, then it starts again."
@@ -11840,7 +11840,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 2,
-      "difficulty": 4,
+      "difficulty": 2,
       "story": {
         "fr": "Mia pose des pions sur une rangée de 12 cases. Elle en pose un sur chaque 3e case.",
         "en": "Mia places pawns on a row of 12 squares. She puts one on every 3rd square."
@@ -12261,7 +12261,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Louis empile des coupes pour la finale. Un étage a 6 coupes, deux étages en ont 12 et trois étages en ont 18.",
         "en": "Louis stacks cups for the final. One level has 6 cups, two levels have 12 and three levels have 18."
@@ -12364,8 +12364,8 @@
       "grade": 3,
       "difficulty": 1,
       "story": {
-        "fr": "Noah veut coller un ruban autour d’un petit échiquier de voyage. Le plateau est un rectangle de 6 cm sur 4 cm.",
-        "en": "Noah wants to glue a ribbon around a small travel board. The board is a rectangle of 6 cm by 4 cm."
+        "fr": "Noah veut coller un ruban autour d’un petit plateau de jeu. Le plateau est un rectangle de 6 cm sur 4 cm.",
+        "en": "Noah wants to glue a ribbon around a small game board. The board is a rectangle of 6 cm by 4 cm."
       },
       "prompt": {
         "fr": "Quelle longueur de ruban fait le tour du plateau ?",
@@ -12449,7 +12449,7 @@
       "skill": "MES-A06",
       "type": "truefalse",
       "grade": 3,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "L’échiquier de poche de Mia est un carré de 5 cm de côté. Elle dit qu’il faut 25 cm de ruban pour en faire le tour.",
         "en": "Mia’s pocket board is a square with sides of 5 cm. She says she needs 25 cm of ribbon to go around it."
@@ -12518,9 +12518,9 @@
       "skill": "MES-A06",
       "type": "choice",
       "grade": 3,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
-        "fr": "L’échiquier du club est un rectangle de 30 cm sur 20 cm. Léa veut border ses quatre côtés de baguettes dorées.",
+        "fr": "Le plateau du club est un rectangle de 30 cm sur 20 cm. Léa veut border ses quatre côtés de baguettes dorées.",
         "en": "The club board is a rectangle of 30 cm by 20 cm. Lea wants to edge all four sides with golden strips."
       },
       "prompt": {
@@ -12614,7 +12614,7 @@
       "skill": "MES-A06",
       "type": "visual",
       "grade": 3,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "La grille montre le rectangle d’entraînement de Mia. Chaque côté d’un petit carré mesure 1 unité.",
         "en": "The grid shows Mia’s practice rectangle. Each side of a small square is 1 unit."
@@ -12822,7 +12822,7 @@
       "skill": "MES-A06",
       "type": "word",
       "grade": 3,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
         "fr": "Léa colle un ruban doré autour de 2 petits plateaux carrés. Chaque côté mesure 5 dm.",
         "en": "Lea glues a golden ribbon around 2 small square boards. Each side is 5 dm long."
@@ -12909,7 +12909,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le gala du club réunit 9 tables, avec 6 places à chaque table.",
         "en": "The club gala has 9 tables with 6 seats at each table."
@@ -13122,7 +13122,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "word",
       "grade": 4,
-      "difficulty": 5,
+      "difficulty": 4,
       "story": {
         "fr": "La salle du tournoi a 8 rangées de 9 chaises. Les 3 premières rangées sont gardées pour les arbitres et les invités.",
         "en": "The tournament hall has 8 rows of 9 chairs. The first 3 rows are kept for judges and guests."
@@ -13303,14 +13303,14 @@
       "skill": "ARI-OPE-A07a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Le club a 29 chaises à ranger en rangées de 6.",
         "en": "The club has 29 chairs to put in rows of 6."
       },
       "prompt": {
-        "fr": "Fais une division avec reste. Combien de rangées complètes, et combien de chaises restent ?",
-        "en": "Do a division with a remainder. How many full rows, and how many chairs are left over?"
+        "fr": "Combien de rangées complètes, et combien de chaises restent ?",
+        "en": "How many full rows, and how many chairs are left over?"
       },
       "answer": {
         "kind": "numeric",
@@ -14047,7 +14047,7 @@
       "skill": "MES-B01b",
       "type": "estimate",
       "grade": 4,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le club déroule un grand tapis de 9 cases sur 10 pour la finale.",
         "en": "The club unrolls a big mat of 9 squares by 10 for the final."
@@ -14612,7 +14612,7 @@
       "skill": "PRO-08a",
       "type": "word",
       "grade": 4,
-      "difficulty": 5,
+      "difficulty": 4,
       "story": {
         "fr": "Zoé choisit un plateau parmi 4, un jeu de pièces parmi 3 et un trophée parmi 2.",
         "en": "Zoe picks a board from 4, a piece set from 3 and a trophy from 2."
@@ -14954,7 +14954,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 5,
+      "difficulty": 4,
       "story": {
         "fr": "Léa aligne ses pièces. Elle met pion, pion, cavalier, cavalier, cavalier, puis le motif recommence encore et encore.",
         "en": "Lea lines up her pieces. She places pawn, pawn, knight, knight, knight, then the pattern starts again and again."
@@ -15168,7 +15168,7 @@
       "skill": "MES-A06",
       "type": "word",
       "grade": 4,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
         "fr": "La salle du tournoi mesure 12 m de long et 9 m de large. Léa tend une corde le long de tous les murs, sauf sur une porte de 4 m.",
         "en": "The tournament hall is 12 m long and 9 m wide. Lea stretches a rope along every wall except a 4 m doorway."
@@ -15255,7 +15255,7 @@
       "skill": "MES-A06",
       "type": "choice",
       "grade": 4,
-      "difficulty": 5,
+      "difficulty": 4,
       "story": {
         "fr": "Le plateau A est un rectangle de 9 cm sur 5 cm. Le plateau B est un carré de 7 cm de côté. Le club border les deux de ruban.",
         "en": "Board A is a rectangle of 9 cm by 5 cm. Board B is a square with sides of 7 cm. The club edges both with ribbon."
@@ -15681,7 +15681,7 @@
       "skill": "GEO-A02",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "La tour de Noah est dans la colonne 7. Elle recule de 3 cases vers la gauche.",
         "en": "Noah’s rook is in column 7. It goes back 3 squares to the left."
@@ -15777,7 +15777,7 @@
       "skill": "GEO-A01",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Une rangée a 8 cases. Le pion est sur la 5e.",
         "en": "A row has 8 squares. The pawn is on the 5th."
@@ -15865,7 +15865,7 @@
       "skill": "ARI-OPE-A06a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Au club, il y a 10 tables avec 5 joueurs à chaque table.",
         "en": "At the club, there are 10 tables with 5 players at each table."
@@ -16437,7 +16437,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 4,
+      "difficulty": 2,
       "story": {
         "fr": "Noah empile des pions en escalier. La marche 1 a 5 pions, la 2 en a 10. La 3 en a 15 et la 4 en a 20.",
         "en": "Noah stacks pawns in a staircase. Step 1 has 5 pawns, step 2 has 10. Step 3 has 15 and step 4 has 20."
@@ -16553,7 +16553,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 4,
+      "difficulty": 2,
       "story": {
         "fr": "Léa empile des jetons. La marche 1 en a 4, la 2 en a 8. La 3 en a 12 et la 4 en a 16.",
         "en": "Lea stacks tokens. Step 1 has 4, step 2 has 8, step 3 has 12 and step 4 has 16."
@@ -16661,7 +16661,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "choice",
       "grade": 3,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le fou de Léa passe par a1, b2, c3, d4.",
         "en": "Lea’s bishop goes through a1, b2, c3, d4."
@@ -16795,7 +16795,7 @@
       "skill": "MES-A06",
       "type": "truefalse",
       "grade": 3,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
         "fr": "Un échiquier carré mesure 25 cm de côté. Léa a un ruban de 100 cm de long.",
         "en": "A square board is 25 cm on each side. Lea has a ribbon 100 cm long."
@@ -16863,7 +16863,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Le fou de Léa est sur c1. Il va en diagonale vers f4.",
         "en": "Lea’s bishop is on c1. It goes diagonally to f4."
@@ -17055,10 +17055,10 @@
       "skill": "GEO-A01",
       "type": "truefalse",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
-        "fr": "Le pion de Léa est tout à gauche de la rangée.",
-        "en": "Lea’s pawn is at the far left of the row."
+        "fr": "Le pion de Léa est tout à gauche de la rangée. On compte les colonnes depuis la gauche.",
+        "en": "Lea’s pawn is at the far left of the row. We count the columns from the left."
       },
       "prompt": {
         "fr": "Léa dit : colonne 5. A-t-elle raison ?",
@@ -17325,7 +17325,7 @@
       "skill": "GEO-A02",
       "type": "truefalse",
       "grade": 1,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "La tour de Léa part de la rangée 3. Elle monte de 2 cases.",
         "en": "Lea’s rook starts on row 3. It moves up 2 squares."
@@ -17403,7 +17403,7 @@
       "skill": "ARI-OPE-A04a",
       "type": "numeric",
       "grade": 1,
-      "difficulty": 2,
+      "difficulty": 1,
       "story": {
         "fr": "Léa prend un fou et une tour. Un fou vaut 3 points, une tour 5.",
         "en": "Lea takes a bishop and a rook. A bishop is worth 3 points, a rook 5."
@@ -17591,7 +17591,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Noah empile des jetons. Les marches 1 à 4 ont 3, 6, 9 et 12 jetons.",
         "en": "Noah stacks tokens. Steps 1 to 4 have 3, 6, 9 and 12 tokens."
@@ -17699,7 +17699,7 @@
       "skill": "ARI-OPE-A13a",
       "type": "numeric",
       "grade": 3,
-      "difficulty": 4,
+      "difficulty": 3,
       "story": {
         "fr": "Léa a 100 jetons au départ. Elle en perd 10 à chaque partie. Il lui en reste 90, puis 80, puis 70.",
         "en": "Lea starts with 100 tokens. She loses 10 each game. She has 90, then 80, then 70 left."
@@ -18199,7 +18199,7 @@
       "skill": "MES-B01b",
       "type": "numeric",
       "grade": 4,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Noah colorie un rectangle de 6 cases sur 7 sur un grand plateau.",
         "en": "Noah colours a rectangle of 6 squares by 7 on a big board."
@@ -18286,7 +18286,7 @@
       "skill": "MES-B01b",
       "type": "truefalse",
       "grade": 4,
-      "difficulty": 2,
+      "difficulty": 3,
       "story": {
         "fr": "Léa compare un rectangle de 2 cases sur 10 et un carré de 4 cases sur 4.",
         "en": "Lea compares a rectangle of 2 squares by 10 and a square of 4 squares by 4."
@@ -18376,7 +18376,7 @@
       "skill": "MES-B01b",
       "type": "word",
       "grade": 4,
-      "difficulty": 5,
+      "difficulty": 3,
       "story": {
         "fr": "Un échiquier de 8 cases sur 8 perd un coin. Noah retire un carré de 3 cases sur 3.",
         "en": "A board of 8 squares by 8 loses a corner. Noah removes a square of 3 squares by 3."
@@ -18557,7 +18557,7 @@
       "skill": "PRO-08a",
       "type": "choice",
       "grade": 4,
-      "difficulty": 3,
+      "difficulty": 2,
       "story": {
         "fr": "Zoé peut poser son pion sur un plateau de 6 colonnes et 3 rangées.",
         "en": "Zoe can place her pawn on a board with 6 columns and 3 rows."

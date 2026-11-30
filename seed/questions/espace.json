@@ -18,8 +18,8 @@
     "en": "Which rocket has the biggest number?"
    },
    "hint": {
-    "fr": "Un numéro à deux chiffres est plus grand qu’un numéro à un chiffre.",
-    "en": "A number with two digits is bigger than a number with one digit."
+    "fr": "Compare le nombre de chiffres, puis les dizaines.",
+    "en": "Compare the number of digits, then the tens."
    },
    "explain": {
     "fr": "13 a une dizaine et 3 unités. 6 et 9 n’ont aucune dizaine. Donc 13 est le plus grand.",
@@ -168,7 +168,7 @@
    "skill": "ARI-SEN-A08",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Léa colle des numéros sur la rampe. Elle vient de coller le 19.",
     "en": "Lea sticks numbers on the launch pad. She has just stuck the 19."
@@ -300,7 +300,7 @@
    "skill": "ARI-SEN-A08",
    "type": "numeric",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "La fiche de lancement montre le 84, puis le 86. Une fiche est tombée entre les deux.",
     "en": "The launch sheet shows 84, then 86. One card fell between the two."
@@ -323,8 +323,8 @@
     }
    },
    "hint": {
-    "fr": "Le numéro cherché vient juste après 84.",
-    "en": "The missing number comes right after 84."
+    "fr": "Compte de 84 jusqu’à 86.",
+    "en": "Count from 84 up to 86."
    },
    "explain": {
     "fr": "En comptant 84, 85, 86, la fiche tombée prend la place du milieu.",
@@ -379,7 +379,7 @@
    "skill": "ARI-SEN-A08",
    "type": "order",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 4,
    "story": {
     "fr": "Cinq réservoirs de carburant ont chacun un code à trois chiffres.",
     "en": "Five fuel tanks each have a code with three digits."
@@ -476,7 +476,7 @@
    "skill": "ARI-SEN-A08",
    "type": "choice",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Quatre modules ont des codes presque pareils, peints sur leur coque.",
     "en": "Four modules have almost the same codes, painted on their hulls."
@@ -642,7 +642,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "choice",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Mia compte les étoiles de 5 en 5. Elle dit 5, 10, 15.",
     "en": "Mia counts stars by 5s. She says 5, 10, 15."
@@ -788,7 +788,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Ana voit 5 paires d’étoiles.",
     "en": "Ana sees 5 pairs of stars."
@@ -837,7 +837,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "visual",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Le diagramme montre des groupes de 5 étoiles.",
     "en": "The chart shows groups of 5 stars."
@@ -931,7 +931,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "match",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Quatre équipes comptent des étoiles par groupes. Chaque groupe a le même nombre d’étoiles.",
     "en": "Four teams count stars in groups. Each group holds the same number of stars."
@@ -1058,7 +1058,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "word",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 2,
    "story": {
     "fr": "Un télescope montre 6 amas de 10 étoiles et 7 étoiles seules.",
     "en": "A telescope shows 6 clusters of 10 stars and 7 single stars."
@@ -1422,7 +1422,7 @@
    "skill": "ARI-OPE-A04a",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Zoé prépare les sacs de nourriture de l’équipage.",
     "en": "Zoe packs the crew’s food bags."
@@ -1547,7 +1547,7 @@
    "skill": "ARI-OPE-A04a",
    "type": "order",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "L’équipage range quatre calculs sur le tableau du jour.",
     "en": "The crew sorts four calculations on the day board."
@@ -1704,7 +1704,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "word",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Douze personnes vivent dans la station. Cinq d’entre elles font une sortie dans l’espace.",
     "en": "Twelve people live in the station. Five of them go on a spacewalk."
@@ -1857,14 +1857,14 @@
    "skill": "ARI-OPE-A03a",
    "type": "truefalse",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Un réservoir de 60 L perd 8 L pendant un test.",
     "en": "A tank of 60 L loses 8 L during a test."
    },
    "prompt": {
-    "fr": "Zoé dit qu’il reste 68 L. A-t-elle raison ?",
-    "en": "Zoe says 68 L is left. Is she right?"
+    "fr": "Zoé dit qu’il reste 62 L. A-t-elle raison ?",
+    "en": "Zoe says 62 L is left. Is she right?"
    },
    "math_text": "60 - 8 = 68",
    "hint": {
@@ -1908,7 +1908,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "match",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Le contrôle vérifie des calculs de tête sur ses écrans.",
     "en": "Mission control checks mental sums on its screens."
@@ -2104,7 +2104,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "La fusée emporte 83 L d’eau potable. L’équipage en boit 47 L pendant la mission.",
     "en": "The rocket carries 83 L of drinking water. The crew drinks 47 L during the mission."
@@ -2260,7 +2260,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "estimate",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le premier réservoir contient 49 L. Le deuxième en contient 52 L.",
     "en": "The first tank holds 49 L. The second holds 52 L."
@@ -2505,8 +2505,8 @@
    "grade": 1,
    "difficulty": 1,
    "story": {
-    "fr": "Le centre de contrôle a une horloge ronde. Deux fusées dorment dehors, prêtes pour demain.",
-    "en": "Mission control has a round clock. Two rockets sleep outside, ready for tomorrow."
+    "fr": "Le centre de contrôle a une horloge ronde.",
+    "en": "Mission control has a round clock."
    },
    "prompt": {
     "fr": "Quelle heure est-il ? Écris seulement le nombre d’heures.",
@@ -2804,8 +2804,8 @@
    "grade": 2,
    "difficulty": 3,
    "story": {
-    "fr": "L’horloge de la salle est entre 2 h et 3 h. Une fusée de cargo est arrimée à la station.",
-    "en": "The control room clock is between 2 and 3 o’clock. A cargo rocket is docked at the station."
+    "fr": "L’horloge de la salle est entre 2 h et 3 h.",
+    "en": "The control room clock is between 2 and 3 o’clock."
    },
    "prompt": {
     "fr": "Combien de minutes après 2 h l’horloge montre-t-elle ?",
@@ -2976,8 +2976,8 @@
     "en": "Match each length of time to the right number of minutes."
    },
    "hint": {
-    "fr": "Relie une durée à la fois. Commence par celle que tu connais le mieux.",
-    "en": "Match one at a time. Start with the one you know best."
+    "fr": "Un tour de la grande aiguille dure une heure. Combien de minutes ?",
+    "en": "One turn of the long hand takes one hour. How many minutes?"
    },
    "explain": {
     "fr": "Une demi-heure vaut 30 minutes. Une heure vaut 60. Un quart d’heure vaut 15. Deux heures valent 120.",
@@ -3099,8 +3099,8 @@
     "en": "The supply rocket arrives almost on time. The long hand is just before 12."
    },
    "prompt": {
-    "fr": "Il est presque quelle heure pile ?",
-    "en": "It is almost which exact hour?"
+    "fr": "Quelle heure sera-t-il dans 2 minutes ?",
+    "en": "What time will it be in 2 minutes?"
    },
    "visual": {
     "kind": "clock",
@@ -3111,8 +3111,8 @@
     }
    },
    "hint": {
-    "fr": "Regarde où va la grande aiguille dans un tout petit instant.",
-    "en": "Look where the long hand is going in a tiny moment."
+    "fr": "Regarde où sera la grande aiguille dans 2 minutes.",
+    "en": "Look where the long hand will be in 2 minutes."
    },
    "explain": {
     "fr": "La grande aiguille va bientôt toucher le 12. La petite est presque sur le 5. C’est presque 5 h.",
@@ -3174,7 +3174,7 @@
    "skill": "MES-G01",
    "type": "word",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le test de la fusée commence à 3 h. Il dure 2 heures. L’horloge du centre suit le test.",
     "en": "The rocket test begins at 3 o’clock. It lasts 2 hours. The control room clock follows the test."
@@ -3647,7 +3647,7 @@
    "skill": "GEO-A01",
    "type": "choice",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Les colonnes vont de gauche à droite et les rangées de haut en bas. Une serre est dessinée sur la grille.",
     "en": "Columns go left to right. Rows go top to bottom. A greenhouse is drawn on the grid."
@@ -3770,7 +3770,7 @@
    "skill": "GEO-A01",
    "type": "order",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le rover visite quatre arrêts. Chacun est à une certaine distance de la base, en cases.",
     "en": "The rover visits four stops. Each one is a certain distance from the base, in squares."
@@ -3997,7 +3997,7 @@
    "skill": "ARI-OPE-A14",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "La comète laisse des marques aux numéros 12, 10, 8.",
     "en": "A comet leaves marks at 12, 10, 8."
@@ -4113,7 +4113,7 @@
    "skill": "ARI-OPE-A14",
    "type": "match",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Quatre équipes d’astronomes continuent chacune une suite de numéros d’étoiles.",
     "en": "Four teams of astronomers each continue a chain of star numbers."
@@ -4240,7 +4240,7 @@
    "skill": "ARI-OPE-A14",
    "type": "word",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "La liste de la station compte 4 étoiles le premier soir. Puis 8 le deuxième. Puis 12 le troisième.",
     "en": "The station’s list has 4 stars on the first night. Then 8 on the second. Then 12 on the third."
@@ -4635,7 +4635,7 @@
    "skill": "ARI-OPE-A14",
    "type": "choice",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Les numéros des étoiles d’une route sont 3, 8, 13 et 18.",
     "en": "The numbers of the stars on a route are 3, 8, 13 and 18."
@@ -5022,8 +5022,8 @@
     "en": "Which multiplication gives the number of panels?"
    },
    "hint": {
-    "fr": "Les rangées égales se comptent avec une multiplication.",
-    "en": "Equal rows are counted with a multiplication."
+    "fr": "Compte les rangées, puis les panneaux dans chaque rangée.",
+    "en": "Count the rows, then the panels in each row."
    },
    "explain": {
     "fr": "4 rangées de 5 panneaux, alors on calcule 4 fois 5.",
@@ -5060,16 +5060,16 @@
     {
      "id": "b",
      "text": {
-      "fr": "4 + 6",
-      "en": "4 + 6"
+      "fr": "4 + 5",
+      "en": "4 + 5"
      },
      "misconception": "mis_add_instead_of_multiply"
     },
     {
      "id": "c",
      "text": {
-      "fr": "6 - 4",
-      "en": "6 - 4"
+      "fr": "5 x 5",
+      "en": "5 x 5"
      },
      "misconception": "mis_wrong_operation"
     },
@@ -5210,7 +5210,7 @@
    "skill": "ARI-OPE-A06a",
    "type": "visual",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Voici les panneaux d’un module, vus de face. Chaque case est un panneau.",
     "en": "Here are the panels of a module, seen from the front. Each square is a panel."
@@ -5475,7 +5475,7 @@
    "skill": "ARI-OPE-A06a",
    "type": "match",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Quatre ailes solaires de la base ont un nombre différent de rangées et de panneaux.",
     "en": "Four solar wings of the base have a different number of rows and panels."
@@ -5485,8 +5485,8 @@
     "en": "Match each wing to the right number of panels."
    },
    "hint": {
-    "fr": "Calcule chaque aile à part. Coupe en deux : 5 rangées, puis les rangées qui restent.",
-    "en": "Work out each wing alone. Split it: 5 rows, then the rows left."
+    "fr": "Calcule chaque aile à part. Pars d’un fait que tu connais, puis ajoute ou enlève une rangée.",
+    "en": "Work out each wing alone. Start from a fact you know, then add or remove a row."
    },
    "explain": {
     "fr": "6 fois 8 font 48. 7 fois 7 font 49. 9 fois 6 font 54. 8 fois 4 font 32.",
@@ -5664,7 +5664,7 @@
    "skill": "ARI-OPE-A06a",
    "type": "word",
    "grade": 4,
-   "difficulty": 5,
+   "difficulty": 4,
    "story": {
     "fr": "Un champ solaire a 9 rangées de 8 panneaux. Après une tempête, 15 panneaux sont cassés.",
     "en": "A solar field has 9 rows of 8 panels. After a storm, 15 panels are broken."
@@ -5731,7 +5731,7 @@
    "skill": "ARI-OPE-A01a",
    "type": "estimate",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Une sonde parcourt 305 km le premier jour. Le deuxième jour, elle parcourt 296 km.",
     "en": "A probe travels 305 km on the first day. On the second day, it travels 296 km."
@@ -5876,7 +5876,7 @@
    "skill": "ARI-OPE-A01a",
    "type": "truefalse",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Léa veut estimer la somme de 302 km et de 299 km.",
     "en": "Lea wants to estimate the sum of 302 km and 299 km."
@@ -5927,7 +5927,7 @@
    "skill": "ARI-OPE-A01a",
    "type": "word",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Une fusée fait 398 km le premier jour. Elle fait 405 km le deuxième jour.",
     "en": "A rocket travels 398 km on the first day. It travels 405 km on the second day."
@@ -5937,8 +5937,8 @@
     "en": "Round each trip to the nearest hundred, then add. What total do you get?"
    },
    "hint": {
-    "fr": "Arrondis 398 et 405 chacun à la centaine, puis additionne.",
-    "en": "Round 398 and 405 each to the hundred, then add."
+    "fr": "Regarde le chiffre des dizaines de 398 : va-t-on vers le haut ou vers le bas ?",
+    "en": "Look at the tens digit of 398: do we go up or down?"
    },
    "explain": {
     "fr": "398 devient 400. 405 devient 400. Puis 400 plus 400 font 800.",
@@ -6236,8 +6236,8 @@
     "en": "First compare how many digits each distance has."
    },
    "explain": {
-    "fr": "La station est à 400 km, puis les satellites à 20 000 et 36 000 km. La Lune est à 384 000 km.",
-    "en": "The station is at 400 km, then the satellites at 20,000 and 36,000 km. The Moon is at 384,000 km."
+    "fr": "La station est à 400 km, puis les satellites à 20 000, 36 000 et 40 000 km.",
+    "en": "The station is at 400 km, then the satellites at 20,000, 36,000 and 40,000 km."
    },
    "tags": [
     "ordering",
@@ -6272,10 +6272,10 @@
     {
      "id": "i2",
      "text": {
-      "fr": "Lune, 384 000 km",
-      "en": "Moon, 384,000 km"
+      "fr": "Satellite très haut, 40 000 km",
+      "en": "Very high satellite, 40,000 km"
      },
-     "key": "384000"
+     "key": "40000"
     },
     {
      "id": "i3",
@@ -6312,7 +6312,7 @@
    "skill": "ARI-OPE-A01a",
    "type": "word",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 2,
    "story": {
     "fr": "Un satellite doit faire 3 980 km. Il en a déjà fait 1 995.",
     "en": "A satellite must travel 3,980 km. It has already travelled 1,995."
@@ -6380,7 +6380,7 @@
    "skill": "MES-G02",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 1,
+   "difficulty": 2,
    "story": {
     "fr": "Une sortie dans l’espace dure 2 heures. L’horloge de mission suit la sortie.",
     "en": "A spacewalk lasts 2 hours. The mission clock follows the walk."
@@ -6447,7 +6447,7 @@
    "skill": "MES-G02",
    "type": "choice",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Un robot de la station travaille de 9 h 15 jusqu’à 11 h 45.",
     "en": "A station robot works from 9:15 until 11:45."
@@ -6495,8 +6495,8 @@
     {
      "id": "b",
      "text": {
-      "fr": "2 h 70",
-      "en": "2 h 70"
+      "fr": "2 h 45",
+      "en": "2 h 45"
      },
      "misconception": "mis_time_base"
     },
@@ -7067,7 +7067,7 @@
    "skill": "ARI-OPE-A07a",
    "type": "numeric",
    "grade": 4,
-   "difficulty": 1,
+   "difficulty": 3,
    "story": {
     "fr": "Une équipe range 22 outils dans des boîtes. Chaque boîte contient 5 outils.",
     "en": "A team packs 22 tools into boxes. Each box holds 5 tools."
@@ -7225,7 +7225,7 @@
    "skill": "ARI-OPE-A07a",
    "type": "word",
    "grade": 4,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "34 gourdes d’eau sont partagées entre 6 astronautes. Chacun reçoit autant de gourdes.",
     "en": "34 water bottles are shared between 6 astronauts. Each one gets the same number of bottles."
@@ -7352,7 +7352,7 @@
    "skill": "ARI-OPE-A07a",
    "type": "word",
    "grade": 4,
-   "difficulty": 3,
+   "difficulty": 4,
    "story": {
     "fr": "27 astronautes doivent voyager. Chaque navette a 6 places. On veut que tout le monde parte.",
     "en": "27 astronauts must travel. Each shuttle has 6 seats. Everyone must go."
@@ -7548,7 +7548,7 @@
    "skill": "ARI-OPE-A07a",
    "type": "visual",
    "grade": 4,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Le diagramme montre les rations de la semaine. Elles sont mises dans des sacs de 5 rations.",
     "en": "The chart shows the week’s rations. They are put into bags of 5 rations."
@@ -7635,7 +7635,7 @@
    "skill": "ARI-OPE-A07a",
    "type": "numeric",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Une équipe doit installer 62 panneaux solaires. Elle en installe 8 par jour.",
     "en": "A team must install 62 solar panels. It installs 8 panels per day."
@@ -7712,7 +7712,7 @@
    "skill": "ARI-SEN-A08",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 1,
+   "difficulty": 2,
    "story": {
     "fr": "Kenji lit le numéro 30 sur sa fusée.",
     "en": "Kenji reads the number 30 on his rocket."
@@ -7864,7 +7864,7 @@
    "skill": "ARI-SEN-A08",
    "type": "match",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Les fiches ont des numéros.",
     "en": "The cards have numbers."
@@ -8220,7 +8220,7 @@
    "skill": "ARI-SEN-A02c",
    "type": "order",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Quatre équipes comptent leurs étoiles par groupes.",
     "en": "Four teams count their stars in groups."
@@ -8308,7 +8308,7 @@
    "skill": "ARI-OPE-A04a",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "La cuisine a 12 gourdes d’eau. L’équipage en boit 7.",
     "en": "The kitchen has 12 water bottles. The crew drinks 7."
@@ -8578,8 +8578,8 @@
    "grade": 1,
    "difficulty": 1,
    "story": {
-    "fr": "L’horloge du contrôle est ronde. Deux fusées attendent dehors.",
-    "en": "The control room clock is round. Two rockets wait outside."
+    "fr": "L’horloge du contrôle est ronde.",
+    "en": "The control room clock is round."
    },
    "prompt": {
     "fr": "Quelle heure l’horloge montre-t-elle ?",
@@ -8662,8 +8662,8 @@
     "en": "The big control room clock follows a lift-off."
    },
    "prompt": {
-    "fr": "Combien de minutes après 1 h ?",
-    "en": "How many minutes after 1 o’clock?"
+    "fr": "Il est 1 h et combien de minutes ?",
+    "en": "It is 1 o’clock and how many minutes?"
    },
    "visual": {
     "kind": "clock",
@@ -8789,7 +8789,7 @@
    "skill": "MES-G01",
    "type": "order",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le planning montre quatre départs de fusées.",
     "en": "The schedule shows four rocket departures."
@@ -9301,7 +9301,7 @@
    "skill": "GEO-A01",
    "type": "order",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Quatre salles sont sur une rangée. Les colonnes vont de gauche à droite.",
     "en": "Four rooms are on a row. Columns go from left to right."
@@ -9478,7 +9478,7 @@
    "skill": "ARI-OPE-A14",
    "type": "choice",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Les étoiles d’une suite portent les numéros 10, 20, 30, 40.",
     "en": "The stars in a chain are numbered 10, 20, 30, 40."
@@ -9550,7 +9550,7 @@
    "skill": "ARI-OPE-A14",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Une comète passe sur 20, 18, 16, 14.",
     "en": "A comet passes over 20, 18, 16, 14."
@@ -9744,7 +9744,7 @@
    "skill": "ARI-OPE-A14",
    "type": "word",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Le premier soir, le dessin a 2 étoiles. Chaque soir, Zoé en ajoute 2.",
     "en": "On the first night, the drawing has 2 stars. Every night, Zoe adds 2."
@@ -9811,7 +9811,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "numeric",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Le réservoir de l’atterrisseur a 70 L. On en utilise 30 L.",
     "en": "The lander tank holds 70 L. 30 L are used."
@@ -10098,7 +10098,7 @@
    "skill": "ARI-OPE-A14",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Une sonde compte ses photos, 1, 3, 6 puis 10.",
     "en": "A probe counts its photos, 1, 3, 6, then 10."
@@ -10231,7 +10231,7 @@
    "skill": "ARI-OPE-A06a",
    "type": "word",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 4,
    "story": {
     "fr": "Un petit module a 3 rangées de 5 panneaux. Un grand module a 4 rangées de 10 panneaux.",
     "en": "A small module has 3 rows of 5 panels. A big module has 4 rows of 10 panels."
@@ -10385,8 +10385,8 @@
     }
    },
    "hint": {
-    "fr": "Regarde le chiffre des dizaines. Il est plus petit que 5.",
-    "en": "Look at the tens digit. It is smaller than 5."
+    "fr": "Regarde le chiffre des dizaines : est-il plus près de 0 ou de 10 ?",
+    "en": "Look at the tens digit: is it closer to 0 or to 10?"
    },
    "explain": {
     "fr": "1 349 est entre 1 300 et 1 400. Il est plus près de 1 300.",
@@ -10443,7 +10443,7 @@
    "skill": "ARI-OPE-A01a",
    "type": "truefalse",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Noah estime la somme de 612 km et de 389 km.",
     "en": "Noah estimates the sum of 612 km and 389 km."
@@ -10602,8 +10602,8 @@
     {
      "id": "a",
      "text": {
-      "fr": "7 h 90",
-      "en": "7:90"
+      "fr": "8 h 40",
+      "en": "8:40"
      },
      "misconception": "mis_time_base"
     },
@@ -10684,7 +10684,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Un camion apporte 45 bouteilles d’oxygène. Un deuxième camion en apporte 38.",
     "en": "One truck brings 45 oxygen bottles. A second truck brings 38."
@@ -10820,7 +10820,7 @@
    "skill": "ARI-OPE-A03a",
    "type": "choice",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Le réservoir A contient 64 L. Le réservoir B contient 29 L.",
     "en": "Tank A holds 64 L. Tank B holds 29 L."
