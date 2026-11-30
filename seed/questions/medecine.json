@@ -210,8 +210,8 @@
     "en": "The toy robot gets its drops of oil in two turns."
    },
    "prompt": {
-    "fr": "Il doit recevoir 30 gouttes en tout. Il en a eu 14 le matin : combien de gouttes le soir ?",
-    "en": "It must get 30 drops in all. It got 14 in the morning: how many drops in the evening?"
+    "fr": "Le robot doit recevoir 30 gouttes d’huile. Il en a eu 14 le matin : combien le soir ?",
+    "en": "The robot must get 30 drops of oil. It got 14 in the morning: how many in the evening?"
    },
    "math_text": "14 + ? = 30",
    "answer": {
@@ -302,7 +302,7 @@
    "skill": "ARI-OPE-A05",
    "type": "choice",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Léa remplit la fiche de la plante.",
     "en": "Lea fills in the plant’s card."
@@ -535,8 +535,8 @@
     "en": "The toy vet fills two small bottles with coloured water."
    },
    "prompt": {
-    "fr": "Elle a 45 gouttes et en met 18 dans le premier. Combien dans le deuxième ?",
-    "en": "She has 45 drops and puts 18 in the first. How many go in the second?"
+    "fr": "La vétérinaire a 45 gouttes et en met 18 dans le flacon 1. Combien dans le flacon 2 ?",
+    "en": "The vet has 45 drops and puts 18 in bottle 1. How many go in bottle 2?"
    },
    "answer": {
     "kind": "numeric",
@@ -628,12 +628,12 @@
    "grade": 2,
    "difficulty": 4,
    "story": {
-    "fr": "Léa arrose un petit cactus avec son arrosoir pendant trois jours.",
-    "en": "Lea waters a small cactus with her watering can for three days."
+    "fr": "Léa arrose un petit cactus avec son arrosoir.",
+    "en": "Lea waters a small cactus with her watering can."
    },
    "prompt": {
-    "fr": "Sur 70 gouttes d’engrais, Léa en verse 30, puis 25. Combien de gouttes reste-t-il ?",
-    "en": "Out of 70 drops of plant food, Lea pours 30, then 25. How many drops are left?"
+    "fr": "Léa a 70 gouttes d’engrais. Elle en verse 30, puis 25 : combien en reste-t-il ?",
+    "en": "Lea has 70 drops of plant food. She pours 30, then 25: how many are left?"
    },
    "answer": {
     "kind": "numeric",
@@ -733,8 +733,8 @@
     "en": "The plant has had 24 drops of plant food out of 30."
    },
    "prompt": {
-    "fr": "Noah dit qu’il en manque 6. A-t-il raison ?",
-    "en": "Noah says 6 are missing. Is he right?"
+    "fr": "La plante a reçu 24 gouttes sur 30. Noah dit qu’il manque 6 gouttes : a-t-il raison ?",
+    "en": "The plant got 24 drops out of 30. Noah says 6 drops are missing: is he right?"
    },
    "math_text": "24 + ? = 30",
    "answer": {
@@ -805,14 +805,14 @@
    "skill": "ARI-OPE-A05",
    "type": "order",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 4,
    "story": {
     "fr": "Trois plantes ont chacune un flacon d’engrais de 30 gouttes. Chaque plante en reçoit un peu.",
     "en": "Three plants each have a bottle of plant food with 30 drops. Each plant gets some."
    },
    "prompt": {
-    "fr": "Combien en reste-t-il dans chaque flacon ? Range les restes du plus petit au plus grand.",
-    "en": "How many are left in each bottle? Put the amounts left in order, smallest to biggest."
+    "fr": "Chaque flacon a 30 gouttes. Range les restes, du plus petit au plus grand.",
+    "en": "Each bottle has 30 drops. Put the amounts left in order, smallest to biggest."
    },
    "items": [
     {
@@ -1069,14 +1069,14 @@
    "skill": "ARI-OPE-A05",
    "type": "visual",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 1,
    "story": {
     "fr": "Le niveau du flacon montre les gouttes déjà données.",
     "en": "The level in the bottle shows the drops already given."
    },
    "prompt": {
-    "fr": "Il en faut 40 en tout. Combien de gouttes manquent-elles ?",
-    "en": "40 are needed in all. How many drops are missing?"
+    "fr": "La plante doit recevoir 40 gouttes en tout. Combien de gouttes manquent-elles ?",
+    "en": "The plant must get 40 drops in all. How many drops are missing?"
    },
    "visual": {
     "kind": "numberline",
@@ -1179,8 +1179,8 @@
     "en": "Lea prepared two bottles of drops."
    },
    "prompt": {
-    "fr": "Le premier a 48 gouttes et le deuxième en a 31. Environ combien de gouttes en tout ?",
-    "en": "The first has 48 drops and the second has 31. About how many drops in all?"
+    "fr": "Le flacon 1 a 48 gouttes et le flacon 2 en a 31. Environ combien de gouttes en tout ?",
+    "en": "Bottle 1 has 48 drops and bottle 2 has 31. About how many drops in all?"
    },
    "answer": {
     "kind": "range",
@@ -1267,7 +1267,7 @@
    "skill": "MES-F03",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 1,
+   "difficulty": 2,
    "story": {
     "fr": "Léa pèse le chiot sur la balance de la clinique.",
     "en": "Lea weighs the puppy on the clinic scale."
@@ -1358,7 +1358,7 @@
    "skill": "MES-F03",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Noah pèse un lapin tout doux.",
     "en": "Noah weighs a soft rabbit."
@@ -1553,7 +1553,7 @@
    "skill": "MES-F03",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Léa note la masse d’un chiot dans son carnet.",
     "en": "Lea writes a puppy’s mass in her notebook."
@@ -1655,8 +1655,8 @@
     "en": "Lea weighs a small white mouse."
    },
    "prompt": {
-    "fr": "Quelle unité est la mieux adaptée pour cette masse ?",
-    "en": "Which unit suits this mass best?"
+    "fr": "Quelle unité est la mieux adaptée pour la masse d’une petite souris ?",
+    "en": "Which unit suits the mass of a small mouse best?"
    },
    "choices": [
     {
@@ -1696,8 +1696,8 @@
     "correct": "c"
    },
    "hint": {
-    "fr": "Une souris est très légère.",
-    "en": "A mouse is very light."
+    "fr": "Plus c’est léger, plus l’unité est petite.",
+    "en": "The lighter it is, the smaller the unit."
    },
    "explain": {
     "fr": "Une souris est légère : on la pèse en grammes.",
@@ -1877,7 +1877,7 @@
    "skill": "MES-F03",
    "type": "choice",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "La clinique reçoit un sac de nourriture pour chats.",
     "en": "The clinic receives a bag of cat food."
@@ -2094,7 +2094,7 @@
    "skill": "MES-F03",
    "type": "word",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Une chatte a eu trois chatons.",
     "en": "A cat has had three kittens."
@@ -2198,14 +2198,14 @@
    "skill": "MES-F03",
    "type": "word",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Léa pèse trois chiots un après l’autre.",
     "en": "Lea weighs three puppies one after the other."
    },
    "prompt": {
-    "fr": "Ils pèsent 2 kg, 3 kg et 4 kg. Quelle est leur masse totale, en kg ?",
-    "en": "They weigh 2 kg, 3 kg and 4 kg. What is their total mass, in kg?"
+    "fr": "Trois chiots pèsent 2 kg, 3 kg et 4 kg. Quelle est leur masse totale, en kg ?",
+    "en": "Three puppies weigh 2 kg, 3 kg and 4 kg. What is their total mass, in kg?"
    },
    "answer": {
     "kind": "numeric",
@@ -2311,8 +2311,8 @@
     "en": "Noah looks at a cat’s card."
    },
    "prompt": {
-    "fr": "Il dit qu’un chat de 4 kg pèse 4000 g. A-t-il raison ?",
-    "en": "He says a 4 kg cat weighs 4000 g. Is he right?"
+    "fr": "Noah dit qu’un chat de 4 kg pèse 4000 g. A-t-il raison ?",
+    "en": "Noah says a 4 kg cat weighs 4000 g. Is he right?"
    },
    "answer": {
     "kind": "truefalse",
@@ -2657,7 +2657,7 @@
    "skill": "MES-F03",
    "type": "visual",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le diagramme montre la masse de trois animaux, en kg.",
     "en": "The chart shows the mass of three animals, in kg."
@@ -2770,8 +2770,8 @@
     "en": "A clinic cart receives three bags of food."
    },
    "prompt": {
-    "fr": "Chaque sac pèse 19 kg. Environ combien de kg pèsent-ils en tout ?",
-    "en": "Each bag weighs 19 kg. About how many kg do they weigh in all?"
+    "fr": "Il y a 3 sacs de 19 kg. Environ combien de kg en tout ?",
+    "en": "There are 3 bags of 19 kg. About how many kg in all?"
    },
    "answer": {
     "kind": "range",
@@ -3133,14 +3133,14 @@
    "skill": "MES-G01",
    "type": "numeric",
    "grade": 2,
-   "difficulty": 1,
+   "difficulty": 2,
    "story": {
     "fr": "Le rendez-vous de Noah est à 2 h.",
     "en": "Noah’s appointment is at 2 o’clock."
    },
    "prompt": {
-    "fr": "Il dure 1 heure : à quelle heure finit-il ? Écris seulement l’heure.",
-    "en": "It lasts 1 hour: at what time does it end? Write only the hour."
+    "fr": "Noah a rendez-vous à 2 h pour 1 heure : quand finit-il ? Écris seulement l’heure.",
+    "en": "Noah’s appointment is at 2 o’clock for 1 hour: when does it end? Write only the hour."
    },
    "answer": {
     "kind": "numeric",
@@ -3300,8 +3300,8 @@
     "en": "The appointment is at 3 o’clock. Lea arrives early."
    },
    "prompt": {
-    "fr": "Elle arrive 15 minutes avant 3 h. Combien de minutes après 2 h arrive-t-elle ?",
-    "en": "She arrives 15 minutes before 3:00. How many minutes after 2:00 does she arrive?"
+    "fr": "Léa arrive 15 minutes avant 3 h. Elle arrive à 2 h et combien de minutes ?",
+    "en": "Lea arrives 15 minutes before 3:00. She arrives at 2 o’clock and how many minutes?"
    },
    "answer": {
     "kind": "numeric",
@@ -3372,7 +3372,7 @@
    "skill": "MES-G01",
    "type": "choice",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Noah observe l’horloge de la clinique.",
     "en": "Noah looks at the clinic clock."
@@ -3611,14 +3611,14 @@
    "skill": "MES-G01",
    "type": "word",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 2,
    "story": {
     "fr": "Le docteur reçoit un patient après l’autre.",
     "en": "The doctor sees one patient after another."
    },
    "prompt": {
     "fr": "Noah a rendez-vous à 3 h 30. Le suivant a lieu 1 heure plus tard : à quelle heure ?",
-    "en": "Noah’s appointment is at 3:30. The next one is 1 hour later: at what time?"
+    "en": "Noah has an appointment at 3:30. The next one is 1 hour later: at what time?"
    },
    "choices": [
     {
@@ -3709,8 +3709,8 @@
     "en": "Lea is learning to read the clock."
    },
    "prompt": {
-    "fr": "Elle dit qu’à 6 h pile, la petite aiguille est sur le 12. A-t-elle raison ?",
-    "en": "She says that at 6:00 sharp the short hand is on the 12. Is she right?"
+    "fr": "Léa dit qu’à 6 h pile, la petite aiguille est sur le 12. A-t-elle raison ?",
+    "en": "Lea says that at 6:00 sharp the short hand is on the 12. Is she right?"
    },
    "answer": {
     "kind": "truefalse",
@@ -3718,8 +3718,8 @@
     "misconception": "mis_clock_hands"
    },
    "hint": {
-    "fr": "À 6 h pile, la petite aiguille montre l’heure.",
-    "en": "At 6:00 sharp, the short hand shows the hour."
+    "fr": "Quelle aiguille montre l’heure ?",
+    "en": "Which hand shows the hour?"
    },
    "explain": {
     "fr": "À 6 h pile, la petite aiguille est sur le 6. La grande est sur le 12.",
@@ -3763,7 +3763,7 @@
    "skill": "MES-G01",
    "type": "order",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Quatre rendez-vous sont notés pour la matinée.",
     "en": "Four appointments are written down for the morning."
@@ -3902,8 +3902,8 @@
     "en": "Lea reads the time in two ways."
    },
    "prompt": {
-    "fr": "Relie chaque heure à ses mots.",
-    "en": "Match each time to its words."
+    "fr": "Relie chaque heure à sa phrase.",
+    "en": "Match each time to its sentence."
    },
    "items": {
     "left": [
@@ -4049,8 +4049,8 @@
     "en": "Lea waits for the time of her appointment."
    },
    "prompt": {
-    "fr": "Combien de minutes après l’heure la grande aiguille montre-t-elle ?",
-    "en": "How many minutes past the hour does the long hand show?"
+    "fr": "La grande aiguille est sur le 6. Combien de minutes après l’heure ?",
+    "en": "The long hand is on the 6. How many minutes past the hour?"
    },
    "visual": {
     "kind": "clock",
@@ -4299,7 +4299,7 @@
    "skill": "STA-03a",
    "type": "visual",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Le diagramme montre les animaux venus cette semaine.",
     "en": "The chart shows the animals that came this week."
@@ -4639,7 +4639,7 @@
    "skill": "STA-03a",
    "type": "visual",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Le dossier montre le nombre de visites par animal.",
     "en": "The record shows the number of visits per animal."
@@ -4849,7 +4849,7 @@
    "skill": "STA-03a",
    "type": "choice",
    "grade": 2,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Noah apprend à lire un diagramme à barres.",
     "en": "Noah is learning to read a bar chart."
@@ -4896,8 +4896,8 @@
     "correct": "a"
    },
    "hint": {
-    "fr": "Regarde la barre la plus haute et lis son nombre : est-il petit ou grand ?",
-    "en": "Look at the tallest bar and read its number: is it small or big?"
+    "fr": "Compare la hauteur des barres entre elles.",
+    "en": "Compare the height of the bars with each other."
    },
    "explain": {
     "fr": "Une barre haute montre un grand nombre.",
@@ -4969,7 +4969,7 @@
    "skill": "STA-03a",
    "type": "choice",
    "grade": 2,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "La fiche donne les visites : chiens 9, chats 14, lapins 6.",
     "en": "The card gives the visits: dogs 9, cats 14, rabbits 6."
@@ -5092,14 +5092,14 @@
    "skill": "STA-03a",
    "type": "word",
    "grade": 2,
-   "difficulty": 4,
+   "difficulty": 2,
    "story": {
     "fr": "Lundi, la clinique a vu 18 patients.",
     "en": "On Monday, the clinic saw 18 patients."
    },
    "prompt": {
-    "fr": "Mardi, elle en a vu 7 de moins. Combien de patients mardi ?",
-    "en": "On Tuesday, it saw 7 fewer. How many patients on Tuesday?"
+    "fr": "Lundi, la clinique a vu 18 patients. Mardi, elle en a vu 7 de moins : combien mardi ?",
+    "en": "On Monday, the clinic saw 18 patients. On Tuesday, 7 fewer: how many on Tuesday?"
    },
    "answer": {
     "kind": "numeric",
@@ -5188,16 +5188,16 @@
     "en": "There were 9 visits on Wednesday and 12 visits on Thursday."
    },
    "prompt": {
-    "fr": "Noah dit que jeudi a eu plus de visites. A-t-il raison ?",
-    "en": "Noah says Thursday had more visits. Is he right?"
+    "fr": "Noah dit que jeudi a eu plus de visites que mercredi. A-t-il raison ?",
+    "en": "Noah says Thursday had more visits than Wednesday. Is he right?"
    },
    "answer": {
     "kind": "truefalse",
     "value": true
    },
    "hint": {
-    "fr": "Compare 9 et 12.",
-    "en": "Compare 9 and 12."
+    "fr": "Compare les deux jours.",
+    "en": "Compare the two days."
    },
    "explain": {
     "fr": "12 est plus grand que 9, donc jeudi a eu plus de visites.",
@@ -6104,7 +6104,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "La trousse de la clinique est bien remplie.",
     "en": "The clinic kit is well stocked."
@@ -6137,8 +6137,8 @@
     }
    ],
    "hint": {
-    "fr": "Le double de 4 donne 8, puis double encore.",
-    "en": "Double 4 to get 8, then double again."
+    "fr": "Double 4, puis double encore, puis double une dernière fois.",
+    "en": "Double 4, then double again, then double one last time."
    },
    "explain": {
     "fr": "8 × 4 : 4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32.",
@@ -6440,7 +6440,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "numeric",
    "grade": 3,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Léa compte les pansements du grand placard.",
     "en": "Lea counts the bandages in the big cupboard."
@@ -7209,7 +7209,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "choice",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa cherche la bonne opération pour la fiche de stock.",
     "en": "Lea looks for the right operation for the stock card."
@@ -7469,8 +7469,8 @@
     "en": "Each first aid kit holds 9 bandages."
    },
    "prompt": {
-    "fr": "Léa prépare 3 trousses. Combien de pansements lui faut-il ?",
-    "en": "Lea prepares 3 kits. How many bandages does she need?"
+    "fr": "Chaque trousse contient 9 pansements. Léa prépare 3 trousses. Combien de pansements lui faut-il ?",
+    "en": "Each kit holds 9 bandages. Lea prepares 3 kits. How many bandages does she need?"
    },
    "choices": [
     {
@@ -7875,7 +7875,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "word",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "La table du cabinet est bien rangée.",
     "en": "The table at the office is tidy."
@@ -8275,7 +8275,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "truefalse",
    "grade": 3,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa vérifie le compte de son ami.",
     "en": "Lea checks her friend’s count."
@@ -8694,7 +8694,7 @@
    "skill": "ARI-OPE-A03b",
    "type": "match",
    "grade": 3,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Noah associe chaque rangement à son total.",
     "en": "Noah matches each arrangement with its total."
@@ -9163,8 +9163,8 @@
     "en": "Lea looks after the teddy at the toy clinic. He has 3 bandages."
    },
    "prompt": {
-    "fr": "Léa en colle 4 de plus. Combien en tout ?",
-    "en": "Lea sticks on 4 more. How many in all?"
+    "fr": "L’ourson a 3 pansements. Léa en colle 4 de plus : combien en tout ?",
+    "en": "The teddy has 3 bandages. Lea sticks on 4 more: how many in all?"
    },
    "math_text": "3 + 4 = ?",
    "visual": {
@@ -9271,8 +9271,8 @@
     "en": "Noah puts bandages in the box. There are already 8."
    },
    "prompt": {
-    "fr": "Noah en ajoute 6. Combien de pansements en tout ?",
-    "en": "Noah adds 6. How many bandages in all?"
+    "fr": "Il y a 8 pansements dans la boîte. Noah en ajoute 6 : combien en tout ?",
+    "en": "There are 8 bandages in the box. Noah adds 6: how many in all?"
    },
    "hint": {
     "fr": "Pars de 8 et compte 6 de plus.",
@@ -9603,14 +9603,14 @@
    "skill": "ARI-OPE-A02a",
    "type": "word",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "La clinique de jouets a des pansements bleus et verts.",
     "en": "The toy clinic has blue and green bandages."
    },
    "prompt": {
-    "fr": "9 pansements bleus, 8 verts. Combien en tout ?",
-    "en": "9 blue bandages, 8 green. How many in all?"
+    "fr": "Il y a 9 pansements bleus et 8 pansements verts. Combien en tout ?",
+    "en": "There are 9 blue bandages and 8 green bandages. How many in all?"
    },
    "visual": {
     "kind": "pictograph",
@@ -9956,7 +9956,7 @@
    "skill": "MES-G01",
    "type": "visual",
    "grade": 1,
-   "difficulty": 1,
+   "difficulty": 2,
    "story": {
     "fr": "Léa regarde la grande horloge de la salle d’attente.",
     "en": "Lea looks at the big waiting room clock."
@@ -10486,7 +10486,7 @@
    "skill": "MES-G01",
    "type": "word",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "La clinique ouvre à 8 h. Le premier chien arrive 2 heures plus tard.",
     "en": "The clinic opens at 8 o’clock. The first dog comes 2 hours later."
@@ -10791,7 +10791,7 @@
    "skill": "STA-03a",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Le registre montre 4 et 6 images pour deux jours.",
     "en": "The book shows 4 and 6 pictures for two days."
@@ -11126,16 +11126,16 @@
   {
    "quest": "medecine.registre",
    "skill": "STA-03a",
-   "type": "estimate",
+   "type": "numeric",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Léa regarde le registre de deux jours.",
     "en": "Lea looks at the visit book for two days."
    },
    "prompt": {
-    "fr": "Environ combien de visites ces deux jours ?",
-    "en": "About how many visits over the two days?"
+    "fr": "Combien de visites ces deux jours en tout ?",
+    "en": "How many visits over the two days in all?"
    },
    "visual": {
     "kind": "grid",
@@ -11307,12 +11307,12 @@
     }
    },
    "hint": {
-    "fr": "Arrondis chaque nombre à la dizaine proche.",
-    "en": "Round each number to a near ten."
+    "fr": "Additionne les visites des deux jours.",
+    "en": "Add the visits of the two days."
    },
    "explain": {
-    "fr": "9 est proche de 10, 11 aussi : environ 20 visites.",
-    "en": "9 is near 10, so is 11: about 20 visits."
+    "fr": "9 + 11 = 20. Il y a eu 20 visites.",
+    "en": "9 + 11 = 20. There were 20 visits."
    },
    "tags": [
     "pictograph",
@@ -11336,10 +11336,8 @@
    "author": "numerix-content-medecine",
    "version": 1,
    "answer": {
-    "kind": "range",
-    "min": 18,
-    "max": 22,
-    "exact_for_check": 20,
+    "kind": "numeric",
+    "value": 20,
     "calc": "9+11"
    },
    "common_errors": [
@@ -11355,12 +11353,12 @@
    "id": "medecine.registre.006",
    "reaction": {
     "right": {
-     "fr": "9 est proche de 10 et 11 aussi : environ 20 visites. Tu as bien arrondi.",
-     "en": "9 is close to 10 and so is 11: about 20 visits. You rounded well."
+     "fr": "9 plus 11 font 20 visites. Tu as bien additionné.",
+     "en": "9 plus 11 is 20 visits. You added well."
     },
     "wrong": {
-     "fr": "Chaque jour est proche d’une dizaine. Additionne les deux dizaines.",
-     "en": "Each day is close to a ten. Add the two tens."
+     "fr": "Additionne les visites des deux jours.",
+     "en": "Add the visits of the two days."
     }
    }
   },
@@ -11459,7 +11457,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "choice",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Noah colle des étoiles de courage, 5 à la fois.",
     "en": "Noah sticks courage stars on a chart, 5 at a time."
@@ -11568,14 +11566,14 @@
    "skill": "ARI-SEN-A01c",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Une boîte contient 10 autocollants de courage.",
     "en": "One box holds 10 courage stickers."
    },
    "prompt": {
-    "fr": "Léa a 3 boîtes. Combien d’autocollants en tout ?",
-    "en": "Lea has 3 boxes. How many stickers in all?"
+    "fr": "Chaque boîte a 10 autocollants. Léa a 3 boîtes : combien en tout ?",
+    "en": "Each box has 10 stickers. Lea has 3 boxes: how many in all?"
    },
    "hint": {
     "fr": "Compte de 10 en 10 : 10, 20.",
@@ -11666,7 +11664,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa compte de 2 en 2 devant les gants.",
     "en": "Lea counts by 2s in front of the gloves."
@@ -11739,7 +11737,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "order",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Noah compte de 10 en 10 sur une grande règle de la clinique.",
     "en": "Noah counts by 10s on the clinic’s big ruler."
@@ -11749,8 +11747,8 @@
     "en": "Put these numbers from smallest to biggest."
    },
    "hint": {
-    "fr": "Compte de 10 en 10 : lequel vient en premier ?",
-    "en": "Count by 10s: which comes first?"
+    "fr": "Compare les nombres : lequel est le plus petit ?",
+    "en": "Compare the numbers: which one is the smallest?"
    },
    "explain": {
     "fr": "En comptant de 10 en 10 : 20, 30, 40, 50.",
@@ -11880,14 +11878,14 @@
    "skill": "ARI-SEN-A01c",
    "type": "word",
    "grade": 1,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Chaque boîte de la clinique contient 5 pansements.",
     "en": "Each clinic box holds 5 bandages."
    },
    "prompt": {
-    "fr": "Léa ouvre 6 boîtes. Combien de pansements en tout ?",
-    "en": "Lea opens 6 boxes. How many bandages in all?"
+    "fr": "Chaque boîte a 5 pansements. Léa ouvre 6 boîtes : combien en tout ?",
+    "en": "Each box has 5 bandages. Lea opens 6 boxes: how many in all?"
    },
    "visual": {
     "kind": "pictograph",
@@ -11986,7 +11984,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "match",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Léa complète les suites de nombres de la clinique.",
     "en": "Lea completes the number patterns of the clinic."
@@ -12563,14 +12561,14 @@
    "skill": "ARI-OPE-A06a",
    "type": "choice",
    "grade": 4,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Chaque chat de la clinique reçoit 8 biscuits par jour.",
     "en": "Each cat at the clinic gets 8 treats a day."
    },
    "prompt": {
-    "fr": "Combien de biscuits faut-il pour 5 chats en une journée ?",
-    "en": "How many treats are needed for 5 cats in one day?"
+    "fr": "Chaque chat reçoit 8 biscuits par jour. Combien de biscuits faut-il pour 5 chats en une journée ?",
+    "en": "Each cat gets 8 treats a day. How many treats are needed for 5 cats in one day?"
    },
    "hint": {
     "fr": "Compte 5 groupes de 8.",
@@ -12993,8 +12991,8 @@
     "en": "A rabbit at the clinic eats carrots at each meal."
    },
    "prompt": {
-    "fr": "Il mange 3 carottes par repas, 4 repas par jour. Combien de carottes en 2 jours ?",
-    "en": "He eats 3 carrots a meal, 4 meals a day. How many carrots in 2 days?"
+    "fr": "Le lapin mange 3 carottes par repas, 4 repas par jour. Combien de carottes en 2 jours ?",
+    "en": "The rabbit eats 3 carrots a meal, 4 meals a day. How many carrots in 2 days?"
    },
    "hint": {
     "fr": "Cherche d’abord les carottes d’une journée.",
@@ -13906,12 +13904,12 @@
    "grade": 4,
    "difficulty": 5,
    "story": {
-    "fr": "La clinique a 6 sacs de 25 croquettes. Trois chatons à adopter n’en reçoivent pas.",
-    "en": "The clinic has 6 bags of 25 pieces of kibble. Three kittens up for adoption get none."
+    "fr": "La clinique prépare le repas de ses patients.",
+    "en": "The clinic gets its patients’ meal ready."
    },
    "prompt": {
-    "fr": "Elle donne 7 croquettes à chacun de ses 9 patients. Combien lui en reste-t-il ?",
-    "en": "She gives 7 pieces to each of her 9 patients. How many are left?"
+    "fr": "La clinique a 6 sacs de 25 croquettes. Elle donne 7 croquettes à chacun de ses 9 patients. Combien lui en reste-t-il ?",
+    "en": "The clinic has 6 bags of 25 pieces of kibble. It gives 7 pieces to each of its 9 patients. How many are left?"
    },
    "hint": {
     "fr": "Trouve le départ, puis ce qui est donné.",
@@ -14008,8 +14006,8 @@
     "en": "The clinic’s wall thermometer is noted every hour."
    },
    "prompt": {
-    "fr": "Quelle est la température de la salle à 10 h ?",
-    "en": "What is the room temperature at 10 o’clock?"
+    "fr": "Quelle est la température de la salle à 10 h, en degrés ?",
+    "en": "What is the room temperature at 10 o’clock, in degrees?"
    },
    "visual": {
     "kind": "bars",
@@ -14348,7 +14346,7 @@
    "skill": "STA-03b",
    "type": "truefalse",
    "grade": 4,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le tableau donne la masse du chaton pendant quatre semaines.",
     "en": "The table gives the kitten’s mass over four weeks."
@@ -14546,14 +14544,14 @@
    "skill": "STA-03b",
    "type": "word",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
-    "fr": "À 8 h, la salle d’attente est à 18 degrés. Elle se réchauffe de 2 degrés à chaque heure.",
-    "en": "At 8 o’clock the waiting room is at 18 degrees. It warms up by 2 degrees every hour."
+    "fr": "La salle d’attente se réchauffe pendant la matinée.",
+    "en": "The waiting room warms up during the morning."
    },
    "prompt": {
-    "fr": "À quelle heure atteint-elle 24 degrés ? Écris l’heure, sans les minutes.",
-    "en": "At what time does it reach 24 degrees? Write the hour, without minutes."
+    "fr": "La salle est à 18 degrés à 8 h et se réchauffe de 2 degrés par heure. À quelle heure atteint-elle 24 degrés ? Écris l’heure, sans les minutes.",
+    "en": "The room is at 18 degrees at 8 o’clock and warms up by 2 degrees every hour. At what time does it reach 24 degrees? Write the hour, without minutes."
    },
    "visual": {
     "kind": "bars",
@@ -15050,8 +15048,8 @@
     "en": "There are 23 bandages to put in kits of 5."
    },
    "prompt": {
-    "fr": "Combien de trousses pleines, et combien de pansements restent ?",
-    "en": "How many full kits, and how many bandages are left over?"
+    "fr": "Il y a 23 pansements à ranger dans des trousses de 5. Combien de trousses pleines peut-on faire ?",
+    "en": "There are 23 bandages to put in kits of 5. How many full kits can we make?"
    },
    "hint": {
     "fr": "Compte de 5 en 5 sans dépasser 23.",
@@ -15084,11 +15082,8 @@
    "version": 1,
    "answer": {
     "kind": "numeric",
-    "value": [
-     4,
-     3
-    ],
-    "calc": "divmod(23,5)"
+    "value": 4,
+    "calc": "(23-3)/5"
    },
    "id": "medecine.trousses.002",
    "visual": {
@@ -15300,14 +15295,14 @@
    "skill": "ARI-OPE-A07a",
    "type": "choice",
    "grade": 4,
-   "difficulty": 2,
+   "difficulty": 3,
    "story": {
     "fr": "Noah range 29 gants dans des boîtes de 6.",
     "en": "Noah puts 29 gloves into boxes of 6."
    },
    "prompt": {
-    "fr": "Combien de boîtes sont pleines ?",
-    "en": "How many boxes are full?"
+    "fr": "Noah range 29 gants dans des boîtes de 6. Combien de boîtes sont pleines ?",
+    "en": "Noah puts 29 gloves into boxes of 6. How many boxes are full?"
    },
    "hint": {
     "fr": "Compte de 6 en 6 sans dépasser 29.",
@@ -15636,14 +15631,14 @@
    "skill": "ARI-OPE-A07a",
    "type": "word",
    "grade": 4,
-   "difficulty": 3,
+   "difficulty": 4,
    "story": {
     "fr": "Chaque groupe de 8 pansements va dans une trousse. Même une trousse à moitié pleine compte.",
     "en": "Every group of 8 bandages goes into one kit. Even a half-full kit counts."
    },
    "prompt": {
-    "fr": "Léa a 50 pansements. Combien de trousses lui faut-il pour tout ranger ?",
-    "en": "Lea has 50 bandages. How many kits does she need to store them all?"
+    "fr": "Léa a 50 pansements et 8 vont dans chaque trousse. Combien de trousses lui faut-il pour tout ranger ?",
+    "en": "Lea has 50 bandages and 8 go in each kit. How many kits does she need to store them all?"
    },
    "hint": {
     "fr": "Que fait-on des pansements qui restent ?",
@@ -16121,8 +16116,8 @@
     "en": "Noah puts 34 bandages into boxes of 6."
    },
    "prompt": {
-    "fr": "Noah dit qu’il reste 4 pansements seuls. Vrai ou faux ?",
-    "en": "Noah says 4 bandages are left alone. True or false?"
+    "fr": "Noah range 34 pansements dans des boîtes de 6. Il dit qu’il reste 4 pansements seuls. Vrai ou faux ?",
+    "en": "Noah puts 34 bandages into boxes of 6. He says 4 bandages are left alone. True or false?"
    },
    "hint": {
     "fr": "Compte de 6 en 6 jusqu’à 34.",
@@ -17651,8 +17646,8 @@
     "en": "The waiting room floor has 8 rows of 7 tiles."
    },
    "prompt": {
-    "fr": "Un tapis de 3 rangées de 4 carreaux le recouvre en partie. Combien de carreaux restent visibles ?",
-    "en": "A mat of 3 rows of 4 tiles covers part of it. How many tiles stay visible?"
+    "fr": "Le sol a 8 rangées de 7 carreaux. Un tapis de 3 rangées de 4 carreaux couvre une partie du sol. Combien de carreaux restent visibles ?",
+    "en": "The floor has 8 rows of 7 tiles. A mat of 3 rows of 4 tiles covers part of the floor. How many tiles stay visible?"
    },
    "hint": {
     "fr": "Aire du sol, puis aire du tapis.",
@@ -18180,7 +18175,7 @@
    "skill": "MES-B01b",
    "type": "estimate",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "La clinique veut carreler une grande salle de soins.",
     "en": "The clinic wants to tile a big treatment room."
@@ -19773,14 +19768,14 @@
    "skill": "MES-B01b",
    "type": "word",
    "grade": 4,
-   "difficulty": 5,
+   "difficulty": 4,
    "story": {
     "fr": "Le grand tapis de la clinique couvre 9 rangées de 8 carreaux. Chaque carreau est bleu ou jaune.",
     "en": "The clinic’s big mat covers 9 rows of 8 tiles. Each tile is blue or yellow."
    },
    "prompt": {
-    "fr": "Il y a 25 carreaux jaunes. Combien de carreaux sont bleus ?",
-    "en": "There are 25 yellow tiles. How many tiles are blue?"
+    "fr": "Le tapis a 9 rangées de 8 carreaux. 25 carreaux sont jaunes. Combien sont bleus ?",
+    "en": "The mat has 9 rows of 8 tiles. 25 tiles are yellow. How many are blue?"
    },
    "hint": {
     "fr": "Trouve tous les carreaux, puis enlève les jaunes.",
@@ -20442,8 +20437,8 @@
     "en": "Lea looks after a toy giraffe. She has 5 bandages."
    },
    "prompt": {
-    "fr": "Léa en colle 3 de plus. Combien en tout ?",
-    "en": "Lea sticks on 3 more. How many in all?"
+    "fr": "La girafe a 5 pansements. Léa en colle 3 de plus : combien en tout ?",
+    "en": "The giraffe has 5 bandages. Lea sticks on 3 more: how many in all?"
    },
    "visual": {
     "kind": "pictograph",
@@ -20667,7 +20662,7 @@
    "skill": "MES-G01",
    "type": "visual",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa lit l’heure du couloir de la clinique.",
     "en": "Lea reads the time in the clinic hallway."
@@ -20758,7 +20753,7 @@
    "skill": "MES-G01",
    "type": "truefalse",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Noah regarde l’horloge de la salle de soins.",
     "en": "Noah looks at the treatment room clock."
@@ -20824,7 +20819,7 @@
    "skill": "STA-03a",
    "type": "visual",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa lit le registre de jeudi et de vendredi.",
     "en": "Lea reads the book for Thursday and Friday."
@@ -21087,7 +21082,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "numeric",
    "grade": 1,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Léa range des gants de la clinique.",
     "en": "Lea tidies the clinic gloves."
@@ -21185,7 +21180,7 @@
    "skill": "ARI-SEN-A01c",
    "type": "choice",
    "grade": 1,
-   "difficulty": 2,
+   "difficulty": 1,
    "story": {
     "fr": "Noah colle des étiquettes sur les boîtes de la clinique.",
     "en": "Noah sticks labels on the clinic boxes."
@@ -21434,14 +21429,14 @@
    "skill": "ARI-OPE-A06a",
    "type": "word",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Six chiots de la clinique reçoivent des biscuits.",
     "en": "Six puppies at the clinic get treats."
    },
    "prompt": {
-    "fr": "Chacun en reçoit 4 par jour. Combien de biscuits en 3 jours ?",
-    "en": "Each gets 4 a day. How many treats in 3 days?"
+    "fr": "Six chiots reçoivent chacun 4 biscuits par jour. Combien de biscuits en 3 jours ?",
+    "en": "Six puppies get 4 treats each a day. How many treats in 3 days?"
    },
    "visual": {
     "kind": "pictograph",
@@ -21532,7 +21527,7 @@
    "skill": "STA-03b",
    "type": "visual",
    "grade": 4,
-   "difficulty": 3,
+   "difficulty": 2,
    "story": {
     "fr": "Le diagramme montre la température de la salle d’attente.",
     "en": "The chart shows the waiting room temperature."
@@ -21650,14 +21645,14 @@
    "skill": "STA-03b",
    "type": "truefalse",
    "grade": 4,
-   "difficulty": 4,
+   "difficulty": 3,
    "story": {
     "fr": "Le tableau donne la masse d’un autre chaton à trois semaines.",
     "en": "The table gives another kitten’s mass at three weeks."
    },
    "prompt": {
-    "fr": "Vrai ou faux : il a pris plus de 100 g entre les semaines 1 et 3.",
-    "en": "True or false: he gained more than 100 g between weeks 1 and 3."
+    "fr": "Vrai ou faux : le chaton a pris plus de 100 g entre les semaines 1 et 3.",
+    "en": "True or false: the kitten gained more than 100 g between weeks 1 and 3."
    },
    "visual": {
     "kind": "grid",
@@ -21693,8 +21688,8 @@
     }
    },
    "hint": {
-    "fr": "Cherche l’écart entre la semaine 1 et la semaine 3.",
-    "en": "Find the gap between week 1 and week 3."
+    "fr": "Cherche l’écart entre la semaine 1 et la semaine 3, puis compare-le à 100 g.",
+    "en": "Find the gap between week 1 and week 3, then compare it with 100 g."
    },
    "explain": {
     "fr": "450 - 310 = 140. C’est plus de 100 g : c’est vrai.",
@@ -21748,8 +21743,8 @@
     "en": "Noah puts 38 gloves into boxes of 7."
    },
    "prompt": {
-    "fr": "Combien de gants restent seuls ?",
-    "en": "How many gloves are left over?"
+    "fr": "Noah range 38 gants dans des boîtes de 7. Combien de gants restent seuls ?",
+    "en": "Noah puts 38 gloves into boxes of 7. How many gloves are left over?"
    },
    "visual": {
     "kind": "grid",

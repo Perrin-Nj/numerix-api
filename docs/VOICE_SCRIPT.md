@@ -201,7 +201,7 @@ Numa est une chouette chaleureuse, curieuse et douce, avec une pointe de jeu. Vo
 | 151 | d.chapter.construction.perimetre | Le tour du plancher. | W | 2.5 | [ ] |
 | 152 | d.chapter.construction.surface | Le mur à peindre. | W | 2.5 | [ ] |
 | 153 | d.chapter.construction.regles | La règle et le mètre. | W | 3 | [ ] |
-| 154 | d.chapter.medecine.doses | Les doses de la clinique. | W | 3 | [ ] |
+| 154 | d.chapter.medecine.doses | Le jardin de la clinique. | W | 3 | [ ] |
 | 155 | d.chapter.medecine.poids | Peser les patients. | W | 2.5 | [ ] |
 | 156 | d.chapter.medecine.horaire | L’horaire des visites. | W | 2.5 | [ ] |
 | 157 | d.chapter.medecine.dossier | Le dossier des visites. | W | 2.5 | [ ] |
@@ -766,7 +766,7 @@ Numa is a warm, curious, kind owl with a little playfulness. Natural Canadian En
 | 151 | d.chapter.construction.perimetre | Around the floor. | W | 2.5 | [ ] |
 | 152 | d.chapter.construction.surface | The wall to paint. | W | 2.5 | [ ] |
 | 153 | d.chapter.construction.regles | The ruler and the metre stick. | W | 3.5 | [ ] |
-| 154 | d.chapter.medecine.doses | Clinic doses. | W | 2 | [ ] |
+| 154 | d.chapter.medecine.doses | The clinic garden. | W | 2 | [ ] |
 | 155 | d.chapter.medecine.poids | Weighing the patients. | W | 2.5 | [ ] |
 | 156 | d.chapter.medecine.horaire | Check-up times. | W | 2 | [ ] |
 | 157 | d.chapter.medecine.dossier | The visit records. | W | 2.5 | [ ] |
