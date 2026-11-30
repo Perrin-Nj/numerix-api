@@ -87,15 +87,17 @@ func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
 	if len(approvedScenes) == 0 {
 		t.Fatal("no approved scene ids")
 	}
-	for grade := 1; grade <= 4; grade++ {
-		r := playScenes(t, f, grade, "espace", 60)
-		if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 60 {
-			t.Fatalf("grade %d: %d beats, no_question=%d start=%d %v", grade, r.beats, r.noQuestion, r.startFail, r.problems)
+	for _, world := range []string{"espace", "echecs"} {
+		for grade := 1; grade <= 4; grade++ {
+			r := playScenes(t, f, grade, world, 60)
+			if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 60 {
+				t.Fatalf("%s grade %d: %d beats, no_question=%d start=%d %v", world, grade, r.beats, r.noQuestion, r.startFail, r.problems)
+			}
+			if r.plain > 0 {
+				t.Fatalf("%s grade %d: %d beats without an approved scene", world, grade, r.plain)
+			}
+			t.Logf("%s grade %d: %d beats, %d distinct approved questions", world, grade, r.beats, len(r.ids))
 		}
-		if r.plain > 0 {
-			t.Fatalf("grade %d: %d beats without an approved scene", grade, r.plain)
-		}
-		t.Logf("grade %d: %d beats, %d distinct approved questions", grade, r.beats, len(r.ids))
 	}
 }
 
@@ -109,26 +111,67 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 	}{
 		{"flag off", func(p *appconfig.Platform) { p.ScenesEnabled = false }},
 		{"world not listed", func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{"medecine"} }},
+		{"world not listed (echecs and espace out)", func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{"nature"} }},
 		{"empty list", func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{} }},
 	} {
 		t.Run(c.name, func(t *testing.T) {
 			f := sceneFixture(t, c.mut)
-			r := playScenes(t, f, 3, "espace", 100)
-			if r.plain == 0 {
-				t.Fatalf("espace served only scene questions (%d beats): the rule must not apply", r.beats)
+			for _, world := range []string{"espace", "echecs"} {
+				r := playScenes(t, f, 3, world, 100)
+				if r.plain == 0 {
+					t.Fatalf("%s served only scene questions (%d beats): the rule must not apply", world, r.beats)
+				}
 			}
 		})
 	}
 }
 
-// A listed world with no approved question keeps playing as before (echecs and medecine have none).
+// A listed world with no approved question keeps playing as before (medecine has none, and is in the default list).
 func TestSceneOnlyListedWorldWithoutApprovedPlaysAsBefore(t *testing.T) {
 	if testing.Short() {
 		t.Skip("simulation")
 	}
-	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{"echecs"} })
-	if r := playScenes(t, f, 3, "echecs", 20); r.beats < 20 || len(r.problems) > 0 {
-		t.Fatalf("echecs: %d beats %v", r.beats, r.problems)
+	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{"medecine"} })
+	for grade := 1; grade <= 4; grade++ {
+		r := playScenes(t, f, grade, "medecine", 40)
+		if r.beats < 40 || len(r.problems) > 0 {
+			t.Fatalf("medecine grade %d: %d beats %v", grade, r.beats, r.problems)
+		}
+		if r.plain == 0 {
+			t.Fatalf("medecine grade %d served only scene questions: it has no approved scene, the rule must not apply", grade)
+		}
+	}
+	var n int
+	_ = f.s.Store.R.QueryRow(`SELECT COUNT(*) FROM bank_questions WHERE world_id = 'medecine' AND COALESCE(scene,'') <> ''`).Scan(&n)
+	if n != 0 {
+		t.Fatalf("medecine carries %d scene documents, want 0", n)
+	}
+	for id := range approvedScenes {
+		if strings.HasPrefix(id, "medecine.") {
+			t.Fatalf("medecine id %s is approved", id)
+		}
+	}
+}
+
+// The approved chess pool per grade (the 44 reviewed 3D scenes): 14, 11, 12 and 7.
+func TestApprovedEchecsPoolPerGrade(t *testing.T) {
+	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
+	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'echecs' AND status = 'published' AND COALESCE(scene,'') <> ''`)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer rows.Close()
+	per := map[int]int{}
+	for rows.Next() {
+		var id string
+		var g int
+		_ = rows.Scan(&id, &g)
+		if approvedScenes[id] {
+			per[g]++
+		}
+	}
+	if want := map[int]int{1: 14, 2: 11, 3: 12, 4: 7}; fmt.Sprint(per) != fmt.Sprint(want) {
+		t.Fatalf("approved echecs scene questions per grade = %v, want %v", per, want)
 	}
 }
 
