@@ -59,7 +59,7 @@ type Platform struct {
 	GradePriorStep float64  `json:"grade_prior_step"`
 	// ScenesEnabled lets the beat carry the 3D scene spec of an approved question (seed/scene/approved.json). Off by default.
 	ScenesEnabled bool `json:"scenes_enabled"`
-	// ScenesOnlyWorlds serve only questions with an approved 3D scene while ScenesEnabled is on. Default: espace.
+	// ScenesOnlyWorlds serve only questions with an approved 3D scene while ScenesEnabled is on. Default: espace, echecs, medecine (a listed world with no approved scene plays as before).
 	ScenesOnlyWorlds []string `json:"scenes_only_worlds"`
 }
 
@@ -70,7 +70,7 @@ func platformDefault(welcomeGift bool) Platform {
 	limit := 60
 	return Platform{CardThresholdPct: 70, UnpaidPolicy: "block", TrialDays: 14, DailyTimeLimitMinutesDefault: &limit,
 		ReminderHourLocal: 17, ExpiringWarningDays: 7, DefaultLocale: "fr-CA", DailyGoalDefault: 1, WelcomeGift: welcomeGift,
-		DefaultWorlds: []string{"echecs", "medecine", "espace"}, ReadyWorlds: []string{"echecs", "medecine", "espace"}, ScenesOnlyWorlds: []string{"espace"},
+		DefaultWorlds: []string{"echecs", "medecine", "espace"}, ReadyWorlds: []string{"echecs", "medecine", "espace"}, ScenesOnlyWorlds: []string{"espace", "echecs", "medecine"},
 		RetryEnabled: true, GradeWindow: true, GradePriorBase: 0.25, GradePriorStep: 0.15,
 		Features: map[string]bool{"feed": true, "challenges": true, "push": false, "payments": true}}
 }
