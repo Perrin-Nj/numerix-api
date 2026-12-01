@@ -43,6 +43,15 @@
     {"code": "mis_order", "desc": {"fr": "Se trompe dans l’ordre demandé", "en": "Gets the requested order wrong"}},
     {"code": "mis_match", "desc": {"fr": "Associe des éléments qui ne vont pas ensemble", "en": "Pairs items that do not belong together"}},
     {"code": "mis_estimate_exact", "desc": {"fr": "Cherche le résultat exact au lieu d’estimer", "en": "Looks for the exact result instead of estimating"}},
-    {"code": "mis_estimate_rounding", "desc": {"fr": "Arrondit au mauvais rang", "en": "Rounds to the wrong place"}}
+    {"code": "mis_estimate_rounding", "desc": {"fr": "Arrondit au mauvais rang", "en": "Rounds to the wrong place"}},
+    {"code": "mis_en_similar", "desc": {"fr": "Confond avec un mot anglais qui se ressemble", "en": "Mixes up a look-alike English word"}},
+    {"code": "mis_en_spelling", "desc": {"fr": "Se trompe dans l'écriture d'un mot anglais", "en": "Misspells an English word"}},
+    {"code": "mis_en_plural", "desc": {"fr": "Oublie le pluriel anglais", "en": "Forgets the English plural"}},
+    {"code": "mis_en_article", "desc": {"fr": "Confond a et an", "en": "Mixes up a and an"}},
+    {"code": "mis_en_opposite", "desc": {"fr": "Confond contraire et mot proche", "en": "Mixes up an opposite and a similar word"}},
+    {"code": "mis_en_number_word", "desc": {"fr": "Confond deux mots de nombres proches", "en": "Mixes up two similar number words"}},
+    {"code": "mis_en_preposition", "desc": {"fr": "Confond in, on et under", "en": "Mixes up in, on and under"}},
+    {"code": "mis_en_time", "desc": {"fr": "Se trompe en lisant l'heure en anglais", "en": "Misreads the time in English"}},
+    {"code": "mis_en_verb_s", "desc": {"fr": "Oublie le s du verbe après he ou she", "en": "Forgets the s on the verb after he or she"}}
   ]
 }

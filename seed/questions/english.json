@@ -1,51 +1,3939 @@
 {
-  "world": "english",
-  "schema": 1,
-  "questions": [
+ "world": "english",
+ "schema": 1,
+ "questions": [
+  {
+   "id": "english.club.001",
+   "quest": "english.club",
+   "skill": "ARI-OPE-A02a",
+   "type": "numeric",
+   "grade": 1,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Noah rejoint le club de lecture en anglais.",
+    "en": "Noah joins the reading club."
+   },
+   "prompt": {
+    "fr": "Il lit 4 mots sur le tableau, puis 3 mots de plus. Combien de mots a-t-il lus ?",
+    "en": "He reads 4 words on the board, then 3 more words. How many words did he read?"
+   },
+   "math_text": "4 + 3 = ?",
+   "answer": {
+    "kind": "numeric",
+    "value": 7,
+    "calc": "4+3"
+   },
+   "common_errors": [
     {
-      "id": "english.club.001", "quest": "english.club", "skill": "ARI-OPE-A02a", "type": "numeric", "grade": 1, "difficulty": 2, "style": "context",
-      "story": {"fr": "Noah rejoint le club de lecture en anglais.", "en": "Noah joins the reading club."},
-      "prompt": {"fr": "Il lit 4 mots sur le tableau, puis 3 mots de plus. Combien de mots a-t-il lus ?", "en": "He reads 4 words on the board, then 3 more words. How many words did he read?"},
-      "math_text": "4 + 3 = ?",
-      "answer": {"kind": "numeric", "value": 7, "calc": "4+3"},
-      "common_errors": [
-        {"value": 6, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Compte encore les mots de plus.", "en": "Close! Count the extra words once more."}},
-        {"value": 1, "misconception": "mis_subtract_instead_of_add", "feedback": {"fr": "Les mots s’ajoutent : on additionne.", "en": "The words come together, so we add."}}
-      ],
-      "hint": {"fr": "Pars de 4 et avance de 3 pas.", "en": "Start at 4 and hop 3 steps."},
-      "explain": {"fr": "4 + 3 : quatre, puis cinq, six, sept.", "en": "4 + 3: four, then five, six, seven."},
-      "tags": ["reading-club", "add-within-20", "words"],
-      "status": "published", "author": "numerix-3w", "version": 1
+     "value": 6,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Compte encore les mots de plus.",
+      "en": "Close! Count the extra words once more."
+     }
     },
     {
-      "id": "english.club.002", "quest": "english.club", "skill": "ARI-OPE-A02a", "type": "choice", "grade": 3, "difficulty": 3, "style": "context",
-      "story": {"fr": "Emma lit une histoire à toute la classe.", "en": "Emma reads a story to the whole class."},
-      "prompt": {"fr": "Elle lit 14 pages lundi et 9 pages mardi. Combien de pages en tout ?", "en": "She reads 14 pages on Monday and 9 pages on Tuesday. How many pages in all?"},
-      "choices": [
-        {"id": "a", "text": {"fr": "13", "en": "13"}, "misconception": "mis_forgot_carry"},
-        {"id": "b", "text": {"fr": "23", "en": "23"}},
-        {"id": "c", "text": {"fr": "5", "en": "5"}, "misconception": "mis_subtract_instead_of_add"},
-        {"id": "d", "text": {"fr": "24", "en": "24"}, "misconception": "mis_off_by_one"}
-      ],
-      "answer": {"kind": "choice", "correct": "b", "calc_choice": {"b": "14+9"}},
-      "hint": {"fr": "Ajoute d’abord les unités : 4 et 9.", "en": "Add the ones first: 4 and 9."},
-      "explain": {"fr": "14 + 9 = 14 + 6 + 3, donc 20 + 3 = 23.", "en": "14 + 9 = 14 + 6 + 3, so 20 + 3 = 23."},
-      "tags": ["reading-club", "pages", "add-within-100"],
-      "status": "published", "author": "numerix-3w", "version": 1
-    },
-    {
-      "id": "english.shelves.001", "quest": "english.shelves", "skill": "ARI-OPE-A06a", "type": "numeric", "grade": 4, "difficulty": 3, "style": "context",
-      "story": {"fr": "La bibliothèque du club a de longues étagères.", "en": "The club library has long shelves."},
-      "prompt": {"fr": "Il y a 5 étagères et chacune porte 8 livres. Combien de livres en tout ?", "en": "There are 5 shelves and each shelf holds 8 books. How many books in all?"},
-      "answer": {"kind": "numeric", "value": 40, "calc": "5*8"},
-      "common_errors": [
-        {"value": 13, "misconception": "mis_add_instead_of_multiply", "feedback": {"fr": "Les étagères sont égales : pense à des groupes de même taille.", "en": "The shelves are equal: think of groups of the same size."}},
-        {"value": 45, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Recompte les étagères une à une.", "en": "Close! Count the shelves again one by one."}}
-      ],
-      "hint": {"fr": "Compte 8, puis encore 8, cinq fois.", "en": "Count 8, then 8 again, five times."},
-      "explain": {"fr": "5 étagères de 8 livres : 8 + 8 + 8 + 8 + 8 = 40.", "en": "5 shelves of 8 books: 8 + 8 + 8 + 8 + 8 = 40."},
-      "tags": ["library", "equal-groups", "books"],
-      "status": "published", "author": "numerix-3w", "version": 1
+     "value": 1,
+     "misconception": "mis_subtract_instead_of_add",
+     "feedback": {
+      "fr": "Les mots s’ajoutent : on additionne.",
+      "en": "The words come together, so we add."
+     }
     }
-  ]
+   ],
+   "hint": {
+    "fr": "Pars de 4 et avance de 3 pas.",
+    "en": "Start at 4 and hop 3 steps."
+   },
+   "explain": {
+    "fr": "4 + 3 : quatre, puis cinq, six, sept.",
+    "en": "4 + 3: four, then five, six, seven."
+   },
+   "tags": [
+    "reading-club",
+    "add-within-20",
+    "words"
+   ],
+   "status": "published",
+   "author": "numerix-3w",
+   "version": 1
+  },
+  {
+   "id": "english.club.002",
+   "quest": "english.club",
+   "skill": "ARI-OPE-A02a",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Emma lit une histoire à toute la classe.",
+    "en": "Emma reads a story to the whole class."
+   },
+   "prompt": {
+    "fr": "Elle lit 14 pages lundi et 9 pages mardi. Combien de pages en tout ?",
+    "en": "She reads 14 pages on Monday and 9 pages on Tuesday. How many pages in all?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "13",
+      "en": "13"
+     },
+     "misconception": "mis_forgot_carry"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "23",
+      "en": "23"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "5",
+      "en": "5"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "24",
+      "en": "24"
+     },
+     "misconception": "mis_off_by_one"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b",
+    "calc_choice": {
+     "b": "14+9"
+    }
+   },
+   "hint": {
+    "fr": "Ajoute d’abord les unités : 4 et 9.",
+    "en": "Add the ones first: 4 and 9."
+   },
+   "explain": {
+    "fr": "14 + 9 = 14 + 6 + 3, donc 20 + 3 = 23.",
+    "en": "14 + 9 = 14 + 6 + 3, so 20 + 3 = 23."
+   },
+   "tags": [
+    "reading-club",
+    "pages",
+    "add-within-100"
+   ],
+   "status": "published",
+   "author": "numerix-3w",
+   "version": 1
+  },
+  {
+   "id": "english.shelves.001",
+   "quest": "english.shelves",
+   "skill": "ARI-OPE-A06a",
+   "type": "numeric",
+   "grade": 4,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "La bibliothèque du club a de longues étagères.",
+    "en": "The club library has long shelves."
+   },
+   "prompt": {
+    "fr": "Il y a 5 étagères et chacune porte 8 livres. Combien de livres en tout ?",
+    "en": "There are 5 shelves and each shelf holds 8 books. How many books in all?"
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 40,
+    "calc": "5*8"
+   },
+   "common_errors": [
+    {
+     "value": 13,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Les étagères sont égales : pense à des groupes de même taille.",
+      "en": "The shelves are equal: think of groups of the same size."
+     }
+    },
+    {
+     "value": 45,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Recompte les étagères une à une.",
+      "en": "Close! Count the shelves again one by one."
+     }
+    }
+   ],
+   "hint": {
+    "fr": "Compte 8, puis encore 8, cinq fois.",
+    "en": "Count 8, then 8 again, five times."
+   },
+   "explain": {
+    "fr": "5 étagères de 8 livres : 8 + 8 + 8 + 8 + 8 = 40.",
+    "en": "5 shelves of 8 books: 8 + 8 + 8 + 8 + 8 = 40."
+   },
+   "tags": [
+    "library",
+    "equal-groups",
+    "books"
+   ],
+   "status": "published",
+   "author": "numerix-3w",
+   "version": 1
+  },
+  {
+   "id": "english.words.001",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Une carte image est posée sur la table.",
+    "en": "A picture card lies on the table."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais va avec l'image ?",
+    "en": "Which English word fits the picture?"
+   },
+   "hint": {
+    "fr": "Regarde l'animal et pense à son nom en anglais.",
+    "en": "Look at the animal and think of its English name."
+   },
+   "explain": {
+    "fr": "Le chien se dit dog en anglais.",
+    "en": "The animal on the card is a dog."
+   },
+   "tags": [
+    "animals",
+    "picture-word"
+   ],
+   "retry_hint": {
+    "fr": "Regarde bien les oreilles et la queue de l'animal.",
+    "en": "Look at the ears and the tail of the animal."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "cat",
+      "en": "cat"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "dog",
+      "en": "dog"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "fish",
+      "en": "fish"
+     },
+     "random": true
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.002",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "match",
+   "grade": 1,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Trois cartes de fruits attendent leur mot.",
+    "en": "Three fruit cards wait for their words."
+   },
+   "prompt": {
+    "fr": "Relie chaque fruit à son mot anglais.",
+    "en": "Match each fruit to its English word."
+   },
+   "hint": {
+    "fr": "Commence par le fruit que tu reconnais le mieux.",
+    "en": "Start with the fruit you know best."
+   },
+   "explain": {
+    "fr": "pomme = apple, banane = banana, fraise = strawberry.",
+    "en": "apple, banana and strawberry are the three fruits."
+   },
+   "tags": [
+    "fruits",
+    "matching"
+   ],
+   "retry_hint": {
+    "fr": "Compare le nombre de lettres et le début de chaque mot.",
+    "en": "Compare the length and the start of each word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "la pomme",
+       "en": "Picture 1"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "la banane",
+       "en": "Picture 2"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "la fraise",
+       "en": "Picture 3"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r2",
+      "text": {
+       "fr": "banana",
+       "en": "banana"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "strawberry",
+       "en": "strawberry"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "apple",
+       "en": "apple"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "english.words.003",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Une balle est posée sur le tapis.",
+    "en": "A ball lies on the mat."
+   },
+   "prompt": {
+    "fr": "De quelle couleur est la balle ?",
+    "en": "What colour is the ball?"
+   },
+   "hint": {
+    "fr": "Regarde la balle, pas le tapis.",
+    "en": "Look at the ball, not the mat."
+   },
+   "explain": {
+    "fr": "La balle est blue, bleue.",
+    "en": "The ball is blue."
+   },
+   "tags": [
+    "colours",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Pense au ciel ou à la mer.",
+    "en": "Think of the sky or the sea."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "green",
+      "en": "green"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "black",
+      "en": "black"
+     },
+     "random": true
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "blue",
+      "en": "blue"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.words.004",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "truefalse",
+   "grade": 1,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "La carte image montre une pomme rouge.",
+    "en": "The picture card shows a red apple."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : This is a banana.",
+    "en": "True or false: This is a banana."
+   },
+   "hint": {
+    "fr": "Compare le mot avec l'image.",
+    "en": "Compare the word with the picture."
+   },
+   "explain": {
+    "fr": "This is an apple, donc la phrase est fausse.",
+    "en": "The picture shows an apple, so the sentence is false."
+   },
+   "tags": [
+    "fruits",
+    "this-is"
+   ],
+   "retry_hint": {
+    "fr": "Lis le mot, puis regarde la forme du fruit.",
+    "en": "Read the word, then look at the shape of the fruit."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_en_similar"
+   }
+  },
+  {
+   "id": "english.words.005",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Un grand animal gris à trompe est dessiné sur une carte.",
+    "en": "A grey animal with a trunk is drawn on a big card."
+   },
+   "prompt": {
+    "fr": "Quelle est la bonne écriture du mot ?",
+    "en": "Which spelling is correct?"
+   },
+   "hint": {
+    "fr": "Compare lettre après lettre avec les mots proposés.",
+    "en": "Compare letter after letter."
+   },
+   "explain": {
+    "fr": "Le mot elephant s'écrit avec ph.",
+    "en": "The word elephant is written with ph."
+   },
+   "tags": [
+    "animals",
+    "spelling"
+   ],
+   "retry_hint": {
+    "fr": "Regarde le milieu du mot, là où les lettres changent.",
+    "en": "Look at the middle of the word, where the letters change."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "elefant",
+      "en": "elefant"
+     },
+     "misconception": "mis_en_spelling"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "elephant",
+      "en": "elephant"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "elephent",
+      "en": "elephent"
+     },
+     "misconception": "mis_en_spelling"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.counting.001",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 1,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Des pommes sont rangées sur une étagère.",
+    "en": "Apples are lined up on a shelf."
+   },
+   "prompt": {
+    "fr": "Combien de pommes vois-tu ?",
+    "en": "How many apples can you see?"
+   },
+   "hint": {
+    "fr": "Touche chaque pomme une seule fois en comptant.",
+    "en": "Touch each apple once as you count."
+   },
+   "explain": {
+    "fr": "One, two, three, four : four apples.",
+    "en": "One, two, three, four: four apples."
+   },
+   "tags": [
+    "numbers",
+    "count-objects"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "4"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Recompte en touchant chaque pomme.",
+      "en": "Close! Count again and touch each apple."
+     }
+    },
+    {
+     "value": 5,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Une pomme de trop. Touche chaque pomme une fois.",
+      "en": "One apple too many. Touch each apple once."
+     }
+    }
+   ]
+  },
+  {
+   "id": "english.counting.002",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Des étoiles brillent sur la carte.",
+    "en": "Stars shine on the card."
+   },
+   "prompt": {
+    "fr": "Compte les étoiles. Quel mot anglais donne leur nombre ?",
+    "en": "Count the stars. Which word gives their number?"
+   },
+   "hint": {
+    "fr": "Compte les étoiles une à une, puis cherche le mot.",
+    "en": "Count the stars one by one, then find the word."
+   },
+   "explain": {
+    "fr": "Il y a sept étoiles : seven.",
+    "en": "There are seven stars: seven."
+   },
+   "tags": [
+    "numbers",
+    "count-objects"
+   ],
+   "retry_hint": {
+    "fr": "Recompte doucement, un mot proche peut tromper.",
+    "en": "Count again slowly, a close word can trick you."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "seven",
+      "en": "seven"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "six",
+      "en": "six"
+     },
+     "misconception": "mis_off_by_one"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "eleven",
+      "en": "eleven"
+     },
+     "misconception": "mis_en_number_word"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.counting.003",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Une pomme est posée sur une assiette.",
+    "en": "A fruit sits on a plate."
+   },
+   "prompt": {
+    "fr": "Quelle petite phrase est juste ?",
+    "en": "Which short phrase is correct?"
+   },
+   "hint": {
+    "fr": "Écoute le premier son du mot, voyelle ou non.",
+    "en": "Listen to the first sound of the word."
+   },
+   "explain": {
+    "fr": "Devant a, e, i, o, u on dit an : an apple.",
+    "en": "Before a, e, i, o, u we say an: an apple."
+   },
+   "tags": [
+    "a-an",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Regarde la première lettre du mot qui suit.",
+    "en": "Look at the first letter of the next word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "a apple",
+      "en": "a apple"
+     },
+     "misconception": "mis_en_article"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "an dog",
+      "en": "an dog"
+     },
+     "misconception": "mis_en_article"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "an apple",
+      "en": "an apple"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.counting.004",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Sur la carte, il y a trois chats.",
+    "en": "The card shows some small pets."
+   },
+   "prompt": {
+    "fr": "Que dit-on pour plusieurs chats ?",
+    "en": "Which word names all the pets on the card?"
+   },
+   "hint": {
+    "fr": "Plus d'un animal : le mot change à la fin.",
+    "en": "More than one animal: the end of the word changes."
+   },
+   "explain": {
+    "fr": "Plusieurs chats : on ajoute s, cats.",
+    "en": "For more than one we add s: cats."
+   },
+   "tags": [
+    "plurals",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Regarde la dernière lettre des mots proposés.",
+    "en": "Look at the last letter of each word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "cat",
+      "en": "cat"
+     },
+     "misconception": "mis_en_plural"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "cats",
+      "en": "cats"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "cates",
+      "en": "cates"
+     },
+     "misconception": "mis_en_spelling"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.counting.005",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 1,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Des tuiles lettres forment le mot du dessin.",
+    "en": "Letter tiles spell the word of the picture."
+   },
+   "prompt": {
+    "fr": "Combien de lettres compte le mot banana ?",
+    "en": "How many letters are in the word banana?"
+   },
+   "hint": {
+    "fr": "Compte les tuiles, pas les syllabes.",
+    "en": "Count the tiles, not the syllables."
+   },
+   "explain": {
+    "fr": "b-a-n-a-n-a : six letters.",
+    "en": "b-a-n-a-n-a: six letters."
+   },
+   "tags": [
+    "spelling",
+    "count-letters"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 6,
+    "calc": "6"
+   },
+   "common_errors": [
+    {
+     "value": 5,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Touche chaque tuile une fois.",
+      "en": "Close! Touch each tile once."
+     }
+    },
+    {
+     "value": 3,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté les syllabes. Compte les lettres.",
+      "en": "You counted syllables. Count the letters."
+     }
+    }
+   ]
+  },
+  {
+   "id": "english.opposites.001",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "match",
+   "grade": 1,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Des cartes montrent des contraires.",
+    "en": "Cards show opposites."
+   },
+   "prompt": {
+    "fr": "Relie chaque mot à son contraire.",
+    "en": "Match each word with its opposite."
+   },
+   "hint": {
+    "fr": "Pense au mot qui dit le contraire.",
+    "en": "Think of the word that says the opposite."
+   },
+   "explain": {
+    "fr": "big et small, hot et cold, up et down sont des contraires.",
+    "en": "big and small, hot and cold, up and down are opposites."
+   },
+   "tags": [
+    "opposites",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Un contraire dit l'inverse, pas la même chose.",
+    "en": "An opposite says the reverse, not the same."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "grand",
+       "en": "big"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "chaud",
+       "en": "hot"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "haut",
+       "en": "up"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r3",
+      "text": {
+       "fr": "down",
+       "en": "down"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "small",
+       "en": "small"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "cold",
+       "en": "cold"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ]
+    ],
+    "misconception": "mis_en_opposite"
+   }
+  },
+  {
+   "id": "english.opposites.002",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 1,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Une glace est sortie du congélateur.",
+    "en": "An ice cream comes out of the freezer."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais décrit la glace ?",
+    "en": "Which English word describes the ice cream?"
+   },
+   "hint": {
+    "fr": "Imagine toucher la glace avec ta main.",
+    "en": "Imagine touching it with your hand."
+   },
+   "explain": {
+    "fr": "La glace est cold, froide.",
+    "en": "The ice cream is cold."
+   },
+   "tags": [
+    "opposites",
+    "hot-cold"
+   ],
+   "retry_hint": {
+    "fr": "Deux de ces mots sont des contraires, pense à la température.",
+    "en": "Two of these words are opposites, think of temperature."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "hot",
+      "en": "hot"
+     },
+     "misconception": "mis_en_opposite"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "cold",
+      "en": "cold"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "big",
+      "en": "big"
+     },
+     "random": true
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.opposites.003",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "truefalse",
+   "grade": 1,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "La carte montre un éléphant et une souris.",
+    "en": "The card shows an elephant and a mouse."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : The mouse is big.",
+    "en": "True or false: The mouse is big."
+   },
+   "hint": {
+    "fr": "Compare la taille des deux animaux.",
+    "en": "Compare the size of the two animals."
+   },
+   "explain": {
+    "fr": "L'éléphant est big et la souris est small.",
+    "en": "The elephant is big and the mouse is small."
+   },
+   "tags": [
+    "opposites",
+    "big-small"
+   ],
+   "retry_hint": {
+    "fr": "Regarde l'animal dont on parle.",
+    "en": "Look at the animal in the sentence."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_en_opposite"
+   }
+  },
+  {
+   "id": "english.words.006",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Une banane est posée sur la table.",
+    "en": "A banana lies on the table."
+   },
+   "prompt": {
+    "fr": "De quelle couleur est la banane ?",
+    "en": "What colour is the banana?"
+   },
+   "hint": {
+    "fr": "Regarde la peau du fruit mûr.",
+    "en": "Look at the skin of the ripe fruit."
+   },
+   "explain": {
+    "fr": "La banane est yellow, jaune.",
+    "en": "The banana is yellow."
+   },
+   "tags": [
+    "colours",
+    "fruits"
+   ],
+   "retry_hint": {
+    "fr": "Pense au soleil.",
+    "en": "Think of the sun."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "red",
+      "en": "red"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "yellow",
+      "en": "yellow"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "blue",
+      "en": "blue"
+     },
+     "random": true
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.007",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "match",
+   "grade": 2,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "La famille pose pour une photo.",
+    "en": "The family poses for a photo."
+   },
+   "prompt": {
+    "fr": "Relie chaque personne à son mot anglais.",
+    "en": "Match each person to the English word."
+   },
+   "hint": {
+    "fr": "Écoute le début de chaque mot.",
+    "en": "Listen to the start of each word."
+   },
+   "explain": {
+    "fr": "mother, father, sister, brother : la famille.",
+    "en": "mother, father, sister, brother: the family."
+   },
+   "tags": [
+    "family",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Commence par la personne que tu connais le mieux.",
+    "en": "Start with the person you know best."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "la maman",
+       "en": "Picture 1"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "le papa",
+       "en": "Picture 2"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "la soeur",
+       "en": "Picture 3"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "le frère",
+       "en": "Picture 4"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r3",
+      "text": {
+       "fr": "sister",
+       "en": "sister"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "mother",
+       "en": "mother"
+      }
+     },
+     {
+      "id": "r4",
+      "text": {
+       "fr": "brother",
+       "en": "brother"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "father",
+       "en": "father"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "english.words.008",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Une fille montre une partie de son visage.",
+    "en": "A girl points to a part of her face."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais montre son doigt ?",
+    "en": "Which English word does her finger show?"
+   },
+   "hint": {
+    "fr": "Le doigt est au milieu du visage.",
+    "en": "The finger is in the middle of the face."
+   },
+   "explain": {
+    "fr": "Le nez se dit nose.",
+    "en": "The nose is called nose."
+   },
+   "tags": [
+    "body-parts",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Regarde la première lettre de chaque mot.",
+    "en": "Look at the first letter of each word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "nose",
+      "en": "nose"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "rose",
+      "en": "rose"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "toes",
+      "en": "toes"
+     },
+     "misconception": "mis_en_similar"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.words.009",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Un pull chaud est posé sur une chaise.",
+    "en": "A warm top lies on a chair."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais va avec le vêtement ?",
+    "en": "Which English word fits the clothes?"
+   },
+   "hint": {
+    "fr": "Le vêtement a des manches mais pas de boutons.",
+    "en": "It has sleeves but no buttons."
+   },
+   "explain": {
+    "fr": "Le pull se dit jumper en anglais britannique.",
+    "en": "A jumper is a warm top."
+   },
+   "tags": [
+    "clothes",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Pense à ce que l'on porte sur le haut du corps.",
+    "en": "Think of what we wear on the top half."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "jacket",
+      "en": "jacket"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "trousers",
+      "en": "trousers"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "jumper",
+      "en": "jumper"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.words.010",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Des ciseaux sont posés près d'un cahier.",
+    "en": "A cutting tool lies next to a notebook."
+   },
+   "prompt": {
+    "fr": "Quelle est la bonne écriture du mot ?",
+    "en": "Which spelling is correct?"
+   },
+   "hint": {
+    "fr": "Ce mot a une lettre muette au début.",
+    "en": "This word has a silent letter near the start."
+   },
+   "explain": {
+    "fr": "scissors commence par sc et finit par ors.",
+    "en": "scissors starts with sc and ends with ors."
+   },
+   "tags": [
+    "school-objects",
+    "spelling"
+   ],
+   "retry_hint": {
+    "fr": "Compare le début puis la fin des trois mots.",
+    "en": "Compare the start, then the end of the three words."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "sisors",
+      "en": "sisors"
+     },
+     "misconception": "mis_en_spelling"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "scissors",
+      "en": "scissors"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "scissers",
+      "en": "scissers"
+     },
+     "misconception": "mis_en_spelling"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.counting.006",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 2,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Des crayons sont dans une boîte.",
+    "en": "Pencils are in a box."
+   },
+   "prompt": {
+    "fr": "Combien de crayons vois-tu ?",
+    "en": "How many pencils can you see?"
+   },
+   "hint": {
+    "fr": "Touche chaque crayon une fois.",
+    "en": "Touch each pencil once."
+   },
+   "explain": {
+    "fr": "Three pencils.",
+    "en": "There are three pencils."
+   },
+   "tags": [
+    "school-objects",
+    "count-objects"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 3,
+    "calc": "3"
+   },
+   "common_errors": [
+    {
+     "value": 2,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Recompte les crayons.",
+      "en": "Close! Count the pencils again."
+     }
+    },
+    {
+     "value": 4,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Un de trop. Touche chaque crayon une fois.",
+      "en": "One too many. Touch each pencil once."
+     }
+    }
+   ]
+  },
+  {
+   "id": "english.counting.007",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Des fleurs sont rangées dans un vase.",
+    "en": "Flowers stand in a vase."
+   },
+   "prompt": {
+    "fr": "Compte les fleurs. Quel mot donne leur nombre ?",
+    "en": "Count the flowers. Which word gives the number?"
+   },
+   "hint": {
+    "fr": "Compte les fleurs, puis écoute la fin du mot.",
+    "en": "Count the flowers, then listen to the word ending."
+   },
+   "explain": {
+    "fr": "Douze se dit twelve.",
+    "en": "Twelve flowers: twelve."
+   },
+   "tags": [
+    "numbers",
+    "numbers-to-20"
+   ],
+   "retry_hint": {
+    "fr": "Un des mots dit un nombre bien plus grand.",
+    "en": "One word says a much bigger number."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "twelve",
+      "en": "twelve"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "twenty",
+      "en": "twenty"
+     },
+     "misconception": "mis_en_number_word"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "two",
+      "en": "two"
+     },
+     "misconception": "mis_en_number_word"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.counting.008",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 2,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Le mot du dessin se dit en frappant dans les mains.",
+    "en": "We clap the word of the picture."
+   },
+   "prompt": {
+    "fr": "Combien de syllabes dans le mot banana ?",
+    "en": "How many syllables are in the word banana?"
+   },
+   "hint": {
+    "fr": "Frappe dans tes mains à chaque son.",
+    "en": "Clap once for each beat."
+   },
+   "explain": {
+    "fr": "ba-na-na : three syllables.",
+    "en": "ba-na-na: three syllables."
+   },
+   "tags": [
+    "syllables",
+    "english"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 3,
+    "calc": "3"
+   },
+   "common_errors": [
+    {
+     "value": 2,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Frappe encore, un son à la fois.",
+      "en": "Close! Clap again, one beat at a time."
+     }
+    },
+    {
+     "value": 6,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté les lettres. Compte les syllabes.",
+      "en": "You counted letters. Count the syllables."
+     }
+    }
+   ]
+  },
+  {
+   "id": "english.counting.009",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 2,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Trois fagots de dix bâtons sont attachés.",
+    "en": "Three bundles of ten sticks are tied."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais dit le nombre de bâtons ?",
+    "en": "Which English word gives the number of sticks?"
+   },
+   "hint": {
+    "fr": "Trois paquets de dix : écoute la fin du mot.",
+    "en": "Three bundles of ten: listen to the end of the word."
+   },
+   "explain": {
+    "fr": "Trente se dit thirty, avec ty.",
+    "en": "Thirty ends with ty, thirteen ends with teen."
+   },
+   "tags": [
+    "numbers",
+    "tens"
+   ],
+   "retry_hint": {
+    "fr": "Un paquet fait dix, pas un.",
+    "en": "A bundle is worth ten, not one."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "thirteen",
+      "en": "thirteen"
+     },
+     "misconception": "mis_en_number_word"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "thirty",
+      "en": "thirty"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "three",
+      "en": "three"
+     },
+     "misconception": "mis_en_number_word"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.order.001",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 2,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Le calendrier montre trois jours de la semaine.",
+    "en": "The calendar shows three days of the week."
+   },
+   "prompt": {
+    "fr": "Range les jours dans l'ordre de la semaine.",
+    "en": "Put the days in order."
+   },
+   "hint": {
+    "fr": "La semaine commence par un jour de travail.",
+    "en": "The week starts with a work day."
+   },
+   "explain": {
+    "fr": "Monday, Tuesday, Wednesday : le début de la semaine.",
+    "en": "Monday, Tuesday, Wednesday."
+   },
+   "tags": [
+    "days",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le premier jour de la semaine.",
+    "en": "Look for the first day of the week."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "Wednesday",
+      "en": "Wednesday"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "Monday",
+      "en": "Monday"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "Tuesday",
+      "en": "Tuesday"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i3",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.002",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 2,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Trois mots forment une phrase simple.",
+    "en": "Three words make a short sentence."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui parle ? Que fait-il ? De quoi ?",
+    "en": "Who talks? What does he do? About what?"
+   },
+   "explain": {
+    "fr": "I like cats : j'aime les chats.",
+    "en": "I like cats."
+   },
+   "tags": [
+    "sentences",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Une phrase commence par la personne.",
+    "en": "A sentence starts with the person."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "cats",
+      "en": "cats"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "I",
+      "en": "I"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "like",
+      "en": "like"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i3",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.003",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 2,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Quatre nombres sont écrits en lettres sur des cartes.",
+    "en": "Four numbers are written in words on cards."
+   },
+   "prompt": {
+    "fr": "Range les nombres du plus petit au plus grand.",
+    "en": "Put the numbers from smallest to biggest."
+   },
+   "hint": {
+    "fr": "Pense aux doigts de la main.",
+    "en": "Think of the fingers of one hand."
+   },
+   "explain": {
+    "fr": "one, two, four, five : du plus petit au plus grand.",
+    "en": "one, two, four, five."
+   },
+   "tags": [
+    "numbers",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Commence par le mot qui dit le plus petit nombre.",
+    "en": "Start with the word for the smallest number."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "five",
+      "en": "five"
+     },
+     "key": "5"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "two",
+      "en": "two"
+     },
+     "key": "2"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "one",
+      "en": "one"
+     },
+     "key": "1"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "four",
+      "en": "four"
+     },
+     "key": "4"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i3",
+     "i2",
+     "i4",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.004",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 2,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Quatre mots disent comment est le chat.",
+    "en": "Four words describe the cat."
+   },
+   "prompt": {
+    "fr": "Mets les mots en ordre pour faire une phrase.",
+    "en": "Put the words in order to make a sentence."
+   },
+   "hint": {
+    "fr": "La phrase nomme d'abord l'animal.",
+    "en": "The sentence names the animal first."
+   },
+   "explain": {
+    "fr": "The cat is big : le chat est grand.",
+    "en": "The cat is big."
+   },
+   "tags": [
+    "sentences",
+    "big-small"
+   ],
+   "retry_hint": {
+    "fr": "Dis la phrase à voix haute pour l'entendre.",
+    "en": "Say the sentence out loud to hear it."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "big",
+      "en": "big"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "The",
+      "en": "The"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "is",
+      "en": "is"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "cat",
+      "en": "cat"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i3",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.005",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 2,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Quatre mois de l'année sont sur des cartes.",
+    "en": "Four months are on cards."
+   },
+   "prompt": {
+    "fr": "Range les mois dans l'ordre de l'année.",
+    "en": "Put the months in the order of the year."
+   },
+   "hint": {
+    "fr": "Le premier mois est en hiver.",
+    "en": "The year starts in winter."
+   },
+   "explain": {
+    "fr": "January, February, March, April.",
+    "en": "The order is January, February, March, April."
+   },
+   "tags": [
+    "months",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le premier mois de l'année.",
+    "en": "Look for the first month of the year."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "March",
+      "en": "March"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "January",
+      "en": "January"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "April",
+      "en": "April"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "February",
+      "en": "February"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.words.011",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Un animal aux longues oreilles mange une carotte.",
+    "en": "A long-eared animal eats a carrot."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais va avec l'image ?",
+    "en": "Which English word fits the picture?"
+   },
+   "hint": {
+    "fr": "Pense aux oreilles et à la carotte.",
+    "en": "Think of the ears and the carrot."
+   },
+   "explain": {
+    "fr": "Le lapin se dit rabbit.",
+    "en": "The animal is a rabbit."
+   },
+   "tags": [
+    "animals",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Regarde la fin du mot.",
+    "en": "Look at the end of the word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "rabbit",
+      "en": "rabbit"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "rabbi",
+      "en": "rabbi"
+     },
+     "misconception": "mis_en_spelling"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "robot",
+      "en": "robot"
+     },
+     "random": true
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.words.012",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "visual",
+   "grade": 3,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "L'horloge de la classe est affichée.",
+    "en": "The classroom clock is on display."
+   },
+   "prompt": {
+    "fr": "Quelle heure est-il ?",
+    "en": "What time is it?"
+   },
+   "hint": {
+    "fr": "Regarde la grande aiguille.",
+    "en": "Look at the long hand."
+   },
+   "explain": {
+    "fr": "La grande aiguille est sur 12 : o'clock.",
+    "en": "The long hand is on 12, so it is o'clock."
+   },
+   "tags": [
+    "time",
+    "clock"
+   ],
+   "retry_hint": {
+    "fr": "Quand la grande aiguille est tout en haut, c'est une heure pile.",
+    "en": "When the long hand is at the top, it is a full hour."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 3,
+     "minute": 0
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "six o'clock",
+      "en": "six o'clock"
+     },
+     "misconception": "mis_en_time"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "half past three",
+      "en": "half past three"
+     },
+     "misconception": "mis_en_time"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "three o'clock",
+      "en": "three o'clock"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.words.013",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "visual",
+   "grade": 3,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "L'horloge du salon indique l'heure du goûter.",
+    "en": "The living room clock shows snack time."
+   },
+   "prompt": {
+    "fr": "Quelle heure est-il ?",
+    "en": "What time is it?"
+   },
+   "hint": {
+    "fr": "La grande aiguille est tout en bas.",
+    "en": "The long hand is at the bottom."
+   },
+   "explain": {
+    "fr": "La grande aiguille sur 6 : half past.",
+    "en": "Long hand on 6: half past."
+   },
+   "tags": [
+    "time",
+    "clock"
+   ],
+   "retry_hint": {
+    "fr": "Compare la petite aiguille avec les deux nombres voisins.",
+    "en": "Compare the short hand with the two numbers near it."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 7,
+     "minute": 30
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "seven o'clock",
+      "en": "seven o'clock"
+     },
+     "misconception": "mis_en_time"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "half past seven",
+      "en": "half past seven"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "half past six",
+      "en": "half past six"
+     },
+     "misconception": "mis_en_time"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.014",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Le ciel est gris et il y a des nuages.",
+    "en": "The sky is grey with clouds."
+   },
+   "prompt": {
+    "fr": "Quelle est la bonne écriture du mot ?",
+    "en": "Which spelling is correct?"
+   },
+   "hint": {
+    "fr": "Cherche les lettres du mot cloud dans le mot.",
+    "en": "Look for the letters of the word cloud."
+   },
+   "explain": {
+    "fr": "cloudy s'écrit cloud + y.",
+    "en": "cloudy is cloud + y."
+   },
+   "tags": [
+    "weather",
+    "spelling"
+   ],
+   "retry_hint": {
+    "fr": "Regarde le milieu et la fin du mot.",
+    "en": "Look at the middle and the end of the word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "clowdy",
+      "en": "clowdy"
+     },
+     "misconception": "mis_en_spelling"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "cloudy",
+      "en": "cloudy"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "cloudey",
+      "en": "cloudey"
+     },
+     "misconception": "mis_en_spelling"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.order.006",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 3,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Cinq mots parlent de la fille au chapeau.",
+    "en": "Five words are about the girl with the hat."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui ? Que fait-elle ? Quoi ?",
+    "en": "Who? What does she do? What?"
+   },
+   "explain": {
+    "fr": "Elle a un chapeau rouge : She has a red hat.",
+    "en": "She has a red hat."
+   },
+   "tags": [
+    "sentences",
+    "colours",
+    "clothes"
+   ],
+   "retry_hint": {
+    "fr": "Dis la phrase à voix haute.",
+    "en": "Say the sentence out loud."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "red",
+      "en": "red"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "She",
+      "en": "She"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "hat",
+      "en": "hat"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "has",
+      "en": "has"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "a",
+      "en": "a"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i5",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.007",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 3,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Trois jours de la fin de semaine sont affichés.",
+    "en": "Three days of the weekend are displayed."
+   },
+   "prompt": {
+    "fr": "Range les jours dans l'ordre.",
+    "en": "Put the days in order."
+   },
+   "hint": {
+    "fr": "Le week-end vient à la fin de la semaine.",
+    "en": "The weekend comes at the end of the week."
+   },
+   "explain": {
+    "fr": "Vendredi, samedi, dimanche : Friday, Saturday, Sunday.",
+    "en": "Friday, Saturday, Sunday."
+   },
+   "tags": [
+    "days",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le jour qui commence le week-end.",
+    "en": "Look for the day that starts the weekend."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "Sunday",
+      "en": "Sunday"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "Friday",
+      "en": "Friday"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "Saturday",
+      "en": "Saturday"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i3",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.008",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 3,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Quatre mois d'automne sont écrits sur des feuilles.",
+    "en": "Four autumn months are written on leaves."
+   },
+   "prompt": {
+    "fr": "Range les mois dans l'ordre de l'année.",
+    "en": "Put the months in the order of the year."
+   },
+   "hint": {
+    "fr": "Le premier est le mois de la rentrée.",
+    "en": "The first one is the back-to-school month."
+   },
+   "explain": {
+    "fr": "Septembre à décembre : September, October, November, December.",
+    "en": "September, October, November, December."
+   },
+   "tags": [
+    "months",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le mois de la rentrée.",
+    "en": "Look for the back-to-school month."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "November",
+      "en": "November"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "September",
+      "en": "September"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "December",
+      "en": "December"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "October",
+      "en": "October"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.009",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 3,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Quatre mots disent combien d'oiseaux sont dans l'arbre.",
+    "en": "Four words tell how many birds are in the tree."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Commence par les mots qui disent il y a.",
+    "en": "Start with the words that say there is."
+   },
+   "explain": {
+    "fr": "Trois oiseaux : There are three birds.",
+    "en": "There are three birds."
+   },
+   "tags": [
+    "there-are",
+    "sentences",
+    "count-objects"
+   ],
+   "retry_hint": {
+    "fr": "Dis la phrase à voix haute.",
+    "en": "Say the sentence out loud."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "birds",
+      "en": "birds"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "three",
+      "en": "three"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "There",
+      "en": "There"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "are",
+      "en": "are"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i3",
+     "i4",
+     "i2",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.014",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 3,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Six mots disent où est le chien.",
+    "en": "Six words say where the dog is."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui ? Où est-il ? Sous quoi ?",
+    "en": "Who? Where? Under what?"
+   },
+   "explain": {
+    "fr": "Le chien est sous la table : The dog is under the table.",
+    "en": "The dog is under the table."
+   },
+   "tags": [
+    "sentences",
+    "prepositions"
+   ],
+   "retry_hint": {
+    "fr": "Dis la phrase à voix haute.",
+    "en": "Say the sentence out loud."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "table",
+      "en": "table"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "is",
+      "en": "is"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "The",
+      "en": "The"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "the",
+      "en": "the"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "dog",
+      "en": "dog"
+     }
+    },
+    {
+     "id": "i6",
+     "text": {
+      "fr": "under",
+      "en": "under"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i3",
+     "i5",
+     "i2",
+     "i6",
+     "i4",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.opposites.004",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Un éléphant et une souris sont sur la carte.",
+    "en": "An elephant and a mouse are on the card."
+   },
+   "prompt": {
+    "fr": "Quel mot est le contraire de big ?",
+    "en": "Which word is the opposite of big?"
+   },
+   "hint": {
+    "fr": "Pense à la souris.",
+    "en": "Think of the mouse."
+   },
+   "explain": {
+    "fr": "big et small sont des contraires.",
+    "en": "big and small are opposites."
+   },
+   "tags": [
+    "opposites",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Un contraire de big parle de la taille.",
+    "en": "The opposite of big talks about size."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "tall",
+      "en": "tall"
+     },
+     "misconception": "mis_en_opposite"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "long",
+      "en": "long"
+     },
+     "misconception": "mis_en_opposite"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "small",
+      "en": "small"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.opposites.005",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "match",
+   "grade": 3,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Trois cartes montrent où est la balle.",
+    "en": "Three cards show where the ball is."
+   },
+   "prompt": {
+    "fr": "Relie chaque phrase à son mot de lieu.",
+    "en": "Match each phrase to its place word."
+   },
+   "hint": {
+    "fr": "Imagine où est la balle.",
+    "en": "Imagine where the ball is."
+   },
+   "explain": {
+    "fr": "in = dans, on = sur, under = sous.",
+    "en": "in, on and under tell where."
+   },
+   "tags": [
+    "prepositions",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Regarde si la balle touche le dessus ou le dessous.",
+    "en": "Check if the ball touches the top or the bottom."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "dans la boîte",
+       "en": "Picture 1"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "sur la table",
+       "en": "Picture 2"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "sous la chaise",
+       "en": "Picture 3"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r3",
+      "text": {
+       "fr": "under",
+       "en": "under"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "in",
+       "en": "in"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "on",
+       "en": "on"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ]
+    ],
+    "misconception": "mis_en_preposition"
+   }
+  },
+  {
+   "id": "english.opposites.006",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Un chat est couché sous une table en bois.",
+    "en": "A cat lies below a wooden table."
+   },
+   "prompt": {
+    "fr": "Où est le chat ?",
+    "en": "Where is the cat?"
+   },
+   "hint": {
+    "fr": "Regarde de quel côté de la table se trouve le chat.",
+    "en": "Look at which side of the table the cat is."
+   },
+   "explain": {
+    "fr": "under = sous la table.",
+    "en": "under means below."
+   },
+   "tags": [
+    "prepositions",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Sur la table, ce n'est pas le dessous.",
+    "en": "On the table is not the bottom."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "The cat is under the table",
+      "en": "The cat is under the table"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "The cat is on the table",
+      "en": "The cat is on the table"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "The cat is in the table",
+      "en": "The cat is in the table"
+     },
+     "misconception": "mis_en_preposition"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.opposites.007",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 3,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Trois pommes sont posées sur la table.",
+    "en": "Three apples are on the table."
+   },
+   "prompt": {
+    "fr": "Quelle phrase va avec l'image ?",
+    "en": "Which sentence goes with the picture?"
+   },
+   "hint": {
+    "fr": "Plusieurs choses : le verbe change.",
+    "en": "More than one thing: the verb changes."
+   },
+   "explain": {
+    "fr": "There are devant plusieurs choses.",
+    "en": "We say There are for many things."
+   },
+   "tags": [
+    "there-are",
+    "plurals",
+    "count-objects"
+   ],
+   "retry_hint": {
+    "fr": "Compte les pommes avant de choisir.",
+    "en": "Count the apples before you choose."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "There is three apples",
+      "en": "There is three apples"
+     },
+     "misconception": "mis_en_plural"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "There are three apples",
+      "en": "There are three apples"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "This is three apple",
+      "en": "This is three apple"
+     },
+     "misconception": "mis_en_plural"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.015",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 4,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "Un garçon court dans le parc.",
+    "en": "A boy is moving in the park."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais décrit son geste ?",
+    "en": "Which English word shows his action?"
+   },
+   "hint": {
+    "fr": "Regarde ses jambes.",
+    "en": "Look at his legs."
+   },
+   "explain": {
+    "fr": "Le garçon fait run, il court.",
+    "en": "The boy runs."
+   },
+   "tags": [
+    "verbs",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Pense à un coureur.",
+    "en": "Think of a runner."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "jump",
+      "en": "jump"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "run",
+      "en": "run"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "eat",
+      "en": "eat"
+     },
+     "random": true
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.016",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "match",
+   "grade": 4,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Quatre nombres sont écrits en chiffres.",
+    "en": "Four numbers are written in digits."
+   },
+   "prompt": {
+    "fr": "Relie chaque nombre à son mot anglais.",
+    "en": "Match each number to its English word."
+   },
+   "hint": {
+    "fr": "Les nombres de 13 à 19 se finissent pareil.",
+    "en": "The numbers 13 to 19 end the same way."
+   },
+   "explain": {
+    "fr": "13 thirteen, 30 thirty, 15 fifteen, 50 fifty.",
+    "en": "thirteen, thirty, fifteen, fifty."
+   },
+   "tags": [
+    "numbers",
+    "tens"
+   ],
+   "retry_hint": {
+    "fr": "Écoute la fin de chaque mot.",
+    "en": "Listen to the end of each word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "13",
+       "en": "13"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "30",
+       "en": "30"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "15",
+       "en": "15"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "50",
+       "en": "50"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r4",
+      "text": {
+       "fr": "fifty",
+       "en": "fifty"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "thirteen",
+       "en": "thirteen"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "fifteen",
+       "en": "fifteen"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "thirty",
+       "en": "thirty"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_en_number_word"
+   }
+  },
+  {
+   "id": "english.words.017",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 4,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Une fille mange une pomme. Une phrase est écrite en dessous.",
+    "en": "A girl has a snack, with a sentence below."
+   },
+   "prompt": {
+    "fr": "Complète : She ___ an apple.",
+    "en": "Complete: She ___ an apple."
+   },
+   "hint": {
+    "fr": "Après she, le verbe change.",
+    "en": "After she, the verb changes."
+   },
+   "explain": {
+    "fr": "She eats : on ajoute s avec she.",
+    "en": "With she we add s: eats."
+   },
+   "tags": [
+    "verbs",
+    "this-is"
+   ],
+   "retry_hint": {
+    "fr": "Compare avec la phrase I eat.",
+    "en": "Compare with the sentence I eat."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "eat",
+      "en": "eat"
+     },
+     "misconception": "mis_en_verb_s"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "eats",
+      "en": "eats"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "eating",
+      "en": "eating"
+     },
+     "misconception": "mis_en_verb_s"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words.018",
+   "quest": "english.words",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 4,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Deux enfants jouent ensemble, ce sont des amis.",
+    "en": "Two children play together as friends."
+   },
+   "prompt": {
+    "fr": "Quelle est la bonne écriture du mot ?",
+    "en": "Which spelling is correct?"
+   },
+   "hint": {
+    "fr": "Regarde l'ordre des deux voyelles.",
+    "en": "Look at the order of the two vowels."
+   },
+   "explain": {
+    "fr": "friend s'écrit avec ie.",
+    "en": "friend is spelled with ie."
+   },
+   "tags": [
+    "spelling",
+    "family"
+   ],
+   "retry_hint": {
+    "fr": "Regarde les lettres au milieu du mot.",
+    "en": "Look at the letters in the middle of the word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "friend",
+      "en": "friend"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "freind",
+      "en": "freind"
+     },
+     "misconception": "mis_en_spelling"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "frend",
+      "en": "frend"
+     },
+     "misconception": "mis_en_spelling"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.order.010",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 4,
+   "difficulty": 2,
+   "style": "context",
+   "story": {
+    "fr": "Quatre dizaines sont écrites sur des cartes.",
+    "en": "Four tens are written on cards."
+   },
+   "prompt": {
+    "fr": "Range du plus petit au plus grand.",
+    "en": "Put them from smallest to biggest."
+   },
+   "hint": {
+    "fr": "Compte de dix en dix.",
+    "en": "Count in tens."
+   },
+   "explain": {
+    "fr": "Dix, vingt, trente, quarante : ten, twenty, thirty, forty.",
+    "en": "ten, twenty, thirty, forty."
+   },
+   "tags": [
+    "numbers",
+    "tens"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le mot le plus court.",
+    "en": "Look for the shortest word."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "thirty",
+      "en": "thirty"
+     },
+     "key": "30"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "ten",
+      "en": "ten"
+     },
+     "key": "10"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "forty",
+      "en": "forty"
+     },
+     "key": "40"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "twenty",
+      "en": "twenty"
+     },
+     "key": "20"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.011",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 4,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Cinq mots disent ce que sait faire l'enfant.",
+    "en": "Five words say what the child can do."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui ? Que peut-il faire ?",
+    "en": "Who? What can he do?"
+   },
+   "explain": {
+    "fr": "Je peux courir et sauter : I can run and jump.",
+    "en": "I can run and jump."
+   },
+   "tags": [
+    "sentences",
+    "verbs"
+   ],
+   "retry_hint": {
+    "fr": "Dis la phrase à voix haute.",
+    "en": "Say the sentence out loud."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "jump",
+      "en": "jump"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "I",
+      "en": "I"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "run",
+      "en": "run"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "can",
+      "en": "can"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "and",
+      "en": "and"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i4",
+     "i3",
+     "i5",
+     "i1"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.012",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 4,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Cinq mots parlent de chiens.",
+    "en": "Five words are about dogs."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Commence par les mots il y a.",
+    "en": "Start with the words there is."
+   },
+   "explain": {
+    "fr": "Deux gros chiens : There are two big dogs.",
+    "en": "There are two big dogs."
+   },
+   "tags": [
+    "there-are",
+    "sentences"
+   ],
+   "retry_hint": {
+    "fr": "Le nombre vient avant la taille.",
+    "en": "The number comes before the size."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "big",
+      "en": "big"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "two",
+      "en": "two"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "dogs",
+      "en": "dogs"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "There",
+      "en": "There"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "are",
+      "en": "are"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i4",
+     "i5",
+     "i2",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.order.013",
+   "quest": "english.order",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 4,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Quatre horloges montrent des heures de la journée.",
+    "en": "Four clocks show times of the day."
+   },
+   "prompt": {
+    "fr": "Range les heures de la plus tôt à la plus tard.",
+    "en": "Put the times from earliest to latest."
+   },
+   "hint": {
+    "fr": "Une heure pile vient avant sa demie.",
+    "en": "A full hour comes before its half."
+   },
+   "explain": {
+    "fr": "one o'clock, half past one, two o'clock, half past two.",
+    "en": "The order is one o'clock, half past one, two o'clock, half past two."
+   },
+   "tags": [
+    "time",
+    "clock"
+   ],
+   "retry_hint": {
+    "fr": "Regarde la petite aiguille avant la grande.",
+    "en": "Look at the short hand before the long hand."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "two o'clock",
+      "en": "two o'clock"
+     },
+     "key": "2"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "half past one",
+      "en": "half past one"
+     },
+     "key": "1.5"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "half past two",
+      "en": "half past two"
+     },
+     "key": "2.5"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "one o'clock",
+      "en": "one o'clock"
+     },
+     "key": "1"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i4",
+     "i2",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.opposites.008",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 4,
+   "difficulty": 1,
+   "style": "context",
+   "story": {
+    "fr": "La neige tombe sur un bonhomme de neige.",
+    "en": "Snow falls on a snowman."
+   },
+   "prompt": {
+    "fr": "Quel mot anglais décrit le temps ?",
+    "en": "Which English word describes the weather?"
+   },
+   "hint": {
+    "fr": "Regarde ce qui tombe du ciel.",
+    "en": "Look at what falls from the sky."
+   },
+   "explain": {
+    "fr": "Il neige : snowy.",
+    "en": "It is snowy."
+   },
+   "tags": [
+    "weather",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Cherche le mot qui parle de neige.",
+    "en": "Look for the word about snow."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "sunny",
+      "en": "sunny"
+     },
+     "misconception": "mis_en_opposite"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "windy",
+      "en": "windy"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "snowy",
+      "en": "snowy"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.opposites.009",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 4,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Une tortue et un lièvre font la course.",
+    "en": "A tortoise and a hare are racing."
+   },
+   "prompt": {
+    "fr": "Quel mot est le contraire de fast ?",
+    "en": "Which word is the opposite of fast?"
+   },
+   "hint": {
+    "fr": "Pense à la tortue.",
+    "en": "Think of the tortoise."
+   },
+   "explain": {
+    "fr": "fast et slow sont des contraires.",
+    "en": "fast and slow are opposites."
+   },
+   "tags": [
+    "opposites",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Un mot qui veut dire la même chose n'est pas un contraire.",
+    "en": "A word with the same meaning is not an opposite."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "slow",
+      "en": "slow"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "quick",
+      "en": "quick"
+     },
+     "misconception": "mis_en_opposite"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "late",
+      "en": "late"
+     },
+     "misconception": "mis_en_opposite"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.opposites.010",
+   "quest": "english.opposites",
+   "skill": "ARI-SEN-A07",
+   "type": "truefalse",
+   "grade": 4,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Deux chiens sont sous une table, un chat est dessus.",
+    "en": "Two dogs are under a table, a cat is on it."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : There are two dogs on the table.",
+    "en": "True or false: There are two dogs on the table."
+   },
+   "hint": {
+    "fr": "Regarde où sont les chiens.",
+    "en": "Look where the dogs are."
+   },
+   "explain": {
+    "fr": "Les chiens sont under the table, pas on.",
+    "en": "The dogs are under the table, not on it."
+   },
+   "tags": [
+    "there-are",
+    "prepositions"
+   ],
+   "retry_hint": {
+    "fr": "Compare le mot de lieu avec l'image.",
+    "en": "Compare the place word with the picture."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_en_preposition"
+   }
+  },
+  {
+   "id": "english.counting.010",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 4,
+   "difficulty": 3,
+   "style": "context",
+   "story": {
+    "fr": "Le mot elephant est dit en frappant les syllabes.",
+    "en": "The word elephant is clapped syllable by syllable."
+   },
+   "prompt": {
+    "fr": "Combien de syllabes dans le mot elephant ?",
+    "en": "How many syllables are in the word elephant?"
+   },
+   "hint": {
+    "fr": "Frappe dans tes mains à chaque son.",
+    "en": "Clap once for each beat."
+   },
+   "explain": {
+    "fr": "el-e-phant : trois syllabes.",
+    "en": "el-e-phant has three syllables."
+   },
+   "tags": [
+    "syllables",
+    "english"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 3,
+    "calc": "3"
+   },
+   "common_errors": [
+    {
+     "value": 2,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Frappe encore, un son à la fois.",
+      "en": "Close! Clap again, one beat at a time."
+     }
+    },
+    {
+     "value": 8,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté les lettres. Compte les syllabes.",
+      "en": "You counted letters. Count the syllables."
+     }
+    }
+   ]
+  },
+  {
+   "id": "english.counting.011",
+   "quest": "english.counting",
+   "skill": "ARI-SEN-A02c",
+   "type": "numeric",
+   "grade": 4,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Des tuiles lettres forment le mot rainbow.",
+    "en": "Letter tiles spell the word rainbow."
+   },
+   "prompt": {
+    "fr": "Combien de lettres compte le mot rainbow ?",
+    "en": "How many letters are in the word rainbow?"
+   },
+   "hint": {
+    "fr": "Touche chaque tuile une fois.",
+    "en": "Touch each tile once."
+   },
+   "explain": {
+    "fr": "r-a-i-n-b-o-w : sept lettres.",
+    "en": "r-a-i-n-b-o-w: seven letters."
+   },
+   "tags": [
+    "spelling",
+    "count-letters"
+   ],
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 7,
+    "calc": "7"
+   },
+   "common_errors": [
+    {
+     "value": 6,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Presque ! Touche chaque tuile une fois.",
+      "en": "Close! Touch each tile once."
+     }
+    },
+    {
+     "value": 2,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté les deux mots. Compte les lettres.",
+      "en": "You counted the two parts. Count the letters."
+     }
+    }
+   ]
+  }
+ ]
 }
