@@ -143,18 +143,29 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 	type node struct {
 		skill string
 		quest *contentdb.QuestRow
+		track *trackState // set on a quest-track world (spec 004)
 	}
 	var order []node
 	covered := map[string]bool{}
+	grade := s.childGrade(ctx, c)
+	var tracked []trackState
+	if qt, on := s.trackOn(ctx, world); on {
+		if tracked, err = s.trackStates(ctx, c.ID, world, grade, quests, prof, qt, now); err != nil {
+			return nil, s.plInternalErr(ctx, "quest progress", err)
+		}
+	}
+	for i := range tracked {
+		order = append(order, node{tracked[i].quest.Skill, &tracked[i].quest, &tracked[i]})
+	}
 	for i := range quests {
-		if g.graph.PlayableIn(world, quests[i].Skill) {
-			order = append(order, node{quests[i].Skill, &quests[i]})
+		if len(tracked) == 0 && g.graph.PlayableIn(world, quests[i].Skill) {
+			order = append(order, node{quests[i].Skill, &quests[i], nil})
 			covered[quests[i].Skill] = true
 		}
 	}
 	rest := g.graph.ByWorld(world)
-	if g.graph.IsBankOnly(world) {
-		rest = nil // a written-questions world shows only its quests, never generated chapters
+	if g.graph.IsBankOnly(world) || len(tracked) > 0 {
+		rest = nil // a written-questions world (or a quest track) shows only its quests, never generated chapters
 	}
 	slices.SortStableFunc(rest, func(a, b string) int { // earliest school year first, then id
 		sa, _ := g.graph.Get(a)
@@ -170,7 +181,6 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 	if base == "" {
 		base = "/assets"
 	}
-	grade := s.childGrade(ctx, c)
 	nodes := make([]api.JourneyNode, 0, len(order))
 	for i, nd := range order {
 		label := g.skillLabel(nd.skill, lang)
@@ -181,7 +191,13 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 		n.Position.Row, n.Position.Col = i, journeyCols[i%len(journeyCols)]
 		// A quest with fewer published questions than the threshold for THIS child's school year is shown locked,
 		// never offered: starting it would end in 409 no_question_available on the first answer.
-		if !g.graph.PlayableFor(world, nd.skill, grade) {
+		if nd.track != nil {
+			n.State = nd.track.state
+			if nd.track.locked {
+				reason := api.PreviousQuest
+				n.LockedReason = &reason
+			}
+		} else if !g.graph.PlayableFor(world, nd.skill, grade) {
 			n.State = api.NodeStateLocked
 			reason := api.Grade // locked_reason is a pointer: nil means "absent" in the JSON (Spring: a nullable field)
 			n.LockedReason = &reason
@@ -193,6 +209,10 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 		}
 		if nd.quest != nil {
 			n.Quest = &api.JourneyQuest{Id: nd.quest.ID, Name: label, Goal: nd.quest.Goal.Get(lang)}
+			if nd.track != nil {
+				qg, stars, lvl := nd.quest.Grade, nd.track.stars, nd.track.byLevel
+				n.Quest.Grade, n.Quest.Stars, n.Quest.DoneByLevel = &qg, &stars, &lvl
+			}
 			if nd.quest.IconAssetID != "" {
 				if a, aerr := s.Assets.Get(ctx, s.Store.R, nd.quest.IconAssetID); aerr == nil && a.Public() {
 					if m, merr := toAPIMedia(a.Ref(lang, base)); merr == nil {
@@ -216,6 +236,12 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 	out := api.Journey{World: req.Params.World, Nodes: nodes}
 	if sel, err := engine.Choose(g.graph, prof, world, grade, engine.NewRNG(g.seed()), now); err == nil {
 		out.CurrentSkillId = &sel.SkillID
+	}
+	for _, t := range tracked { // on a track the current chapter is the first open quest of the grade
+		if t.quest.Grade == grade && !t.locked && !t.done() {
+			out.CurrentSkillId = &t.quest.Skill
+			break
+		}
 	}
 	return api.GetJourney200JSONResponse(out), nil
 }

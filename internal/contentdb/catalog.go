@@ -3,6 +3,7 @@ package contentdb
 import (
 	"context"
 	"database/sql"
+	"encoding/json"
 	"errors"
 	"fmt"
 
@@ -119,13 +120,13 @@ func (r *Repo) UpsertQuest(ctx context.Context, tx *sql.Tx, qu content.Quest, ac
 	if err != nil {
 		return Unchanged, fmt.Errorf("quest %s icon: %w", qu.ID, err)
 	}
-	_, err = tx.ExecContext(ctx, `INSERT INTO world_quests (id, world_id, ord, skill_id, name_fr, name_en, goal_fr, goal_en, grade_min, grade_max, target_count, icon_asset_id, status, content_hash, updated_at)
-		VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+	_, err = tx.ExecContext(ctx, `INSERT INTO world_quests (id, world_id, ord, skill_id, name_fr, name_en, goal_fr, goal_en, grade_min, grade_max, target_count, icon_asset_id, status, content_hash, updated_at, track_json)
+		VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
 		ON CONFLICT(id) DO UPDATE SET world_id=excluded.world_id, ord=excluded.ord, skill_id=excluded.skill_id, name_fr=excluded.name_fr,
 		  name_en=excluded.name_en, goal_fr=excluded.goal_fr, goal_en=excluded.goal_en, grade_min=excluded.grade_min, grade_max=excluded.grade_max,
 		  target_count=excluded.target_count, icon_asset_id=excluded.icon_asset_id, status=excluded.status, content_hash=excluded.content_hash,
-		  updated_at=excluded.updated_at`,
-		qu.ID, qu.World, qu.Ord, qu.Skill, qu.Name.FR, qu.Name.EN, qu.Goal.FR, qu.Goal.EN, qu.GradeMin, qu.GradeMax, qu.TargetCount, icon, qu.Status, hash, r.stamp())
+		  updated_at=excluded.updated_at, track_json=excluded.track_json`,
+		qu.ID, qu.World, qu.Ord, qu.Skill, qu.Name.FR, qu.Name.EN, qu.Goal.FR, qu.Goal.EN, qu.GradeMin, qu.GradeMax, qu.TargetCount, icon, qu.Status, hash, r.stamp(), trackJSON(qu))
 	if err != nil {
 		return Unchanged, fmt.Errorf("write quest %s: %w", qu.ID, err)
 	}
@@ -139,6 +140,22 @@ func (r *Repo) UpsertQuest(ctx context.Context, tx *sql.Tx, qu content.Quest, ac
 		return Changed, nil
 	}
 	return Added, nil
+}
+
+// trackDoc is the content of world_quests.track_json (spec 004).
+type trackDoc struct {
+	Grade    int    `json:"grade"`
+	Band     []int  `json:"band"`
+	Requires string `json:"requires,omitempty"`
+}
+
+// trackJSON is the track_json value of a quest: nil (SQL NULL) for a quest outside a track.
+func trackJSON(q content.Quest) any {
+	if q.Grade == 0 && len(q.Band) == 0 && q.Requires == "" {
+		return nil
+	}
+	b, _ := json.Marshal(trackDoc{q.Grade, q.Band, q.Requires})
+	return string(b)
 }
 
 // catalogAudit writes the general admin audit row of a world or quest change.
@@ -175,7 +192,7 @@ func (r *Repo) Worlds(ctx context.Context, q Querier) ([]WorldRow, error) {
 // Quests lists quests in display order; worldID "" lists all of them.
 func (r *Repo) Quests(ctx context.Context, q Querier, worldID string) ([]QuestRow, error) {
 	rows, err := q.QueryContext(ctx, `SELECT id, world_id, ord, skill_id, name_fr, name_en, goal_fr, goal_en, grade_min, grade_max, target_count,
-		COALESCE(icon_asset_id,''), status, content_hash FROM world_quests WHERE status <> 'retired' AND (? = '' OR world_id = ?) ORDER BY world_id, ord`, worldID, worldID)
+		COALESCE(icon_asset_id,''), status, content_hash, track_json FROM world_quests WHERE status <> 'retired' AND (? = '' OR world_id = ?) ORDER BY world_id, ord`, worldID, worldID)
 	if err != nil {
 		return nil, fmt.Errorf("list quests: %w", err)
 	}
@@ -183,9 +200,16 @@ func (r *Repo) Quests(ctx context.Context, q Querier, worldID string) ([]QuestRo
 	var out []QuestRow
 	for rows.Next() {
 		var x QuestRow
+		var track sql.NullString
 		if err := rows.Scan(&x.ID, &x.World, &x.Ord, &x.Skill, &x.Name.FR, &x.Name.EN, &x.Goal.FR, &x.Goal.EN, &x.GradeMin, &x.GradeMax,
-			&x.TargetCount, &x.IconAssetID, &x.Status, &x.Hash); err != nil {
+			&x.TargetCount, &x.IconAssetID, &x.Status, &x.Hash, &track); err != nil {
 			return nil, fmt.Errorf("scan quest: %w", err)
+		}
+		if track.Valid {
+			var t trackDoc
+			if json.Unmarshal([]byte(track.String), &t) == nil {
+				x.Grade, x.Band, x.Requires = t.Grade, t.Band, t.Requires
+			}
 		}
 		x.IconAsset = x.IconAssetID
 		out = append(out, x)

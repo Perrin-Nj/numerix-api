@@ -243,7 +243,15 @@ type Quest struct {
 	TargetCount int    `json:"target_count"`
 	IconAsset   string `json:"icon_asset,omitempty"`
 	Status      string `json:"status,omitempty"`
+	// Quest track (spec 004), all optional: a quest without Grade is not part of a track. Band is [lo, hi]
+	// difficulty (1..5); Requires is a quest id, default the previous ord of the same world and grade.
+	Grade    int    `json:"grade,omitempty"`
+	Band     []int  `json:"band,omitempty"`
+	Requires string `json:"requires,omitempty"`
 }
+
+// InTrack reports whether the quest carries track data (a grade and a [lo, hi] band).
+func (q Quest) InTrack() bool { return q.Grade > 0 && len(q.Band) == 2 }
 
 // Canonical returns the canonical JSON of any value: keys sorted, no whitespace, numbers kept as written.
 // Two documents with the same meaning always give the same bytes, so their hash is a reliable change detector.
