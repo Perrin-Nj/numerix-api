@@ -43,6 +43,14 @@
     {"code": "mis_order", "desc": {"fr": "Se trompe dans l’ordre demandé", "en": "Gets the requested order wrong"}},
     {"code": "mis_match", "desc": {"fr": "Associe des éléments qui ne vont pas ensemble", "en": "Pairs items that do not belong together"}},
     {"code": "mis_estimate_exact", "desc": {"fr": "Cherche le résultat exact au lieu d’estimer", "en": "Looks for the exact result instead of estimating"}},
-    {"code": "mis_estimate_rounding", "desc": {"fr": "Arrondit au mauvais rang", "en": "Rounds to the wrong place"}}
+    {"code": "mis_estimate_rounding", "desc": {"fr": "Arrondit au mauvais rang", "en": "Rounds to the wrong place"}},
+    {"code": "mis_fr_letter", "desc": {"fr": "Confond une lettre avec une autre", "en": "Mixes up one letter with another"}},
+    {"code": "mis_fr_sound", "desc": {"fr": "Confond deux sons proches", "en": "Mixes up two close sounds"}},
+    {"code": "mis_fr_syllable", "desc": {"fr": "Compte les lettres au lieu des syllabes ou coupe mal le mot", "en": "Counts letters instead of syllables or splits the word badly"}},
+    {"code": "mis_fr_gender", "desc": {"fr": "Confond le masculin et le féminin", "en": "Mixes up masculine and feminine"}},
+    {"code": "mis_fr_number", "desc": {"fr": "Oublie la marque du pluriel ou du singulier", "en": "Forgets the plural or singular mark"}},
+    {"code": "mis_fr_spelling", "desc": {"fr": "Écrit le mot comme il se prononce", "en": "Spells the word as it sounds"}},
+    {"code": "mis_fr_meaning", "desc": {"fr": "Se trompe sur le sens du mot", "en": "Gets the meaning of the word wrong"}},
+    {"code": "mis_fr_small_words", "desc": {"fr": "Oublie les petits mots d’une phrase", "en": "Forgets the small words of a sentence"}}
   ]
 }
