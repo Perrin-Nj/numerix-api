@@ -3,49 +3,3412 @@
   "schema": 1,
   "questions": [
     {
-      "id": "histoires.tambours.001", "quest": "histoires.tambours", "skill": "ARI-OPE-A02a", "type": "numeric", "grade": 1, "difficulty": 2, "style": "context",
-      "story": {"fr": "Aya joue du tambour pour tout le village.", "en": "Aya plays the drum for the whole village."},
-      "prompt": {"fr": "Elle frappe 6 coups sur le grand tambour, puis 5 coups sur le petit. Combien de coups en tout ?", "en": "She beats the big drum 6 times, then the small drum 5 times. How many beats in all?"},
+      "id": "histoires.tambours.001",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Aya joue du tambour pour tout le village.",
+        "en": "Aya plays the drum for the whole village."
+      },
+      "prompt": {
+        "fr": "Elle frappe 6 coups sur le grand tambour, puis 5 coups sur le petit. Combien de coups en tout ?",
+        "en": "She beats the big drum 6 times, then the small drum 5 times. How many beats in all?"
+      },
       "math_text": "6 + 5 = ?",
-      "answer": {"kind": "numeric", "value": 11, "calc": "6+5"},
+      "answer": {
+        "kind": "numeric",
+        "value": 11,
+        "calc": "6+5"
+      },
       "common_errors": [
-        {"value": 10, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Compte encore les coups du petit tambour.", "en": "Close! Count the small drum beats once more."}},
-        {"value": 1, "misconception": "mis_subtract_instead_of_add", "feedback": {"fr": "Ici, les coups s’ajoutent : on additionne.", "en": "Here the beats come together, so we add."}}
+        {
+          "value": 10,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Compte encore les coups du petit tambour.",
+            "en": "Close! Count the small drum beats once more."
+          }
+        },
+        {
+          "value": 1,
+          "misconception": "mis_subtract_instead_of_add",
+          "feedback": {
+            "fr": "Ici, les coups s’ajoutent : on additionne.",
+            "en": "Here the beats come together, so we add."
+          }
+        }
       ],
-      "hint": {"fr": "Pars de 6 et avance de 5 pas.", "en": "Start at 6 and hop 5 steps."},
-      "explain": {"fr": "6 + 5 = 6 + 4 + 1, donc 10 + 1 = 11.", "en": "6 + 5 = 6 + 4 + 1, so 10 + 1 = 11."},
-      "tags": ["drums", "add-within-20", "village"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "hint": {
+        "fr": "Pars de 6 et avance de 5 pas.",
+        "en": "Start at 6 and hop 5 steps."
+      },
+      "explain": {
+        "fr": "6 + 5 = 6 + 4 + 1, donc 10 + 1 = 11.",
+        "en": "6 + 5 = 6 + 4 + 1, so 10 + 1 = 11."
+      },
+      "tags": [
+        "drums",
+        "add-within-20",
+        "village"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
     },
     {
-      "id": "histoires.tambours.002", "quest": "histoires.tambours", "skill": "ARI-OPE-A02a", "type": "choice", "grade": 2, "difficulty": 2, "style": "context",
-      "story": {"fr": "Mamadou prépare la danse du soir.", "en": "Mamadou gets the evening dance ready."},
-      "prompt": {"fr": "Il y a 9 danseurs devant le feu et 8 danseurs derrière. Combien de danseurs en tout ?", "en": "There are 9 dancers in front of the fire and 8 dancers behind it. How many dancers in all?"},
+      "id": "histoires.tambours.002",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Mamadou prépare la danse du soir.",
+        "en": "Mamadou gets the evening dance ready."
+      },
+      "prompt": {
+        "fr": "Il y a 9 danseurs devant le feu et 8 danseurs derrière. Combien de danseurs en tout ?",
+        "en": "There are 9 dancers in front of the fire and 8 dancers behind it. How many dancers in all?"
+      },
       "choices": [
-        {"id": "a", "text": {"fr": "16", "en": "16"}, "misconception": "mis_off_by_one"},
-        {"id": "b", "text": {"fr": "17", "en": "17"}},
-        {"id": "c", "text": {"fr": "1", "en": "1"}, "misconception": "mis_subtract_instead_of_add"},
-        {"id": "d", "text": {"fr": "18", "en": "18"}, "misconception": "mis_off_by_one"}
+        {
+          "id": "a",
+          "text": {
+            "fr": "16",
+            "en": "16"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "17",
+            "en": "17"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "1",
+            "en": "1"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "18",
+            "en": "18"
+          },
+          "misconception": "mis_off_by_one"
+        }
       ],
-      "answer": {"kind": "choice", "correct": "b", "calc_choice": {"b": "9+8"}},
-      "hint": {"fr": "Fais d’abord 9 + 1, puis ajoute le reste.", "en": "First make 9 + 1, then add the rest."},
-      "explain": {"fr": "9 + 8 = 9 + 1 + 7, donc 10 + 7 = 17.", "en": "9 + 8 = 9 + 1 + 7, so 10 + 7 = 17."},
-      "tags": ["dance", "add-within-20", "village"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "9+8"
+        }
+      },
+      "hint": {
+        "fr": "Fais d’abord 9 + 1, puis ajoute le reste.",
+        "en": "First make 9 + 1, then add the rest."
+      },
+      "explain": {
+        "fr": "9 + 8 = 9 + 1 + 7, donc 10 + 7 = 17.",
+        "en": "9 + 8 = 9 + 1 + 7, so 10 + 7 = 17."
+      },
+      "tags": [
+        "dance",
+        "add-within-20",
+        "village"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
     },
     {
-      "id": "histoires.marche.001", "quest": "histoires.marche", "skill": "ARI-OPE-A06a", "type": "numeric", "grade": 4, "difficulty": 3, "style": "context",
-      "story": {"fr": "Fatou vend des mangues sous le grand baobab.", "en": "Fatou sells mangoes under the big baobab."},
-      "prompt": {"fr": "Elle range ses mangues en 4 rangées de 8. Combien de mangues a-t-elle ?", "en": "She sets her mangoes in 4 rows of 8. How many mangoes does she have?"},
-      "answer": {"kind": "numeric", "value": 32, "calc": "4*8"},
+      "id": "histoires.marche.001",
+      "quest": "histoires.marche",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Fatou vend des mangues sous le grand baobab.",
+        "en": "Fatou sells mangoes under the big baobab."
+      },
+      "prompt": {
+        "fr": "Elle range ses mangues en 4 rangées de 8. Combien de mangues a-t-elle ?",
+        "en": "She sets her mangoes in 4 rows of 8. How many mangoes does she have?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 32,
+        "calc": "4*8"
+      },
       "common_errors": [
-        {"value": 12, "misconception": "mis_add_instead_of_multiply", "feedback": {"fr": "Les rangées sont égales : pense à des groupes de même taille.", "en": "The rows are equal: think of groups of the same size."}},
-        {"value": 31, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Recompte les rangées une à une.", "en": "Close! Count the rows again one by one."}}
+        {
+          "value": 12,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les rangées sont égales : pense à des groupes de même taille.",
+            "en": "The rows are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 31,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les rangées une à une.",
+            "en": "Close! Count the rows again one by one."
+          }
+        }
       ],
-      "hint": {"fr": "Compte 8, puis encore 8, quatre fois.", "en": "Count 8, then 8 again, four times."},
-      "explain": {"fr": "4 rangées de 8 : 8 + 8 + 8 + 8 = 32.", "en": "4 rows of 8: 8 + 8 + 8 + 8 = 32."},
-      "tags": ["market", "equal-groups", "mangoes"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "hint": {
+        "fr": "Compte 8, puis encore 8, quatre fois.",
+        "en": "Count 8, then 8 again, four times."
+      },
+      "explain": {
+        "fr": "4 rangées de 8 : 8 + 8 + 8 + 8 = 32.",
+        "en": "4 rows of 8: 8 + 8 + 8 + 8 = 32."
+      },
+      "tags": [
+        "market",
+        "equal-groups",
+        "mangoes"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
+    },
+    {
+      "id": "histoires.tambours.003",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Kofi prépare les calebasses sonores pour la fête.",
+        "en": "Kofi gets the gourd shakers ready for the party."
+      },
+      "prompt": {
+        "fr": "Il pose 3 calebasses rouges et 4 jaunes sur la natte. Combien de calebasses ?",
+        "en": "He puts 3 red gourds and 4 yellow gourds on the mat. How many gourds?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 7,
+        "calc": "3+4"
+      },
+      "common_errors": [
+        {
+          "value": 12,
+          "misconception": "mis_multiply_instead_of_add",
+          "feedback": {
+            "fr": "Ici, on réunit les calebasses : pense à additionner.",
+            "en": "Here the gourds come together, so think of adding."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les jaunes une à une.",
+            "en": "Close! Count the yellow ones again, one by one."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les rouges, puis continue avec les jaunes.",
+        "en": "Count the red ones, then keep going with the yellow ones."
+      },
+      "explain": {
+        "fr": "Calcul : 3 + 4 = 7.",
+        "en": "Working: 3 + 4 = 7."
+      },
+      "tags": [
+        "gourds",
+        "add-within-20",
+        "music"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.tambours.004",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Aïcha range les instruments du griot.",
+        "en": "Aïcha puts away the storyteller’s instruments."
+      },
+      "prompt": {
+        "fr": "Il y a 9 koras et 7 balafons. Combien d’instruments en tout ?",
+        "en": "There are 9 koras and 7 balafons. How many instruments in all?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "15",
+            "en": "15"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "2",
+            "en": "2"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "63",
+            "en": "63"
+          },
+          "misconception": "mis_multiply_instead_of_add"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "16",
+            "en": "16"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d",
+        "calc_choice": {
+          "d": "9+7"
+        }
+      },
+      "hint": {
+        "fr": "Fais 9 + 1 pour arriver à dix, puis ajoute ce qui reste.",
+        "en": "Make 9 + 1 to reach ten, then add what is left."
+      },
+      "explain": {
+        "fr": "9 + 7 = 9 + 1 + 6, donc 10 + 6 = 16.",
+        "en": "9 + 7 = 9 + 1 + 6, so 10 + 6 = 16."
+      },
+      "tags": [
+        "kora",
+        "balafon",
+        "add-within-20"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.tambours.005",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Sékou range trois rangées de tambours pour la danse.",
+        "en": "Sékou lines up three rows of drums for the dance."
+      },
+      "prompt": {
+        "fr": "Les rangées ont 6, 7 et 5 tambours. Combien de tambours en tout ?",
+        "en": "The rows have 6, 7 and 5 drums. How many drums in all?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 18,
+        "calc": "6+7+5"
+      },
+      "common_errors": [
+        {
+          "value": 17,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte chaque rangée avec soin.",
+            "en": "Close! Count each row carefully."
+          }
+        },
+        {
+          "value": 13,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "N’oublie pas la dernière rangée.",
+            "en": "Do not forget the last row."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne deux rangées, puis ajoute la troisième.",
+        "en": "Add two rows, then add the third one."
+      },
+      "explain": {
+        "fr": "6 + 7 = 13, puis 13 + 5 = 18.",
+        "en": "6 + 7 = 13, then 13 + 5 = 18."
+      },
+      "tags": [
+        "drums",
+        "add-within-20",
+        "village"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.tambours.006",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Le village prépare la fête du soir.",
+        "en": "The village is getting ready for the evening party."
+      },
+      "prompt": {
+        "fr": "Il y a 12 chaises bleues et 5 chaises jaunes sous l’arbre. Combien de chaises ?",
+        "en": "There are 12 blue chairs and 5 yellow chairs under the tree. How many chairs?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 17,
+        "calc": "12+5"
+      },
+      "common_errors": [
+        {
+          "value": 7,
+          "misconception": "mis_subtract_instead_of_add",
+          "feedback": {
+            "fr": "Les chaises se réunissent : on additionne.",
+            "en": "The chairs come together, so we add."
+          }
+        },
+        {
+          "value": 18,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les chaises jaunes.",
+            "en": "Close! Count the yellow chairs again."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Garde 12 en tête et avance de 5 pas.",
+        "en": "Keep 12 in your head and hop 5 steps."
+      },
+      "explain": {
+        "fr": "12 + 5 : on ajoute les unités, 2 + 5 = 7, donc 17.",
+        "en": "12 + 5: add the ones, 2 + 5 = 7, so 17."
+      },
+      "tags": [
+        "chairs",
+        "add-within-20",
+        "party"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.tambours.007",
+      "quest": "histoires.tambours",
+      "skill": "ARI-OPE-A02a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Le tambour parlant appelle les voisins.",
+        "en": "The talking drum calls the neighbours."
+      },
+      "prompt": {
+        "fr": "Il frappe 13 coups, puis 7 coups. Combien de coups en tout ?",
+        "en": "It beats 13 times, then 7 times. How many beats in all?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "20",
+            "en": "20"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "19",
+            "en": "19"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "21",
+            "en": "21"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "6",
+            "en": "6"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "calc_choice": {
+          "a": "13+7"
+        }
+      },
+      "hint": {
+        "fr": "Cherche combien il faut pour arriver à la dizaine suivante depuis 13.",
+        "en": "Find how many it takes to reach the next ten from 13."
+      },
+      "explain": {
+        "fr": "13 + 7 : 3 + 7 = 10, donc 10 + 10 = 20.",
+        "en": "13 + 7: 3 + 7 = 10, so 10 + 10 = 20."
+      },
+      "tags": [
+        "talking-drum",
+        "add-within-20"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.001",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Le conteur a des cartes d’histoires sur sa natte. Il a 5 cartes.",
+        "en": "The storyteller has story cards on his mat. He has 5 cards."
+      },
+      "prompt": {
+        "fr": "Il en retourne 2 ce soir. Combien de cartes restent ?",
+        "en": "He turns over 2 tonight. How many cards are left?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "5-2"
+      },
+      "common_errors": [
+        {
+          "value": 7,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "Les cartes retournées s’en vont : pense à retirer.",
+            "en": "The turned cards go away, so think of taking away."
+          }
+        },
+        {
+          "value": 4,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Barre les cartes retournées et recompte.",
+            "en": "Close! Cross out the turned cards and count again."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Barre les cartes retournées, puis compte celles qui restent.",
+        "en": "Cross out the turned cards, then count the ones left."
+      },
+      "explain": {
+        "fr": "Calcul : 5 - 2 = 3.",
+        "en": "Working: 5 - 2 = 3."
+      },
+      "tags": [
+        "storyteller",
+        "subtract",
+        "cards"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.002",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Des enfants écoutent le conteur dans la cour. Ils sont 14.",
+        "en": "Children listen to the storyteller in the courtyard. There are 14 of them."
+      },
+      "prompt": {
+        "fr": "Six enfants vont boire de l’eau. Combien restent dans la cour ?",
+        "en": "Six children go to drink water. How many stay in the courtyard?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "7",
+            "en": "7"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "9",
+            "en": "9"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "8",
+            "en": "8"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "20",
+            "en": "20"
+          },
+          "misconception": "mis_add_instead_of_subtract"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c",
+        "calc_choice": {
+          "c": "14-6"
+        }
+      },
+      "hint": {
+        "fr": "Retire d’abord ce qu’il faut pour arriver à dix, puis retire le reste.",
+        "en": "First take away what it takes to reach ten, then take away the rest."
+      },
+      "explain": {
+        "fr": "14 - 6 = 14 - 4 - 2, donc 10 - 2 = 8.",
+        "en": "14 - 6 = 14 - 4 - 2, so 10 - 2 = 8."
+      },
+      "tags": [
+        "children",
+        "subtract",
+        "storytelling"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.003",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Des perroquets gris dorment dans le grand baobab. Il y en a 16.",
+        "en": "Grey parrots sleep in the big baobab. There are 16 of them."
+      },
+      "prompt": {
+        "fr": "Neuf s’envolent. Combien de perroquets restent ?",
+        "en": "Nine fly away. How many parrots are left?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 7,
+        "calc": "16-9"
+      },
+      "common_errors": [
+        {
+          "value": 25,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "Les perroquets partent : on retire.",
+            "en": "The parrots leave, so we take away."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte à partir de 16 en reculant.",
+            "en": "Close! Count back from 16 again."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Recule jusqu’à dix, puis recule encore.",
+        "en": "Count back to ten, then keep counting back."
+      },
+      "explain": {
+        "fr": "16 - 9 = 16 - 6 - 3, donc 10 - 3 = 7.",
+        "en": "16 - 9 = 16 - 6 - 3, so 10 - 3 = 7."
+      },
+      "tags": [
+        "baobab",
+        "parrots",
+        "subtract"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.004",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Un potier de Fès, au Maroc, expose ses bols. Il a 15 bols.",
+        "en": "A potter in Fez, Morocco, shows his bowls. He has 15 bowls."
+      },
+      "prompt": {
+        "fr": "Il en vend 5. Combien de bols lui reste-t-il ?",
+        "en": "He sells 5. How many bowls does he have left?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 10,
+        "calc": "15-5"
+      },
+      "common_errors": [
+        {
+          "value": 20,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "Les bols vendus s’en vont : on retire.",
+            "en": "The sold bowls go away, so we take away."
+          }
+        },
+        {
+          "value": 9,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les bols qui restent.",
+            "en": "Close! Count the bowls left again."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Retire les unités, puis regarde ce qui reste.",
+        "en": "Take away the ones, then see what is left."
+      },
+      "explain": {
+        "fr": "Calcul : 15 - 5 = 10.",
+        "en": "Working: 15 - 5 = 10."
+      },
+      "tags": [
+        "pottery",
+        "Morocco",
+        "subtract"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.005",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Maïmouna cueille des fleurs d’hibiscus pour la fête. Le matin, elle en cueille 24.",
+        "en": "Maïmouna picks hibiscus flowers for the party. In the morning she picks 24."
+      },
+      "prompt": {
+        "fr": "L’après-midi, elle en cueille 13. Combien de fleurs ?",
+        "en": "In the afternoon she picks 13. How many flowers?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "11",
+            "en": "11"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "36",
+            "en": "36"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "27",
+            "en": "27"
+          },
+          "misconception": "mis_partial_result"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "37",
+            "en": "37"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d",
+        "calc_choice": {
+          "d": "24+13"
+        }
+      },
+      "hint": {
+        "fr": "Additionne les dizaines, puis les unités.",
+        "en": "Add the tens, then the ones."
+      },
+      "explain": {
+        "fr": "20 + 10 = 30 et 4 + 3 = 7, donc 37.",
+        "en": "20 + 10 = 30 and 4 + 3 = 7, so 37."
+      },
+      "tags": [
+        "hibiscus",
+        "add",
+        "garden"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.006",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Un pêcheur de Saint-Louis, au Sénégal, revient du fleuve. Il a 42 poissons.",
+        "en": "A fisherman from Saint-Louis, Senegal, comes back from the river. He has 42 fish."
+      },
+      "prompt": {
+        "fr": "Il en vend 17 au marché. Combien de poissons restent ?",
+        "en": "He sells 17 at the market. How many fish are left?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 25,
+        "calc": "42-17"
+      },
+      "common_errors": [
+        {
+          "value": 59,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "Les poissons vendus s’en vont : on retire.",
+            "en": "The sold fish go away, so we take away."
+          }
+        },
+        {
+          "value": 35,
+          "misconception": "mis_forgot_borrow",
+          "feedback": {
+            "fr": "Attention à l’échange d’une dizaine contre dix unités.",
+            "en": "Watch the exchange of one ten for ten ones."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Retire d’abord une dizaine, puis retire les unités.",
+        "en": "First take away one ten, then take away the ones."
+      },
+      "explain": {
+        "fr": "42 - 10 = 32, puis 32 - 7 = 25.",
+        "en": "42 - 10 = 32, then 32 - 7 = 25."
+      },
+      "tags": [
+        "fish",
+        "Senegal",
+        "subtract"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.conteur.007",
+      "quest": "histoires.conteur",
+      "skill": "ARI-OPE-A04a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Au port, les pirogues colorées arrivent.",
+        "en": "At the harbour, the colourful canoes arrive."
+      },
+      "prompt": {
+        "fr": "Il y a 38 pirogues le matin et 27 le soir. Combien de pirogues en tout ?",
+        "en": "There are 38 canoes in the morning and 27 in the evening. How many canoes in all?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "11",
+            "en": "11"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "65",
+            "en": "65"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "55",
+            "en": "55"
+          },
+          "misconception": "mis_forgot_carry"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "64",
+            "en": "64"
+          },
+          "misconception": "mis_off_by_one"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "38+27"
+        }
+      },
+      "hint": {
+        "fr": "Additionne les unités : y a-t-il une dizaine à retenir ?",
+        "en": "Add the ones: is there a ten to carry?"
+      },
+      "explain": {
+        "fr": "38 + 27 : 8 + 7 = 15, 30 + 20 = 50, donc 65.",
+        "en": "38 + 27: 8 + 7 = 15, 30 + 20 = 50, so 65."
+      },
+      "tags": [
+        "canoes",
+        "add",
+        "harbour"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.001",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Deux sortes de tambours jouent ensemble.",
+        "en": "Two kinds of drums play together."
+      },
+      "prompt": {
+        "fr": "Grand, petit, grand, petit, grand. Quel tambour vient ensuite ?",
+        "en": "Big, small, big, small, big. Which drum comes next?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Un petit tambour",
+            "en": "A small drum"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Un grand tambour",
+            "en": "A big drum"
+          },
+          "misconception": "mis_pattern_wrong_rule"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Deux grands tambours",
+            "en": "Two big drums"
+          },
+          "misconception": "mis_pattern_last_step"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      },
+      "hint": {
+        "fr": "Regarde comment les tambours se répètent.",
+        "en": "Look at how the drums repeat."
+      },
+      "explain": {
+        "fr": "Le motif est grand, petit. Après un grand, vient un petit.",
+        "en": "The pattern is big, small. After a big one comes a small one."
+      },
+      "tags": [
+        "rhythm",
+        "pattern",
+        "drums"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.002",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Les colliers de perles grandissent de case en case.",
+        "en": "The bead necklaces grow from box to box."
+      },
+      "prompt": {
+        "fr": "Les cases ont 2, 4, 6 et 8 perles. Combien de perles dans la case suivante ?",
+        "en": "The boxes hold 2, 4, 6 and 8 beads. How many beads in the next box?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 10,
+        "calc": "8+2"
+      },
+      "common_errors": [
+        {
+          "value": 9,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Regarde de combien on avance à chaque fois.",
+            "en": "Look at how much it grows each time."
+          }
+        },
+        {
+          "value": 12,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "Vérifie : de combien passe-t-on d’une case à l’autre ?",
+            "en": "Check: how much does it grow from one box to the next?"
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Cherche de combien on avance d’une case à la suivante.",
+        "en": "Find how much it grows from one box to the next."
+      },
+      "explain": {
+        "fr": "On ajoute 2 à chaque fois : 8 + 2 = 10.",
+        "en": "We add 2 each time: 8 + 2 = 10."
+      },
+      "tags": [
+        "beads",
+        "pattern",
+        "skip-count"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.003",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Le griot pose des calebasses en tas qui grandissent.",
+        "en": "The storyteller lines up growing piles of gourds."
+      },
+      "prompt": {
+        "fr": "Les tas ont 4, 8, 12 et 16 calebasses. Combien dans le tas suivant ?",
+        "en": "The piles have 4, 8, 12 and 16 gourds. How many in the next pile?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 20,
+        "calc": "16+4"
+      },
+      "common_errors": [
+        {
+          "value": 18,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Regarde de combien chaque tas grandit.",
+            "en": "Look at how much each pile grows."
+          }
+        },
+        {
+          "value": 24,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "Vérifie le pas entre deux tas.",
+            "en": "Check the step between two piles."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compare deux tas voisins pour trouver le pas.",
+        "en": "Compare two neighbouring piles to find the step."
+      },
+      "explain": {
+        "fr": "On ajoute 4 à chaque fois : 16 + 4 = 20.",
+        "en": "We add 4 each time: 16 + 4 = 20."
+      },
+      "tags": [
+        "gourds",
+        "pattern",
+        "skip-count"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.004",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Un tisserand du Ghana tisse un triangle de kente.",
+        "en": "A weaver in Ghana weaves a triangle of kente cloth."
+      },
+      "prompt": {
+        "fr": "Les rangées ont 1, 2, 3 et 4 carreaux. Combien de carreaux dans la rangée suivante ?",
+        "en": "The rows have 1, 2, 3 and 4 squares. How many squares in the next row?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "4+1"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "Ce nombre est déjà dans la suite : avance d’un pas.",
+            "en": "That number is already in the sequence: take one more step."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Regarde de combien chaque rangée grandit.",
+            "en": "Look at how much each row grows."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Regarde de combien chaque rangée grandit.",
+        "en": "Look at how much each row grows."
+      },
+      "explain": {
+        "fr": "Chaque rangée a un carreau de plus : 4 + 1 = 5.",
+        "en": "Each row has one more square: 4 + 1 = 5."
+      },
+      "tags": [
+        "kente",
+        "Ghana",
+        "pattern"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.005",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Le musicien aligne des paniers de mangues.",
+        "en": "The musician lines up baskets of mangoes."
+      },
+      "prompt": {
+        "fr": "Les paniers ont 5, 10, ?, 20 et 25 mangues. Combien dans le panier caché ?",
+        "en": "The baskets hold 5, 10, ?, 20 and 25 mangoes. How many in the hidden basket?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 15,
+        "calc": "10+5"
+      },
+      "common_errors": [
+        {
+          "value": 12,
+          "misconception": "mis_missing_term",
+          "feedback": {
+            "fr": "Regarde de combien on avance entre deux paniers voisins.",
+            "en": "Look at the step between two neighbouring baskets."
+          }
+        },
+        {
+          "value": 20,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Ce nombre est déjà dans la suite : regarde l’ordre.",
+            "en": "That number is already in the sequence: check the order."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve le pas avec 5 et 10, puis vérifie avec 20 et 25.",
+        "en": "Find the step with 5 and 10, then check with 20 and 25."
+      },
+      "explain": {
+        "fr": "On ajoute 5 à chaque fois : 10 + 5 = 15.",
+        "en": "We add 5 each time: 10 + 5 = 15."
+      },
+      "tags": [
+        "baskets",
+        "missing-term",
+        "skip-count"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.006",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Les paniers du marché se vident peu à peu.",
+        "en": "The market baskets empty bit by bit."
+      },
+      "prompt": {
+        "fr": "Les paniers ont 30, 27, 24 et 21 mangues. Combien dans le panier suivant ?",
+        "en": "The baskets hold 30, 27, 24 and 21 mangoes. How many in the next basket?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 18,
+        "calc": "21-3"
+      },
+      "common_errors": [
+        {
+          "value": 22,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "La suite descend : regarde de combien.",
+            "en": "The sequence goes down: look at how much."
+          }
+        },
+        {
+          "value": 24,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "Ce nombre est déjà dans la suite : avance d’un pas.",
+            "en": "That number is already in the sequence: take one more step."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte en reculant : trouve de combien on recule à chaque fois.",
+        "en": "Count backwards: find how much it drops each time."
+      },
+      "explain": {
+        "fr": "On retire 3 à chaque fois : 21 - 3 = 18.",
+        "en": "We take away 3 each time: 21 - 3 = 18."
+      },
+      "tags": [
+        "baskets",
+        "pattern",
+        "count-back"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.007",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Une danseuse du Kenya compte ses pas du matin.",
+        "en": "A dancer in Kenya counts her morning steps."
+      },
+      "prompt": {
+        "fr": "Elle fait 4, 7, 10 et 13 pas. Combien de pas fait-elle ensuite ?",
+        "en": "She takes 4, 7, 10 and 13 steps. How many steps does she take next?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 16,
+        "calc": "13+3"
+      },
+      "common_errors": [
+        {
+          "value": 14,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Cherche de combien on avance entre deux nombres.",
+            "en": "Find how much it grows between two numbers."
+          }
+        },
+        {
+          "value": 10,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "Ce nombre est déjà dans la suite : avance encore.",
+            "en": "That number is already in the sequence: keep going."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule l’écart entre deux nombres qui se suivent.",
+        "en": "Work out the gap between two numbers in a row."
+      },
+      "explain": {
+        "fr": "On ajoute 3 à chaque fois : 13 + 3 = 16.",
+        "en": "We add 3 each time: 13 + 3 = 16."
+      },
+      "tags": [
+        "dance",
+        "Kenya",
+        "pattern"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.008",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un maçon bâtit un mur de briques en escalier.",
+        "en": "A mason builds a brick wall in steps."
+      },
+      "prompt": {
+        "fr": "La rangée 1 a 3 briques, la 2 en a 5, la 3 en a 7. Combien dans la rangée 6 ?",
+        "en": "Row 1 has 3 bricks, row 2 has 5, row 3 has 7. How many in row 6?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 13,
+        "calc": "3+2*5"
+      },
+      "common_errors": [
+        {
+          "value": 9,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "C’est la rangée 4 ! Continue jusqu’à la rangée 6.",
+            "en": "That is row 4! Keep going to row 6."
+          }
+        },
+        {
+          "value": 18,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Les briques ne sont pas multipliées : regarde le pas.",
+            "en": "The bricks are not multiplied: look at the step."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve le pas, puis écris chaque rangée jusqu’à la sixième.",
+        "en": "Find the step, then write each row up to the sixth."
+      },
+      "explain": {
+        "fr": "On ajoute 2 : 3, 5, 7, 9, 11, 13. La rangée 6 a 13 briques.",
+        "en": "We add 2: 3, 5, 7, 9, 11, 13. Row 6 has 13 bricks."
+      },
+      "tags": [
+        "bricks",
+        "pattern",
+        "architecture"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.009",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Au Mali, un artisan peint un tissu bogolan.",
+        "en": "In Mali, a craftsman paints a bogolan cloth."
+      },
+      "prompt": {
+        "fr": "La bande 1 a 6 losanges, la 2 en a 11, la 3 en a 16. Combien dans la bande 5 ?",
+        "en": "Strip 1 has 6 diamonds, strip 2 has 11, strip 3 has 16. How many in strip 5?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 26,
+        "calc": "6+4*5"
+      },
+      "common_errors": [
+        {
+          "value": 21,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "C’est la bande 4 ! Continue encore un pas.",
+            "en": "That is strip 4! Take one more step."
+          }
+        },
+        {
+          "value": 30,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Le nombre n’est pas multiplié par la place : cherche le pas.",
+            "en": "The number is not times the place: look for the step."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve de combien on avance, puis continue bande par bande.",
+        "en": "Find the step, then continue strip by strip."
+      },
+      "explain": {
+        "fr": "On ajoute 5 : 6, 11, 16, 21, 26. La bande 5 a 26 losanges.",
+        "en": "We add 5: 6, 11, 16, 21, 26. Strip 5 has 26 diamonds."
+      },
+      "tags": [
+        "bogolan",
+        "Mali",
+        "pattern"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.010",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Chaque soir, le tambour frappe plus de coups.",
+        "en": "Each evening, the drum beats more times."
+      },
+      "prompt": {
+        "fr": "Il frappe 3, 6, 12 et 24 coups. Combien de coups le soir suivant ?",
+        "en": "It beats 3, 6, 12 and 24 times. How many beats the next evening?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 48,
+        "calc": "24*2"
+      },
+      "common_errors": [
+        {
+          "value": 36,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Compare chaque nombre avec le précédent : on ajoute ou on multiplie ?",
+            "en": "Compare each number with the one before: add or multiply?"
+          }
+        },
+        {
+          "value": 30,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Le pas change à chaque fois : cherche autre chose.",
+            "en": "The step changes each time: look for something else."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compare 6 et 3, puis 12 et 6 : que remarques-tu ?",
+        "en": "Compare 6 and 3, then 12 and 6: what do you notice?"
+      },
+      "explain": {
+        "fr": "Chaque nombre est le double du précédent : 24 x 2 = 48.",
+        "en": "Each number is double the one before: 24 x 2 = 48."
+      },
+      "tags": [
+        "drum",
+        "doubling",
+        "pattern"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.011",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Au Maroc, des panneaux indiquent la route vers Marrakech.",
+        "en": "In Morocco, signs show the road to Marrakech."
+      },
+      "prompt": {
+        "fr": "Les panneaux indiquent 50, 43, 36 et 29 km. Quel nombre sur le panneau suivant ?",
+        "en": "The signs show 50, 43, 36 and 29 km. What number on the next sign?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "23",
+            "en": "23"
+          },
+          "misconception": "mis_pattern_last_step"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "21",
+            "en": "21"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "22",
+            "en": "22"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "30",
+            "en": "30"
+          },
+          "misconception": "mis_pattern_wrong_rule"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c",
+        "calc_choice": {
+          "c": "29-7"
+        }
+      },
+      "hint": {
+        "fr": "Trouve de combien la distance baisse entre deux panneaux.",
+        "en": "Find how much the distance drops between two signs."
+      },
+      "explain": {
+        "fr": "On retire 7 à chaque fois : 29 - 7 = 22.",
+        "en": "We take away 7 each time: 29 - 7 = 22."
+      },
+      "tags": [
+        "Morocco",
+        "road-signs",
+        "count-back"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.rythmes.012",
+      "quest": "histoires.rythmes",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "À Marrakech, un artisan pose des carreaux de zellige.",
+        "en": "In Marrakech, a craftsman lays zellige tiles."
+      },
+      "prompt": {
+        "fr": "Le motif 1 a 4 carreaux, le 2 en a 9, le 3 en a 16. Combien dans le motif 5 ?",
+        "en": "Pattern 1 has 4 tiles, pattern 2 has 9, pattern 3 has 16. How many in pattern 5?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 36,
+        "calc": "6*6"
+      },
+      "common_errors": [
+        {
+          "value": 25,
+          "misconception": "mis_pattern_last_step",
+          "feedback": {
+            "fr": "C’est le motif 4 ! Regarde la forme des carreaux.",
+            "en": "That is pattern 4! Look at the shape of the tiles."
+          }
+        },
+        {
+          "value": 32,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Regarde la forme : chaque motif est un carré.",
+            "en": "Look at the shape: each pattern is a square."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Dessine les motifs : de combien de carreaux est le côté ?",
+        "en": "Draw the patterns: how many tiles long is each side?"
+      },
+      "explain": {
+        "fr": "Les carrés ont 2, 3, 4, puis 5, puis 6 carreaux de côté : 6 x 6 = 36.",
+        "en": "The squares have sides of 2, 3, 4, then 5, then 6 tiles: 6 x 6 = 36."
+      },
+      "tags": [
+        "zellige",
+        "Morocco",
+        "square-numbers"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.001",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Awa compte ses perles sur un plateau.",
+        "en": "Awa counts her beads on a tray."
+      },
+      "prompt": {
+        "fr": "Il y a 1 plateau de 10 perles et 4 perles seules. Combien de perles ?",
+        "en": "There is 1 tray of 10 beads and 4 loose beads. How many beads?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 14,
+        "calc": "10+4"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Un plateau compte pour dix perles, pas pour une.",
+            "en": "One tray counts as ten beads, not one."
+          }
+        },
+        {
+          "value": 41,
+          "misconception": "mis_digit_swap",
+          "feedback": {
+            "fr": "Presque ! Les perles seules sont des unités.",
+            "en": "Close! The loose beads are ones."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Un plateau de dix, puis compte les perles seules.",
+        "en": "One tray of ten, then count the loose beads."
+      },
+      "explain": {
+        "fr": "Calcul : 10 + 4 = 14.",
+        "en": "Working: 10 + 4 = 14."
+      },
+      "tags": [
+        "beads",
+        "tens-ones"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.002",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Kwame range des mangues dans des cagettes.",
+        "en": "Kwame puts mangoes into crates."
+      },
+      "prompt": {
+        "fr": "Il remplit 2 cagettes de 10 mangues et garde 3 mangues seules. Combien de mangues ?",
+        "en": "He fills 2 crates of 10 mangoes and keeps 3 loose mangoes. How many mangoes?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 23,
+        "calc": "2*10+3"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Chaque cagette compte pour dix mangues.",
+            "en": "Each crate counts as ten mangoes."
+          }
+        },
+        {
+          "value": 32,
+          "misconception": "mis_digit_swap",
+          "feedback": {
+            "fr": "Presque ! Les dizaines d’abord, puis les unités.",
+            "en": "Close! Tens first, then ones."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte de 10 en 10, puis ajoute les mangues seules.",
+        "en": "Count by tens, then add the loose mangoes."
+      },
+      "explain": {
+        "fr": "10, 20, puis 21, 22, 23 : 23 mangues.",
+        "en": "10, 20, then 21, 22, 23: 23 mangoes."
+      },
+      "tags": [
+        "mangoes",
+        "tens-ones"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.003",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Le marchand vend des bananes par paires.",
+        "en": "The trader sells bananas in pairs."
+      },
+      "prompt": {
+        "fr": "Il y a 6 paires de bananes. Combien de bananes en tout ?",
+        "en": "There are 6 pairs of bananas. How many bananas in all?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "6",
+            "en": "6"
+          },
+          "misconception": "mis_skip_count"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "13",
+            "en": "13"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "12",
+            "en": "12"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "8",
+            "en": "8"
+          },
+          "misconception": "mis_wrong_operation"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c",
+        "calc_choice": {
+          "c": "6*2"
+        }
+      },
+      "hint": {
+        "fr": "Compte de 2 en 2 en touchant chaque paire.",
+        "en": "Count by twos, touching each pair."
+      },
+      "explain": {
+        "fr": "2, 4, 6, 8, 10, 12 : 12 bananes.",
+        "en": "2, 4, 6, 8, 10, 12: 12 bananas."
+      },
+      "tags": [
+        "bananas",
+        "count-by-2"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.004",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Zuri trie des graines pour la soupe. Les graines sont en tas de 5.",
+        "en": "Zuri sorts seeds for the soup. The seeds are in piles of 5."
+      },
+      "prompt": {
+        "fr": "Il y a 6 tas. Combien de graines ?",
+        "en": "There are 6 piles. How many seeds?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 30,
+        "calc": "6*5"
+      },
+      "common_errors": [
+        {
+          "value": 11,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On compte des tas égaux : pense à sauter de cinq en cinq.",
+            "en": "We count equal piles: think of jumping by fives."
+          }
+        },
+        {
+          "value": 25,
+          "misconception": "mis_skip_count",
+          "feedback": {
+            "fr": "Presque ! Recompte les tas en sautant de cinq en cinq.",
+            "en": "Close! Count the piles again, jumping by fives."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte de 5 en 5, un tas après l’autre.",
+        "en": "Count by fives, one pile after another."
+      },
+      "explain": {
+        "fr": "5, 10, 15, 20, 25, 30 : 30 graines.",
+        "en": "5, 10, 15, 20, 25, 30: 30 seeds."
+      },
+      "tags": [
+        "seeds",
+        "count-by-5"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.005",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Nia vend des oranges au marché.",
+        "en": "Nia sells oranges at the market."
+      },
+      "prompt": {
+        "fr": "Elle a 4 filets de 10 oranges et 6 oranges seules. Combien d’oranges ?",
+        "en": "She has 4 nets of 10 oranges and 6 loose oranges. How many oranges?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 46,
+        "calc": "4*10+6"
+      },
+      "common_errors": [
+        {
+          "value": 10,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Chaque filet compte pour dix oranges.",
+            "en": "Each net counts as ten oranges."
+          }
+        },
+        {
+          "value": 64,
+          "misconception": "mis_digit_swap",
+          "feedback": {
+            "fr": "Presque ! Les dizaines d’abord, puis les unités.",
+            "en": "Close! Tens first, then ones."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les filets de 10 en 10, puis les oranges seules.",
+        "en": "Count the nets by tens, then the loose oranges."
+      },
+      "explain": {
+        "fr": "Calcul : 40 + 6 = 46.",
+        "en": "Working: 40 + 6 = 46."
+      },
+      "tags": [
+        "oranges",
+        "tens-ones"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.006",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Idrissa range des mangues dans des paniers. Il remplit 5 paniers de 10 mangues.",
+        "en": "Idrissa puts mangoes in baskets. He fills 5 baskets of 10 mangoes."
+      },
+      "prompt": {
+        "fr": "Il garde 7 mangues seules. Combien de mangues ?",
+        "en": "He keeps 7 loose mangoes. How many mangoes?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "12",
+            "en": "12"
+          },
+          "misconception": "mis_place_value"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "75",
+            "en": "75"
+          },
+          "misconception": "mis_digit_swap"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "507",
+            "en": "507"
+          },
+          "misconception": "mis_place_value"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "57",
+            "en": "57"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d",
+        "calc_choice": {
+          "d": "5*10+7"
+        }
+      },
+      "hint": {
+        "fr": "Compte de 10 en 10, puis ajoute les unités.",
+        "en": "Count by tens, then add the ones."
+      },
+      "explain": {
+        "fr": "Calcul : 50 + 7 = 57.",
+        "en": "Working: 50 + 7 = 57."
+      },
+      "tags": [
+        "mangoes",
+        "tens-ones"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.007",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Au marché de Marrakech, au Maroc, Amir range des dattes.",
+        "en": "At the market in Marrakech, Morocco, Amir sorts dates."
+      },
+      "prompt": {
+        "fr": "Il a 3 piles de 10 dattes et 4 piles de 5 dattes. Combien de dattes ?",
+        "en": "He has 3 piles of 10 dates and 4 piles of 5 dates. How many dates?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 50,
+        "calc": "3*10+4*5"
+      },
+      "common_errors": [
+        {
+          "value": 7,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On compte les dattes, pas les piles.",
+            "en": "We count the dates, not the piles."
+          }
+        },
+        {
+          "value": 34,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Chaque pile de cinq compte pour cinq dattes.",
+            "en": "Each pile of five counts as five dates."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les piles de 10, puis continue de 5 en 5.",
+        "en": "Count the piles of 10, then continue by fives."
+      },
+      "explain": {
+        "fr": "30 + 20 = 50 dattes.",
+        "en": "30 + 20 = 50 dates."
+      },
+      "tags": [
+        "dates",
+        "Morocco",
+        "mixed-groups"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.perles.008",
+      "quest": "histoires.perles",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Maïmouna a 8 sacs de 10 grains et 2 sacs de 5 grains.",
+        "en": "Maïmouna has 8 bags of 10 seeds and 2 bags of 5 seeds."
+      },
+      "prompt": {
+        "fr": "Elle a aussi 3 grains seuls. Combien de grains en tout ?",
+        "en": "She also has 3 loose seeds. How many seeds in all?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 93,
+        "calc": "8*10+2*5+3"
+      },
+      "common_errors": [
+        {
+          "value": 13,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Chaque sac compte pour dix ou cinq grains.",
+            "en": "Each bag counts as ten or five seeds."
+          }
+        },
+        {
+          "value": 90,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "N’oublie pas les grains seuls.",
+            "en": "Do not forget the loose seeds."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les sacs de 10, puis ceux de 5, puis les grains seuls.",
+        "en": "Count the bags of 10, then those of 5, then the loose seeds."
+      },
+      "explain": {
+        "fr": "Calcul : 80 + 10 + 3 = 93.",
+        "en": "Working: 80 + 10 + 3 = 93."
+      },
+      "tags": [
+        "millet",
+        "tens-ones",
+        "mixed-groups"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.marche.002",
+      "quest": "histoires.marche",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Au marché de Dakar, au Sénégal, Awa vend des oranges.",
+        "en": "At the market in Dakar, Senegal, Awa sells oranges."
+      },
+      "prompt": {
+        "fr": "Elle a 3 paniers de 5 oranges. Combien d’oranges a-t-elle ?",
+        "en": "She has 3 baskets of 5 oranges. How many oranges does she have?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 15,
+        "calc": "3*5"
+      },
+      "common_errors": [
+        {
+          "value": 8,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les groupes sont égaux : pense à des groupes de même taille.",
+            "en": "The groups are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 14,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les paniers un à un.",
+            "en": "Close! Count the baskets again one by one."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte 5, puis encore 5, trois fois.",
+        "en": "Count 5, then 5 again, three times."
+      },
+      "explain": {
+        "fr": "3 paniers de 5 : 5 + 5 + 5 = 15.",
+        "en": "3 baskets of 5: 5 + 5 + 5 = 15."
+      },
+      "tags": [
+        "market",
+        "Senegal",
+        "equal-groups"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.marche.003",
+      "quest": "histoires.marche",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Au marché de Kumasi, au Ghana, Kofi vend des ananas.",
+        "en": "At the market in Kumasi, Ghana, Kofi sells pineapples."
+      },
+      "prompt": {
+        "fr": "Il range 6 rangées de 5 ananas. Combien d’ananas a-t-il ?",
+        "en": "He lines up 6 rows of 5 pineapples. How many pineapples does he have?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 30,
+        "calc": "6*5"
+      },
+      "common_errors": [
+        {
+          "value": 11,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les groupes sont égaux : pense à des groupes de même taille.",
+            "en": "The groups are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 35,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les rangées une à une.",
+            "en": "Close! Count the rows again one by one."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte de 5 en 5, rangée après rangée.",
+        "en": "Count by fives, row after row."
+      },
+      "explain": {
+        "fr": "5, 10, 15, 20, 25, 30 : 6 x 5 = 30.",
+        "en": "5, 10, 15, 20, 25, 30: 6 x 5 = 30."
+      },
+      "tags": [
+        "market",
+        "Ghana",
+        "pineapples"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.marche.004",
+      "quest": "histoires.marche",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "À Nairobi, au Kenya, Zuri vend des bananes plantain.",
+        "en": "In Nairobi, Kenya, Zuri sells plantains."
+      },
+      "prompt": {
+        "fr": "Elle a 5 paniers de 8 bananes. Combien de bananes a-t-elle ?",
+        "en": "She has 5 baskets of 8 plantains. How many plantains does she have?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 40,
+        "calc": "5*8"
+      },
+      "common_errors": [
+        {
+          "value": 13,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les groupes sont égaux : pense à des groupes de même taille.",
+            "en": "The groups are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 45,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Vérifie le fait de multiplication par 8.",
+            "en": "Close! Check the multiplication fact for 8."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte 8, puis encore 8, cinq fois.",
+        "en": "Count 8, then 8 again, five times."
+      },
+      "explain": {
+        "fr": "Calcul : 8 + 8 + 8 + 8 + 8 = 40.",
+        "en": "Working: 8 + 8 + 8 + 8 + 8 = 40."
+      },
+      "tags": [
+        "market",
+        "Kenya",
+        "plantain"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.marche.005",
+      "quest": "histoires.marche",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un tisserand de kente, au Ghana, assemble des bandes.",
+        "en": "A kente weaver in Ghana assembles strips."
+      },
+      "prompt": {
+        "fr": "Il place 9 bandes de 7 carreaux colorés. Combien de carreaux en tout ?",
+        "en": "He places 9 strips of 7 coloured squares. How many squares in all?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 63,
+        "calc": "9*7"
+      },
+      "common_errors": [
+        {
+          "value": 16,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les groupes sont égaux : pense à des groupes de même taille.",
+            "en": "The groups are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 56,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Presque ! Tu as compté une bande de moins.",
+            "en": "Close! You counted one strip too few."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte 7 en 7, ou pars de dix bandes de 7 et retire une bande.",
+        "en": "Count by sevens, or start from ten strips of 7 and remove one strip."
+      },
+      "explain": {
+        "fr": "Calcul : 9 x 7 = 63.",
+        "en": "Working: 9 x 7 = 63."
+      },
+      "tags": [
+        "kente",
+        "Ghana",
+        "equal-groups"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.pirogues.001",
+      "quest": "histoires.pirogues",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Sur le fleuve Niger, au Mali, des enfants montent en pirogue. Ils sont 12 et il y a 3 pirogues.",
+        "en": "On the Niger river in Mali, children climb into canoes. There are 12 of them and 3 canoes."
+      },
+      "prompt": {
+        "fr": "Chaque pirogue porte autant d’enfants. Combien par pirogue ?",
+        "en": "Each canoe carries the same number. How many per canoe?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "12/3"
+      },
+      "common_errors": [
+        {
+          "value": 15,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On partage en parts égales : pense à la division.",
+            "en": "We share into equal parts: think of dividing."
+          }
+        },
+        {
+          "value": 9,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On partage : regarde combien il y a de pirogues.",
+            "en": "We are sharing: look at how many canoes there are."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Distribue les enfants un par un dans chaque pirogue.",
+        "en": "Hand out the children one by one into each canoe."
+      },
+      "explain": {
+        "fr": "12 enfants dans 3 pirogues : 4 par pirogue, car 3 x 4 = 12.",
+        "en": "12 children in 3 canoes: 4 each, because 3 x 4 = 12."
+      },
+      "tags": [
+        "river",
+        "Mali",
+        "sharing"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.pirogues.002",
+      "quest": "histoires.pirogues",
+      "skill": "ARI-OPE-A06a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Un pêcheur de Saint-Louis range ses poissons dans des paniers. Il a 20 poissons et 4 paniers.",
+        "en": "A fisherman from Saint-Louis puts his fish in baskets. He has 20 fish and 4 baskets."
+      },
+      "prompt": {
+        "fr": "Il met autant de poissons dans chaque panier. Combien par panier ?",
+        "en": "He puts the same number in each basket. How many per basket?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "24",
+            "en": "24"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "16",
+            "en": "16"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "10",
+            "en": "10"
+          },
+          "misconception": "mis_remainder_as_quotient"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "5",
+            "en": "5"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d",
+        "calc_choice": {
+          "d": "20/4"
+        }
+      },
+      "hint": {
+        "fr": "Partage en 4 parts égales, un poisson à la fois.",
+        "en": "Share into 4 equal parts, one fish at a time."
+      },
+      "explain": {
+        "fr": "20 partagé en 4 : 5 par panier, car 4 x 5 = 20.",
+        "en": "20 shared into 4: 5 each, because 4 x 5 = 20."
+      },
+      "tags": [
+        "fish",
+        "Senegal",
+        "sharing"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.pirogues.003",
+      "quest": "histoires.pirogues",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Sur le fleuve Niger, au Mali, 7 pirogues partent au marché.",
+        "en": "On the Niger river in Mali, 7 canoes leave for the market."
+      },
+      "prompt": {
+        "fr": "Elles portent 56 sacs de mil en tout, en parts égales. Combien de sacs par pirogue ?",
+        "en": "They carry 56 sacks of millet in all, in equal parts. How many sacks per canoe?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 8,
+        "calc": "56/7"
+      },
+      "common_errors": [
+        {
+          "value": 63,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On partage : le résultat est plus petit que le total.",
+            "en": "We are sharing: the result is smaller than the total."
+          }
+        },
+        {
+          "value": 7,
+          "misconception": "mis_remainder_as_quotient",
+          "feedback": {
+            "fr": "Ce nombre est le nombre de pirogues, pas la part de chacune.",
+            "en": "That number is how many canoes, not each canoe’s share."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Cherche le nombre qui multiplié par 7 donne le total.",
+        "en": "Find the number that times 7 gives the total."
+      },
+      "explain": {
+        "fr": "56 divisé par 7 = 8, car 7 x 8 = 56.",
+        "en": "56 divided by 7 = 8, because 7 x 8 = 56."
+      },
+      "tags": [
+        "river",
+        "Mali",
+        "sharing"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.001",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Dans un village, Kofi clôture un potager carré.",
+        "en": "In a village, Kofi fences a square vegetable garden."
+      },
+      "prompt": {
+        "fr": "Chaque côté mesure 5 m. Quelle est la longueur de la clôture ?",
+        "en": "Each side measures 5 m. How long is the fence?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 20,
+        "calc": "4*5"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 25,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Fais le tour du carré : combien de côtés comptes-tu ?",
+        "en": "Walk around the square: how many sides do you count?"
+      },
+      "explain": {
+        "fr": "Calcul : 5 + 5 + 5 + 5 = 20 m.",
+        "en": "Working: 5 + 5 + 5 + 5 = 20 m."
+      },
+      "tags": [
+        "garden",
+        "perimeter",
+        "fence"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.002",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Maïmouna entoure son stand de marché avec une corde.",
+        "en": "Maïmouna surrounds her market stand with a rope."
+      },
+      "prompt": {
+        "fr": "Le stand fait 8 m sur 3 m. Quelle longueur de corde faut-il pour en faire le tour ?",
+        "en": "The stand is 8 m by 3 m. How much rope is needed to go around it?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 22,
+        "calc": "2*(8+3)"
+      },
+      "common_errors": [
+        {
+          "value": 11,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 24,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Dessine le rectangle : deux côtés longs, deux côtés courts.",
+        "en": "Draw the rectangle: two long sides, two short sides."
+      },
+      "explain": {
+        "fr": "Calcul : 8 + 3 + 8 + 3 = 22 m.",
+        "en": "Working: 8 + 3 + 8 + 3 = 22 m."
+      },
+      "tags": [
+        "market",
+        "perimeter",
+        "rope"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.003",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Au Kenya, une famille clôture un enclos pour ses chèvres.",
+        "en": "In Kenya, a family fences a pen for their goats."
+      },
+      "prompt": {
+        "fr": "L’enclos fait 9 m de long et 5 m de large. Quelle est la longueur de la clôture ?",
+        "en": "The pen is 9 m long and 5 m wide. How long is the fence?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 28,
+        "calc": "2*(9+5)"
+      },
+      "common_errors": [
+        {
+          "value": 14,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 45,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne la longueur et la largeur, puis pense aux deux côtés de chaque sorte.",
+        "en": "Add the length and the width, then think of two sides of each kind."
+      },
+      "explain": {
+        "fr": "Calcul : 9 + 5 + 9 + 5 = 28 m.",
+        "en": "Working: 9 + 5 + 9 + 5 = 28 m."
+      },
+      "tags": [
+        "goats",
+        "Kenya",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.004",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un champ d’igname a trois côtés, près d’Accra au Ghana.",
+        "en": "A yam field has three sides, near Accra in Ghana."
+      },
+      "prompt": {
+        "fr": "Ses côtés mesurent 12 m, 9 m et 8 m. Quelle est la longueur du tour du champ ?",
+        "en": "Its sides measure 12 m, 9 m and 8 m. How long is the way around the field?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 29,
+        "calc": "12+9+8"
+      },
+      "common_errors": [
+        {
+          "value": 21,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 108,
+          "misconception": "mis_multiply_instead_of_add",
+          "feedback": {
+            "fr": "Pour faire le tour, on additionne les côtés.",
+            "en": "To go around, we add the sides."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne les trois côtés, un par un.",
+        "en": "Add the three sides, one by one."
+      },
+      "explain": {
+        "fr": "Calcul : 12 + 9 + 8 = 29 m.",
+        "en": "Working: 12 + 9 + 8 = 29 m."
+      },
+      "tags": [
+        "field",
+        "Ghana",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.005",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "À Addis-Abeba, en Éthiopie, une place du village est carrée. Chaque côté mesure 9 m.",
+        "en": "In Addis Ababa, Ethiopia, a village square is a square shape. Each side measures 9 m."
+      },
+      "prompt": {
+        "fr": "On pose des guirlandes tout autour. Quelle longueur de guirlande ?",
+        "en": "Garlands go all the way around. How long are the garlands?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 36,
+        "calc": "4*9"
+      },
+      "common_errors": [
+        {
+          "value": 18,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 81,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Un carré a quatre côtés de même longueur.",
+        "en": "A square has four sides of the same length."
+      },
+      "explain": {
+        "fr": "Calcul : 9 + 9 + 9 + 9 = 36 m.",
+        "en": "Working: 9 + 9 + 9 + 9 = 36 m."
+      },
+      "tags": [
+        "square",
+        "Ethiopia",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.006",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Au Maroc, un jardin de riad est un grand rectangle.",
+        "en": "In Morocco, a riad garden is a big rectangle."
+      },
+      "prompt": {
+        "fr": "Il mesure 12 m de long et 8 m de large. Quelle est la longueur de la bordure de fleurs ?",
+        "en": "It is 12 m long and 8 m wide. How long is the flower border around it?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 40,
+        "calc": "2*(12+8)"
+      },
+      "common_errors": [
+        {
+          "value": 20,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 96,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne la longueur et la largeur, puis double.",
+        "en": "Add the length and the width, then double."
+      },
+      "explain": {
+        "fr": "Calcul : 12 + 8 + 12 + 8 = 40 m.",
+        "en": "Working: 12 + 8 + 12 + 8 = 40 m."
+      },
+      "tags": [
+        "garden",
+        "Morocco",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.007",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un champ du Sénégal a la forme d’un L. Le L tient dans un rectangle de 10 m sur 7 m.",
+        "en": "A field in Senegal is shaped like an L. The L fits in a 10 m by 7 m rectangle."
+      },
+      "prompt": {
+        "fr": "Un coin de 4 m sur 3 m est enlevé. Quel est son tour ?",
+        "en": "A 4 m by 3 m corner is cut out. How long is its edge?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 34,
+        "calc": "2*(10+7)"
+      },
+      "common_errors": [
+        {
+          "value": 17,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte tous les côtés de la figure.",
+            "en": "Count all the sides of the shape."
+          }
+        },
+        {
+          "value": 58,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé l’aire. On cherche le tour de la figure.",
+            "en": "You found the area. We want the distance around the shape."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Le coin enlevé ne change pas la longueur du tour : déplace les côtés.",
+        "en": "The cut corner does not change the length around: slide the sides."
+      },
+      "explain": {
+        "fr": "Le tour est le même que celui du grand rectangle : 10 + 7 + 10 + 7 = 34 m.",
+        "en": "The edge is the same as the big rectangle’s: 10 + 7 + 10 + 7 = 34 m."
+      },
+      "tags": [
+        "field",
+        "Senegal",
+        "L-shape"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.cloture.008",
+      "quest": "histoires.cloture",
+      "skill": "MES-A06",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Dans un village du Nigeria, Amara clôture un enclos rectangulaire. La clôture fait 36 m en tout.",
+        "en": "In a village in Nigeria, Amara fences a rectangular pen. The fence is 36 m long in all."
+      },
+      "prompt": {
+        "fr": "L’enclos mesure 11 m de long. Combien mesure sa largeur ?",
+        "en": "The pen is 11 m long. How wide is it?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 7,
+        "calc": "36/2-11"
+      },
+      "common_errors": [
+        {
+          "value": 25,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Il y a deux côtés longs et deux côtés larges : pense à la moitié du tour.",
+            "en": "There are two long sides and two wide sides: think of half the way around."
+          }
+        },
+        {
+          "value": 14,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Regarde : un seul côté long est retiré, pas deux.",
+            "en": "Look: only one long side is removed, not two."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Prends la moitié du tour, puis retire la longueur.",
+        "en": "Take half of the way around, then take away the length."
+      },
+      "explain": {
+        "fr": "La moitié du tour : 36 : 2 = 18, puis 18 - 11 = 7 m.",
+        "en": "Half the way around: 36 / 2 = 18, then 18 - 11 = 7 m."
+      },
+      "tags": [
+        "pen",
+        "Nigeria",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.001",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "Au marché de Dakar, un tailleur compte ses pagnes.",
+        "en": "At the Dakar market, a tailor counts his wraps."
+      },
+      "prompt": {
+        "fr": "Il a 52 pagnes rouges et 19 bleus. Environ combien de pagnes en tout ?",
+        "en": "He has 52 red wraps and 19 blue ones. About how many wraps in all?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "33",
+            "en": "33"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "70",
+            "en": "70"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "60",
+            "en": "60"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "80",
+            "en": "80"
+          },
+          "misconception": "mis_estimate_rounding"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "50+20"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis chaque nombre à la dizaine la plus proche.",
+        "en": "Round each number to the nearest ten."
+      },
+      "explain": {
+        "fr": "52 est proche de 50 et 19 est proche de 20 : 50 + 20 = 70.",
+        "en": "52 is close to 50 and 19 is close to 20: 50 + 20 = 70."
+      },
+      "tags": [
+        "estimate",
+        "market",
+        "Senegal"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.002",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Au Ghana, on prépare des sacs de cacao. Lundi, il y a 48 sacs.",
+        "en": "In Ghana, cocoa sacks are being prepared. On Monday there are 48 sacks."
+      },
+      "prompt": {
+        "fr": "Mardi, il y a 31 sacs. Environ combien de sacs ?",
+        "en": "On Tuesday there are 31 sacks. About how many sacks?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "80",
+            "en": "80"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "70",
+            "en": "70"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "90",
+            "en": "90"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "17",
+            "en": "17"
+          },
+          "misconception": "mis_wrong_operation"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "calc_choice": {
+          "a": "50+30"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis 48 et 31 à la dizaine la plus proche.",
+        "en": "Round 48 and 31 to the nearest ten."
+      },
+      "explain": {
+        "fr": "48 est proche de 50 et 31 est proche de 30 : 50 + 30 = 80.",
+        "en": "48 is close to 50 and 31 is close to 30: 50 + 30 = 80."
+      },
+      "tags": [
+        "estimate",
+        "Ghana",
+        "cocoa"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.003",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "À Nairobi, au Kenya, un bus porte des voyageurs. Le matin, 198 voyageurs montent.",
+        "en": "In Nairobi, Kenya, a bus carries passengers. In the morning, 198 passengers get on."
+      },
+      "prompt": {
+        "fr": "Le soir, 304 montent. Environ combien de voyageurs ?",
+        "en": "In the evening, 304 get on. About how many passengers?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "400",
+            "en": "400"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "600",
+            "en": "600"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "100",
+            "en": "100"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "500",
+            "en": "500"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d",
+        "calc_choice": {
+          "d": "200+300"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis chaque nombre à la centaine la plus proche.",
+        "en": "Round each number to the nearest hundred."
+      },
+      "explain": {
+        "fr": "198 est proche de 200 et 304 est proche de 300 : 200 + 300 = 500.",
+        "en": "198 is close to 200 and 304 is close to 300: 200 + 300 = 500."
+      },
+      "tags": [
+        "estimate",
+        "Kenya",
+        "bus"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.004",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 1,
+      "style": "context",
+      "story": {
+        "fr": "En Éthiopie, on sèche des grains de café sur des claies.",
+        "en": "In Ethiopia, coffee beans dry on racks."
+      },
+      "prompt": {
+        "fr": "Il y a 68 claies d’un côté et 23 de l’autre. Environ combien de claies ?",
+        "en": "There are 68 racks on one side and 23 on the other. About how many racks?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "100",
+            "en": "100"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "45",
+            "en": "45"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "90",
+            "en": "90"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "80",
+            "en": "80"
+          },
+          "misconception": "mis_estimate_rounding"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c",
+        "calc_choice": {
+          "c": "70+20"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis 68 et 23 à la dizaine la plus proche.",
+        "en": "Round 68 and 23 to the nearest ten."
+      },
+      "explain": {
+        "fr": "68 est proche de 70 et 23 est proche de 20 : 70 + 20 = 90.",
+        "en": "68 is close to 70 and 23 is close to 20: 70 + 20 = 90."
+      },
+      "tags": [
+        "estimate",
+        "Ethiopia",
+        "coffee"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.005",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Au Maroc, un potier de Fès fabrique des tajines. Il a 82 tajines.",
+        "en": "In Morocco, a potter in Fez makes tagines. He has 82 tagines."
+      },
+      "prompt": {
+        "fr": "Il en vend 39. Environ combien de tajines restent ?",
+        "en": "He sells 39. About how many tagines are left?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "120",
+            "en": "120"
+          },
+          "misconception": "mis_add_instead_of_subtract"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "40",
+            "en": "40"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "30",
+            "en": "30"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "50",
+            "en": "50"
+          },
+          "misconception": "mis_estimate_rounding"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "80-40"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis 82 et 39 à la dizaine la plus proche, puis retire.",
+        "en": "Round 82 and 39 to the nearest ten, then take away."
+      },
+      "explain": {
+        "fr": "82 est proche de 80 et 39 est proche de 40 : 80 - 40 = 40.",
+        "en": "82 is close to 80 and 39 is close to 40: 80 - 40 = 40."
+      },
+      "tags": [
+        "estimate",
+        "Morocco",
+        "pottery"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
+    },
+    {
+      "id": "histoires.distances.006",
+      "quest": "histoires.distances",
+      "skill": "ARI-OPE-A01a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "En Éthiopie, un train relie Addis-Abeba à une autre ville. Il fait 703 km au départ.",
+        "en": "In Ethiopia, a train links Addis Ababa to another city. It starts with 703 km to go."
+      },
+      "prompt": {
+        "fr": "Il reste 298 km. Environ combien de km sont faits ?",
+        "en": "There are 298 km left. About how many km are done?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "400",
+            "en": "400"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "300",
+            "en": "300"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "500",
+            "en": "500"
+          },
+          "misconception": "mis_estimate_rounding"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "1000",
+            "en": "1000"
+          },
+          "misconception": "mis_add_instead_of_subtract"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "calc_choice": {
+          "a": "700-300"
+        }
+      },
+      "hint": {
+        "fr": "Arrondis chaque nombre à la centaine la plus proche, puis retire.",
+        "en": "Round each number to the nearest hundred, then take away."
+      },
+      "explain": {
+        "fr": "703 est proche de 700 et 298 est proche de 300 : 700 - 300 = 400.",
+        "en": "703 is close to 700 and 298 is close to 300: 700 - 300 = 400."
+      },
+      "tags": [
+        "estimate",
+        "Ethiopia",
+        "train"
+      ],
+      "status": "published",
+      "author": "numerix-4w",
+      "version": 1
     }
   ]
 }
