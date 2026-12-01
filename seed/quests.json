@@ -2091,6 +2091,108 @@
       "grade_min": 3,
       "grade_max": 4,
       "target_count": 10
+    },
+    {
+      "id": "histoires.conteur",
+      "world": "histoires",
+      "ord": 3,
+      "skill": "ARI-OPE-A04a",
+      "name": {
+        "fr": "Le cercle du conteur",
+        "en": "The storyteller’s circle"
+      },
+      "goal": {
+        "fr": "Ajouter et retirer avec les histoires et les enfants",
+        "en": "Add and take away with stories and children"
+      },
+      "grade_min": 1,
+      "grade_max": 2,
+      "target_count": 7
+    },
+    {
+      "id": "histoires.rythmes",
+      "world": "histoires",
+      "ord": 4,
+      "skill": "ARI-OPE-A14",
+      "name": {
+        "fr": "Les rythmes de la fête",
+        "en": "The rhythms of the party"
+      },
+      "goal": {
+        "fr": "Continuer des suites de tambours, de perles et de motifs",
+        "en": "Continue patterns of drums, beads and designs"
+      },
+      "grade_min": 1,
+      "grade_max": 4,
+      "target_count": 12
+    },
+    {
+      "id": "histoires.perles",
+      "world": "histoires",
+      "ord": 5,
+      "skill": "ARI-SEN-A02c",
+      "name": {
+        "fr": "Les perles du marché",
+        "en": "The market beads"
+      },
+      "goal": {
+        "fr": "Compter des perles et des fruits en les groupant",
+        "en": "Count beads and fruit by grouping them"
+      },
+      "grade_min": 1,
+      "grade_max": 2,
+      "target_count": 8
+    },
+    {
+      "id": "histoires.pirogues",
+      "world": "histoires",
+      "ord": 6,
+      "skill": "ARI-OPE-A06a",
+      "name": {
+        "fr": "Les pirogues du fleuve",
+        "en": "The river canoes"
+      },
+      "goal": {
+        "fr": "Partager en parts égales sur le fleuve",
+        "en": "Share equally on the river"
+      },
+      "grade_min": 3,
+      "grade_max": 4,
+      "target_count": 3
+    },
+    {
+      "id": "histoires.cloture",
+      "world": "histoires",
+      "ord": 7,
+      "skill": "MES-A06",
+      "name": {
+        "fr": "Les clôtures du village",
+        "en": "The village fences"
+      },
+      "goal": {
+        "fr": "Trouver la longueur du tour d’un champ ou d’un stand",
+        "en": "Find the length around a field or a stand"
+      },
+      "grade_min": 3,
+      "grade_max": 4,
+      "target_count": 8
+    },
+    {
+      "id": "histoires.distances",
+      "world": "histoires",
+      "ord": 8,
+      "skill": "ARI-OPE-A01a",
+      "name": {
+        "fr": "Les routes et les marchés",
+        "en": "Roads and markets"
+      },
+      "goal": {
+        "fr": "Estimer des sommes et des différences",
+        "en": "Estimate sums and differences"
+      },
+      "grade_min": 3,
+      "grade_max": 4,
+      "target_count": 6
     }
   ]
 }

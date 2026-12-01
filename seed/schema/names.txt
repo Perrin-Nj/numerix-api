@@ -123,3 +123,37 @@ Stars
 # Parts of place names ("Quebec City", "St. Lawrence").
 City
 St
+
+# African names and places for the histoires world, fr and en.
+Kofi
+Awa
+Sékou
+Maïmouna
+Zuri
+Amara
+Nia
+Kwame
+Idrissa
+Aïcha
+Mali
+Ghana
+Kenya
+Sénégal
+Senegal
+Éthiopie
+Ethiopia
+Maroc
+Morocco
+Nigeria
+Dakar
+Kumasi
+Marrakech
+Nairobi
+Accra
+Fès
+Fez
+Addis-Abeba
+Addis
+Ababa
+Saint-Louis
+Niger
