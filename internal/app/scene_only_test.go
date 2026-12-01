@@ -87,7 +87,7 @@ func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
 	if len(approvedScenes) == 0 {
 		t.Fatal("no approved scene ids")
 	}
-	for _, world := range []string{"espace", "echecs"} {
+	for _, world := range []string{"espace", "echecs", "medecine"} {
 		for grade := 1; grade <= 4; grade++ {
 			r := playScenes(t, f, grade, world, 60)
 			if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 60 {
@@ -126,30 +126,52 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 	}
 }
 
-// A listed world with no approved question keeps playing as before (medecine has none, and is in the default list).
+// A listed world with no approved question keeps playing as before (a world outside the three released ones has none).
 func TestSceneOnlyListedWorldWithoutApprovedPlaysAsBefore(t *testing.T) {
 	if testing.Short() {
 		t.Skip("simulation")
 	}
-	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{"medecine"} })
+	f := sceneFixture(t, func(p *appconfig.Platform) {
+		p.ScenesEnabled = true
+		p.ScenesOnlyWorlds = []string{"nature"}
+		p.ReadyWorlds = []string{"echecs", "medecine", "espace", "nature"}
+		p.DefaultWorlds = []string{"echecs", "medecine", "espace", "nature"}
+	})
 	for grade := 1; grade <= 4; grade++ {
-		r := playScenes(t, f, grade, "medecine", 40)
+		r := playScenes(t, f, grade, "nature", 40)
 		if r.beats < 40 || len(r.problems) > 0 {
-			t.Fatalf("medecine grade %d: %d beats %v", grade, r.beats, r.problems)
+			t.Fatalf("nature grade %d: %d beats %v", grade, r.beats, r.problems)
 		}
 		if r.plain == 0 {
-			t.Fatalf("medecine grade %d served only scene questions: it has no approved scene, the rule must not apply", grade)
+			t.Fatalf("nature grade %d served only scene questions: it has no approved scene, the rule must not apply", grade)
 		}
-	}
-	var n int
-	_ = f.s.Store.R.QueryRow(`SELECT COUNT(*) FROM bank_questions WHERE world_id = 'medecine' AND COALESCE(scene,'') <> ''`).Scan(&n)
-	if n != 0 {
-		t.Fatalf("medecine carries %d scene documents, want 0", n)
 	}
 	for id := range approvedScenes {
-		if strings.HasPrefix(id, "medecine.") {
-			t.Fatalf("medecine id %s is approved", id)
+		if strings.HasPrefix(id, "nature.") {
+			t.Fatalf("nature id %s is approved", id)
 		}
+	}
+}
+
+// The approved medecine pool per grade (the 18 shipped 3D scenes): 8, 9, none at grade 3 and 1.
+func TestApprovedMedecinePoolPerGrade(t *testing.T) {
+	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
+	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'medecine' AND status = 'published' AND COALESCE(scene,'') <> ''`)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer rows.Close()
+	per := map[int]int{}
+	for rows.Next() {
+		var id string
+		var g int
+		_ = rows.Scan(&id, &g)
+		if approvedScenes[id] {
+			per[g]++
+		}
+	}
+	if want := map[int]int{1: 8, 2: 9, 4: 1}; fmt.Sprint(per) != fmt.Sprint(want) {
+		t.Fatalf("approved medecine scene questions per grade = %v, want %v", per, want)
 	}
 }
 
