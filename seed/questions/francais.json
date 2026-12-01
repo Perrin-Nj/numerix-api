@@ -3,49 +3,4211 @@
   "schema": 1,
   "questions": [
     {
-      "id": "francais.dictee.001", "quest": "francais.dictee", "skill": "ARI-OPE-A02a", "type": "numeric", "grade": 2, "difficulty": 2, "style": "context",
-      "story": {"fr": "Camille prépare la dictée du matin.", "en": "Camille gets ready for the morning dictation."},
-      "prompt": {"fr": "Elle écrit 12 mots sur la première ligne et 6 mots sur la deuxième. Combien de mots en tout ?", "en": "She writes 12 words on the first line and 6 words on the second. How many words in all?"},
+      "id": "francais.dictee.001",
+      "quest": "francais.dictee",
+      "skill": "ARI-OPE-A02a",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 2,
+      "style": "context",
+      "story": {
+        "fr": "Camille prépare la dictée du matin.",
+        "en": "Camille gets ready for the morning dictation."
+      },
+      "prompt": {
+        "fr": "Elle écrit 12 mots sur la première ligne et 6 mots sur la deuxième. Combien de mots en tout ?",
+        "en": "She writes 12 words on the first line and 6 words on the second. How many words in all?"
+      },
       "math_text": "12 + 6 = ?",
-      "answer": {"kind": "numeric", "value": 18, "calc": "12+6"},
+      "answer": {
+        "kind": "numeric",
+        "value": 18,
+        "calc": "12+6"
+      },
       "common_errors": [
-        {"value": 17, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Recompte les mots de la deuxième ligne.", "en": "Close! Count the words of the second line again."}},
-        {"value": 6, "misconception": "mis_subtract_instead_of_add", "feedback": {"fr": "Les lignes se réunissent : on additionne.", "en": "The lines come together, so we add."}}
+        {
+          "value": 17,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les mots de la deuxième ligne.",
+            "en": "Close! Count the words of the second line again."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_subtract_instead_of_add",
+          "feedback": {
+            "fr": "Les lignes se réunissent : on additionne.",
+            "en": "The lines come together, so we add."
+          }
+        }
       ],
-      "hint": {"fr": "Garde 12 en tête et avance de 6 pas.", "en": "Keep 12 in mind and hop 6 steps."},
-      "explain": {"fr": "12 + 6 = 10 + 2 + 6, donc 10 + 8 = 18.", "en": "12 + 6 = 10 + 2 + 6, so 10 + 8 = 18."},
-      "tags": ["dictation", "add-within-20", "words"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "hint": {
+        "fr": "Garde 12 en tête et avance de 6 pas.",
+        "en": "Keep 12 in mind and hop 6 steps."
+      },
+      "explain": {
+        "fr": "12 + 6 = 10 + 2 + 6, donc 10 + 8 = 18.",
+        "en": "12 + 6 = 10 + 2 + 6, so 10 + 8 = 18."
+      },
+      "tags": [
+        "dictation",
+        "add-within-20",
+        "words"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
     },
     {
-      "id": "francais.dictee.002", "quest": "francais.dictee", "skill": "ARI-OPE-A02a", "type": "choice", "grade": 3, "difficulty": 3, "style": "context",
-      "story": {"fr": "Léo corrige sa dictée avec la classe.", "en": "Léo checks his dictation with the class."},
-      "prompt": {"fr": "Il écrit 15 mots avant la récréation et 8 mots après. Combien de mots en tout ?", "en": "He writes 15 words before recess and 8 words after. How many words in all?"},
+      "id": "francais.dictee.002",
+      "quest": "francais.dictee",
+      "skill": "ARI-OPE-A02a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Léo corrige sa dictée avec la classe.",
+        "en": "Léo checks his dictation with the class."
+      },
+      "prompt": {
+        "fr": "Il écrit 15 mots avant la récréation et 8 mots après. Combien de mots en tout ?",
+        "en": "He writes 15 words before recess and 8 words after. How many words in all?"
+      },
       "choices": [
-        {"id": "a", "text": {"fr": "22", "en": "22"}, "misconception": "mis_off_by_one"},
-        {"id": "b", "text": {"fr": "23", "en": "23"}},
-        {"id": "c", "text": {"fr": "7", "en": "7"}, "misconception": "mis_subtract_instead_of_add"},
-        {"id": "d", "text": {"fr": "13", "en": "13"}, "misconception": "mis_forgot_carry"}
+        {
+          "id": "a",
+          "text": {
+            "fr": "22",
+            "en": "22"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "23",
+            "en": "23"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "7",
+            "en": "7"
+          },
+          "misconception": "mis_subtract_instead_of_add"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "13",
+            "en": "13"
+          },
+          "misconception": "mis_forgot_carry"
+        }
       ],
-      "answer": {"kind": "choice", "correct": "b", "calc_choice": {"b": "15+8"}},
-      "hint": {"fr": "Ajoute d’abord 5 pour atteindre la dizaine.", "en": "Add 5 first to reach the next ten."},
-      "explain": {"fr": "15 + 8 = 15 + 5 + 3, donc 20 + 3 = 23.", "en": "15 + 8 = 15 + 5 + 3, so 20 + 3 = 23."},
-      "tags": ["dictation", "recess", "add-within-100"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "15+8"
+        }
+      },
+      "hint": {
+        "fr": "Ajoute d’abord 5 pour atteindre la dizaine.",
+        "en": "Add 5 first to reach the next ten."
+      },
+      "explain": {
+        "fr": "15 + 8 = 15 + 5 + 3, donc 20 + 3 = 23.",
+        "en": "15 + 8 = 15 + 5 + 3, so 20 + 3 = 23."
+      },
+      "tags": [
+        "dictation",
+        "recess",
+        "add-within-100"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
     },
     {
-      "id": "francais.bibliotheque.001", "quest": "francais.bibliotheque", "skill": "ARI-OPE-A06a", "type": "numeric", "grade": 4, "difficulty": 3, "style": "context",
-      "story": {"fr": "Zoé aide à ranger la bibliothèque de l’école.", "en": "Zoé helps tidy the school library."},
-      "prompt": {"fr": "Elle range les livres en 6 piles de 7 livres. Combien de livres a-t-elle rangés ?", "en": "She stacks the books in 6 piles of 7 books. How many books did she stack?"},
-      "answer": {"kind": "numeric", "value": 42, "calc": "6*7"},
+      "id": "francais.bibliotheque.001",
+      "quest": "francais.bibliotheque",
+      "skill": "ARI-OPE-A06a",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Zoé aide à ranger la bibliothèque de l’école.",
+        "en": "Zoé helps tidy the school library."
+      },
+      "prompt": {
+        "fr": "Elle range les livres en 6 piles de 7 livres. Combien de livres a-t-elle rangés ?",
+        "en": "She stacks the books in 6 piles of 7 books. How many books did she stack?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 42,
+        "calc": "6*7"
+      },
       "common_errors": [
-        {"value": 13, "misconception": "mis_add_instead_of_multiply", "feedback": {"fr": "Les piles sont égales : pense à des groupes de même taille.", "en": "The piles are equal: think of groups of the same size."}},
-        {"value": 41, "misconception": "mis_off_by_one", "feedback": {"fr": "Presque ! Recompte les piles une à une.", "en": "Close! Count the piles again one by one."}}
+        {
+          "value": 13,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Les piles sont égales : pense à des groupes de même taille.",
+            "en": "The piles are equal: think of groups of the same size."
+          }
+        },
+        {
+          "value": 41,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte les piles une à une.",
+            "en": "Close! Count the piles again one by one."
+          }
+        }
       ],
-      "hint": {"fr": "Compte 7, puis encore 7, six fois.", "en": "Count 7, then 7 again, six times."},
-      "explain": {"fr": "6 piles de 7 livres : 7 + 7 + 7 + 7 + 7 + 7 = 42.", "en": "6 piles of 7 books: 7 + 7 + 7 + 7 + 7 + 7 = 42."},
-      "tags": ["library", "equal-groups", "books"],
-      "status": "published", "author": "numerix-3w", "version": 1
+      "hint": {
+        "fr": "Compte 7, puis encore 7, six fois.",
+        "en": "Count 7, then 7 again, six times."
+      },
+      "explain": {
+        "fr": "6 piles de 7 livres : 7 + 7 + 7 + 7 + 7 + 7 = 42.",
+        "en": "6 piles of 7 books: 7 + 7 + 7 + 7 + 7 + 7 = 42."
+      },
+      "tags": [
+        "library",
+        "equal-groups",
+        "books"
+      ],
+      "status": "published",
+      "author": "numerix-3w",
+      "version": 1
+    },
+    {
+      "id": "francais.lettres.101",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 1,
+      "story": {
+        "fr": "Léa colle des blocs de lettres sous les images.",
+        "en": "Léa sticks letter blocks under the pictures."
+      },
+      "prompt": {
+        "fr": "Par quelle lettre commence le mot « lune » ?",
+        "en": "Which letter does the French word « lune » (moon) start with?"
+      },
+      "hint": {
+        "fr": "Regarde le premier bloc, tout à gauche.",
+        "en": "Look at the first block, on the far left."
+      },
+      "explain": {
+        "fr": "On lit de gauche à droite : « lune » commence par l.",
+        "en": "We read left to right: « lune » starts with l."
+      },
+      "tags": [
+        "letters",
+        "first-letter"
+      ],
+      "retry_hint": {
+        "fr": "Pose ton doigt sur le bloc de gauche.",
+        "en": "Put your finger on the block at the left."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "l",
+            "en": "l"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "m",
+            "en": "m"
+          },
+          "misconception": "mis_fr_letter"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "n",
+            "en": "n"
+          },
+          "misconception": "mis_fr_letter"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.lettres.102",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 2,
+      "story": {
+        "fr": "Noah range des blocs de lettres près d’un ballon.",
+        "en": "Noah tidies letter blocks next to a ball."
+      },
+      "prompt": {
+        "fr": "Quelle est la dernière lettre du mot « ballon » ?",
+        "en": "What is the last letter of the French word « ballon » (ball)?"
+      },
+      "hint": {
+        "fr": "Pose ton doigt tout à droite du mot.",
+        "en": "Put your finger at the far right of the word."
+      },
+      "explain": {
+        "fr": "La dernière lettre est celle qui est tout à droite : n.",
+        "en": "The last letter is the one at the far right: n."
+      },
+      "tags": [
+        "letters",
+        "last-letter"
+      ],
+      "retry_hint": {
+        "fr": "Compte à partir de la droite, pas de la gauche.",
+        "en": "Start from the right, not the left."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "l",
+            "en": "l"
+          },
+          "misconception": "mis_fr_letter"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "n",
+            "en": "n"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "o",
+            "en": "o"
+          },
+          "misconception": "mis_fr_letter"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.lettres.103",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 3,
+      "story": {
+        "fr": "Trois objets sont posés sur la table.",
+        "en": "Three objects sit on the table."
+      },
+      "prompt": {
+        "fr": "Quel mot a le son « ou » comme dans « loup » ?",
+        "en": "Which word has the sound « ou » like in « loup » (wolf)?"
+      },
+      "hint": {
+        "fr": "Dis chaque mot à voix haute et écoute son milieu.",
+        "en": "Say each word aloud and listen to its middle."
+      },
+      "explain": {
+        "fr": "On entend « ou » dans chou, comme dans loup.",
+        "en": "We hear « ou » in chou, like in loup."
+      },
+      "tags": [
+        "sounds",
+        "ou"
+      ],
+      "retry_hint": {
+        "fr": "Redis lentement le mot du loup, puis compare.",
+        "en": "Say the wolf word slowly, then compare."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "lune",
+            "en": "lune (moon)"
+          },
+          "misconception": "mis_fr_sound"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "pomme",
+            "en": "pomme (apple)"
+          },
+          "misconception": "mis_fr_sound"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "chou",
+            "en": "chou (cabbage)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lettres.104",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa compte les blocs de lettres d’un mot.",
+        "en": "Léa counts the letter blocks of a word."
+      },
+      "prompt": {
+        "fr": "Combien de lettres compte le mot « lapin » ?",
+        "en": "How many letters does the French word « lapin » (rabbit) have?"
+      },
+      "hint": {
+        "fr": "Touche chaque bloc une seule fois en comptant.",
+        "en": "Touch each block once while counting."
+      },
+      "explain": {
+        "fr": "Il y a un bloc par lettre : on les compte un à un.",
+        "en": "There is one block per letter: count them one by one."
+      },
+      "tags": [
+        "letters",
+        "counting"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "5"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Touche chaque bloc, un par un.",
+            "en": "Close! Touch each block, one at a time."
+          }
+        },
+        {
+          "value": 2,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté des syllabes. Ici, on compte chaque lettre.",
+            "en": "You counted syllables. Here we count every letter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.lettres.105",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "order",
+      "grade": 1,
+      "difficulty": 5,
+      "story": {
+        "fr": "Quatre blocs ont perdu leur place dans l’alphabet.",
+        "en": "Four blocks lost their place in the alphabet."
+      },
+      "prompt": {
+        "fr": "Range les lettres dans l’ordre de l’alphabet.",
+        "en": "Put the letters in alphabet order."
+      },
+      "hint": {
+        "fr": "Chante l’alphabet dans ta tête et trouve chaque lettre au passage.",
+        "en": "Sing the alphabet in your head and find each letter as you go."
+      },
+      "explain": {
+        "fr": "Dans l’alphabet, b vient avant d, puis f, puis h.",
+        "en": "In the alphabet, b comes before d, then f, then h."
+      },
+      "tags": [
+        "alphabet",
+        "order"
+      ],
+      "retry_hint": {
+        "fr": "Cherche d’abord la lettre qui arrive le plus tôt dans la chanson.",
+        "en": "First find the letter that comes earliest in the song."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "d",
+            "en": "d"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "f",
+            "en": "f"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "h",
+            "en": "h"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "b",
+            "en": "b"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.syllabes.101",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 1,
+      "story": {
+        "fr": "Noah frappe sur des tambours.",
+        "en": "Noah plays on drums."
+      },
+      "prompt": {
+        "fr": "Frappe un tambour par syllabe de « papa ». Combien de coups ?",
+        "en": "Hit one drum per syllable of « papa ». How many hits?"
+      },
+      "hint": {
+        "fr": "Dis le mot lentement et frappe à chaque morceau de voix.",
+        "en": "Say the word slowly and hit for each chunk of voice."
+      },
+      "explain": {
+        "fr": "pa-pa : deux morceaux de voix, donc deux coups.",
+        "en": "pa-pa has two chunks of voice, so two hits."
+      },
+      "tags": [
+        "syllables",
+        "clap"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 2,
+        "calc": "2"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot lentement et frappe à chaque morceau.",
+            "en": "Close! Say the word slowly and hit for each chunk."
+          }
+        },
+        {
+          "value": 4,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Un coup par morceau de voix, pas par lettre.",
+            "en": "You counted letters. One hit per chunk of voice, not per letter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.syllabes.102",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 2,
+      "story": {
+        "fr": "Trois objets attendent devant les tambours.",
+        "en": "Three objects wait in front of the drums."
+      },
+      "prompt": {
+        "fr": "Quel mot a trois syllabes ? Frappe-les avec les tambours.",
+        "en": "Which word has three syllables? Hit them on the drums."
+      },
+      "hint": {
+        "fr": "Dis chaque mot et frappe un tambour à chaque morceau.",
+        "en": "Say each word and hit a drum for each chunk."
+      },
+      "explain": {
+        "fr": "pan-ta-lon se découpe en trois morceaux. ballon et chapeau en ont deux.",
+        "en": "pan-ta-lon has three chunks. ballon and chapeau have two."
+      },
+      "tags": [
+        "syllables",
+        "compare"
+      ],
+      "retry_hint": {
+        "fr": "Essaie un mot à la fois sur les tambours.",
+        "en": "Try one word at a time on the drums."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "pantalon",
+            "en": "pantalon (trousers)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "ballon",
+            "en": "ballon (ball)"
+          },
+          "misconception": "mis_fr_syllable"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "chapeau",
+            "en": "chapeau (hat)"
+          },
+          "misconception": "mis_fr_syllable"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.syllabes.103",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 3,
+      "story": {
+        "fr": "Léa dit un mot gourmand.",
+        "en": "Léa says a yummy word."
+      },
+      "prompt": {
+        "fr": "Combien de syllabes entends-tu dans « chocolat » ?",
+        "en": "How many syllables do you hear in « chocolat »?"
+      },
+      "hint": {
+        "fr": "Frappe un tambour à chaque morceau du mot.",
+        "en": "Hit a drum for each chunk of the word."
+      },
+      "explain": {
+        "fr": "cho-co-lat : trois morceaux.",
+        "en": "cho-co-lat: three chunks."
+      },
+      "tags": [
+        "syllables",
+        "chocolat"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "3"
+      },
+      "common_errors": [
+        {
+          "value": 2,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot en frappant lentement.",
+            "en": "Close! Say the word again while tapping slowly."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Ici, on compte les syllabes.",
+            "en": "You counted letters. Here we count syllables."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.syllabes.104",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 4,
+      "story": {
+        "fr": "Des pierres sont posées en ligne devant un grand animal.",
+        "en": "Stones lie in a row in front of a big animal."
+      },
+      "prompt": {
+        "fr": "Comment découpe-t-on « éléphant » en syllabes ?",
+        "en": "How do we split « éléphant » into syllables?"
+      },
+      "hint": {
+        "fr": "Dis le mot lentement et note où ta voix s’arrête.",
+        "en": "Say the word slowly and notice where your voice pauses."
+      },
+      "explain": {
+        "fr": "On entend é, puis lé, puis phant.",
+        "en": "We hear é, then lé, then phant."
+      },
+      "tags": [
+        "syllables",
+        "split"
+      ],
+      "retry_hint": {
+        "fr": "Frappe le mot en pas et écoute les morceaux.",
+        "en": "Step the word out and listen for the chunks."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "él-é-phant",
+            "en": "él-é-phant"
+          },
+          "misconception": "mis_fr_syllable"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "é-lé-phant",
+            "en": "é-lé-phant"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "é-lép-hant",
+            "en": "é-lép-hant"
+          },
+          "misconception": "mis_fr_syllable"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.syllabes.105",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 1,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un grand mot est écrit sur le mur.",
+        "en": "A long word is written on the wall."
+      },
+      "prompt": {
+        "fr": "Combien de syllabes dans « ordinateur » ? Pose une pierre par syllabe.",
+        "en": "How many syllables in « ordinateur » (computer)? Place one stone per syllable."
+      },
+      "hint": {
+        "fr": "Dis le mot par petits morceaux et pose une pierre à chaque fois.",
+        "en": "Say the word in small pieces and place a stone each time."
+      },
+      "explain": {
+        "fr": "or-di-na-teur : quatre morceaux.",
+        "en": "or-di-na-teur: four chunks."
+      },
+      "tags": [
+        "syllables",
+        "long-word"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "4"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot lentement en posant les pierres.",
+            "en": "Close! Say the word slowly while placing stones."
+          }
+        },
+        {
+          "value": 10,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Compte les morceaux de voix.",
+            "en": "You counted letters. Count the chunks of voice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.vocabulaire.101",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 1,
+      "story": {
+        "fr": "Léa fait le marché de la classe.",
+        "en": "Léa runs the class market."
+      },
+      "prompt": {
+        "fr": "Quel objet est un fruit ?",
+        "en": "Which object is a fruit?"
+      },
+      "hint": {
+        "fr": "Un fruit pousse sur un arbre ou une plante, et on le mange.",
+        "en": "A fruit grows on a tree or plant, and we eat it."
+      },
+      "explain": {
+        "fr": "La pomme est un fruit. La chaise et la chaussette ne se mangent pas.",
+        "en": "The pomme is a fruit. The chair and the sock are not food."
+      },
+      "tags": [
+        "vocabulary",
+        "fruits"
+      ],
+      "retry_hint": {
+        "fr": "Cherche ce que tu pourrais croquer.",
+        "en": "Look for what you could bite into."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "chaise",
+            "en": "chaise (chair)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "chaussette",
+            "en": "chaussette (sock)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "pomme",
+            "en": "pomme (apple)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.102",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 2,
+      "story": {
+        "fr": "Noah range un grand placard.",
+        "en": "Noah tidies a big cupboard."
+      },
+      "prompt": {
+        "fr": "Quel mot est un vêtement ?",
+        "en": "Which word is a piece of clothing?"
+      },
+      "hint": {
+        "fr": "Un vêtement, on le porte sur le corps.",
+        "en": "Clothing is worn on the body."
+      },
+      "explain": {
+        "fr": "On porte un manteau pour avoir chaud.",
+        "en": "We wear a manteau to keep warm."
+      },
+      "tags": [
+        "vocabulary",
+        "clothes"
+      ],
+      "retry_hint": {
+        "fr": "Lequel peut-on enfiler ?",
+        "en": "Which one can you put on?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "manteau",
+            "en": "manteau (coat)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "canard",
+            "en": "canard (duck)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "gâteau",
+            "en": "gâteau (cake)"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.103",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "match",
+      "grade": 1,
+      "difficulty": 3,
+      "story": {
+        "fr": "Trois cartes attendent leur famille.",
+        "en": "Three cards wait for their family."
+      },
+      "prompt": {
+        "fr": "Relie chaque mot à sa famille.",
+        "en": "Match each word to its family."
+      },
+      "hint": {
+        "fr": "Demande-toi : on le mange, on le caresse ou on le porte ?",
+        "en": "Ask yourself: do we eat it, pet it or wear it?"
+      },
+      "explain": {
+        "fr": "La pomme est un fruit, le chat un animal, la robe un vêtement.",
+        "en": "The pomme is a fruit, the chat an animal, the robe clothing."
+      },
+      "tags": [
+        "vocabulary",
+        "categories"
+      ],
+      "retry_hint": {
+        "fr": "Trouve d’abord la famille la plus facile.",
+        "en": "Start with the easiest family."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "pomme",
+              "en": "pomme (apple)"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "chat",
+              "en": "chat (cat)"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "robe",
+              "en": "robe (dress)"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": {
+              "fr": "vêtement",
+              "en": "vêtement (clothes)"
+            }
+          },
+          {
+            "id": "r1",
+            "text": {
+              "fr": "fruit",
+              "en": "fruit"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "animal",
+              "en": "animal"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.104",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 1,
+      "difficulty": 4,
+      "story": {
+        "fr": "Quatre images sont sur la table.",
+        "en": "Four pictures are on the table."
+      },
+      "prompt": {
+        "fr": "Trois sont des fruits. Lequel n’est pas un fruit ?",
+        "en": "Three are fruits. Which one is not a fruit?"
+      },
+      "hint": {
+        "fr": "Un fruit est sucré. Cherche celui qui ne l’est pas.",
+        "en": "A fruit is sweet. Look for the one that is not."
+      },
+      "explain": {
+        "fr": "La carotte est un légume, les trois autres sont des fruits.",
+        "en": "The carrot is a vegetable, the other three are fruits."
+      },
+      "tags": [
+        "vocabulary",
+        "odd-one-out"
+      ],
+      "retry_hint": {
+        "fr": "Pense à ce qu’on mange au dessert.",
+        "en": "Think about what we eat for dessert."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "poire",
+            "en": "poire (pear)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "fraise",
+            "en": "fraise (strawberry)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "cerise",
+            "en": "cerise (cherry)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "carotte",
+            "en": "carotte (carrot)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.105",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "match",
+      "grade": 1,
+      "difficulty": 5,
+      "story": {
+        "fr": "Des mots ont perdu leur contraire.",
+        "en": "Some words lost their opposite."
+      },
+      "prompt": {
+        "fr": "Relie chaque mot à son contraire.",
+        "en": "Match each word to its opposite."
+      },
+      "hint": {
+        "fr": "Pense à ce qui est tout l’inverse.",
+        "en": "Think of the exact reverse."
+      },
+      "explain": {
+        "fr": "Grand et petit, chaud et froid, jour et nuit : ce sont des contraires. Haut et bas aussi.",
+        "en": "Grand and petit, chaud and froid, jour and nuit are opposites. So are haut and bas."
+      },
+      "tags": [
+        "vocabulary",
+        "opposites"
+      ],
+      "retry_hint": {
+        "fr": "Commence par la paire dont tu es sûr.",
+        "en": "Start with the pair you are sure of."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "grand",
+              "en": "grand (big)"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "chaud",
+              "en": "chaud (hot)"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "jour",
+              "en": "jour (day)"
+            }
+          },
+          {
+            "id": "l4",
+            "text": {
+              "fr": "haut",
+              "en": "haut (high)"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": {
+              "fr": "nuit",
+              "en": "nuit (night)"
+            }
+          },
+          {
+            "id": "r4",
+            "text": {
+              "fr": "bas",
+              "en": "bas (low)"
+            }
+          },
+          {
+            "id": "r1",
+            "text": {
+              "fr": "petit",
+              "en": "petit (small)"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "froid",
+              "en": "froid (cold)"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.syllabes.106",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 1,
+      "story": {
+        "fr": "Les enfants jouent aux tambours des mots.",
+        "en": "The children play word drums."
+      },
+      "prompt": {
+        "fr": "Combien de syllabes dans « canard » ?",
+        "en": "How many syllables in « canard » (duck)?"
+      },
+      "hint": {
+        "fr": "Frappe sur les tambours en disant le mot lentement.",
+        "en": "Hit the drums while saying the word slowly."
+      },
+      "explain": {
+        "fr": "ca-nard : deux morceaux.",
+        "en": "ca-nard: two chunks."
+      },
+      "tags": [
+        "syllables",
+        "clap"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 2,
+        "calc": "2"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot en frappant lentement.",
+            "en": "Close! Say the word again, tapping slowly."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Compte les syllabes.",
+            "en": "You counted letters. Count syllables."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.syllabes.107",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 2,
+      "story": {
+        "fr": "Camille traverse la cour en sautant sur des dalles.",
+        "en": "Camille crosses the yard hopping on tiles."
+      },
+      "prompt": {
+        "fr": "Combien de syllabes dans « escargot » ? Un saut par syllabe.",
+        "en": "How many syllables in « escargot » (snail)? One hop per syllable."
+      },
+      "hint": {
+        "fr": "Fais un saut à chaque morceau du mot.",
+        "en": "Take a hop for each chunk of the word."
+      },
+      "explain": {
+        "fr": "es-car-got : trois morceaux.",
+        "en": "es-car-got: three chunks."
+      },
+      "tags": [
+        "syllables",
+        "steps"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "3"
+      },
+      "common_errors": [
+        {
+          "value": 2,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot lentement en sautant.",
+            "en": "Close! Say the word slowly while hopping."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Un saut par morceau de voix.",
+            "en": "You counted letters. One hop per chunk of voice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.syllabes.108",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 3,
+      "story": {
+        "fr": "Des pierres sont taillées pour un grand mot.",
+        "en": "Stones are cut for a long word."
+      },
+      "prompt": {
+        "fr": "Comment découpe-t-on « kangourou » en syllabes ?",
+        "en": "How do we split « kangourou » into syllables?"
+      },
+      "hint": {
+        "fr": "Dis le mot lentement et frappe chaque morceau.",
+        "en": "Say the word slowly and tap each chunk."
+      },
+      "explain": {
+        "fr": "On entend kan, puis gou, puis rou.",
+        "en": "We hear kan, then gou, then rou."
+      },
+      "tags": [
+        "syllables",
+        "split"
+      ],
+      "retry_hint": {
+        "fr": "Cherche où ta voix fait une petite pause.",
+        "en": "Find where your voice makes a tiny pause."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "ka-ngou-rou",
+            "en": "ka-ngou-rou"
+          },
+          "misconception": "mis_fr_syllable"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "kang-ou-rou",
+            "en": "kang-ou-rou"
+          },
+          "misconception": "mis_fr_syllable"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "kan-gou-rou",
+            "en": "kan-gou-rou"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.syllabes.109",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 4,
+      "story": {
+        "fr": "Trois objets sont sur l’étagère à rimes.",
+        "en": "Three objects are on the rhyme shelf."
+      },
+      "prompt": {
+        "fr": "Quel mot rime avec « bateau » ?",
+        "en": "Which word rhymes with « bateau » (boat)?"
+      },
+      "hint": {
+        "fr": "Écoute la fin des mots : cherche le même son à la fin.",
+        "en": "Listen to the ends of the words: find the same ending sound."
+      },
+      "explain": {
+        "fr": "bateau et gâteau finissent par le même son : « o ».",
+        "en": "bateau and gâteau end with the same sound: « o »."
+      },
+      "tags": [
+        "rhymes",
+        "end-sound"
+      ],
+      "retry_hint": {
+        "fr": "Redis bateau, puis chaque mot, et compare la fin.",
+        "en": "Say bateau, then each word, and compare the ends."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "gâteau",
+            "en": "gâteau (cake)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "ballon",
+            "en": "ballon (ball)"
+          },
+          "misconception": "mis_fr_sound"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "lapin",
+            "en": "lapin (rabbit)"
+          },
+          "misconception": "mis_fr_sound"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.syllabes.110",
+      "quest": "francais.syllabes",
+      "skill": "ARI-SEN-A02c",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un très grand mot vole dans le ciel.",
+        "en": "A very long word flies across the sky."
+      },
+      "prompt": {
+        "fr": "Combien de syllabes dans « hélicoptère » ?",
+        "en": "How many syllables in « hélicoptère » (helicopter)?"
+      },
+      "hint": {
+        "fr": "Dis le mot en le coupant en petits morceaux.",
+        "en": "Say the word, cutting it into small pieces."
+      },
+      "explain": {
+        "fr": "hé-li-cop-tère : quatre morceaux.",
+        "en": "hé-li-cop-tère: four chunks."
+      },
+      "tags": [
+        "syllables",
+        "long-word"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "4"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Redis le mot lentement, morceau par morceau.",
+            "en": "Close! Say the word slowly, chunk by chunk."
+          }
+        },
+        {
+          "value": 11,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté les lettres. Compte les morceaux de voix.",
+            "en": "You counted letters. Count the chunks of voice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.mots.101",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 2,
+      "difficulty": 1,
+      "story": {
+        "fr": "Trois blocs ont roulé du lit.",
+        "en": "Three blocks rolled off the bed."
+      },
+      "prompt": {
+        "fr": "Remets les lettres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the letters in order to spell the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot de l’image et cherche son premier son.",
+        "en": "Say the picture word and look for its first sound."
+      },
+      "explain": {
+        "fr": "Les lettres l, i, t forment le mot « lit ».",
+        "en": "The letters l, i, t make the word « lit » (bed)."
+      },
+      "tags": [
+        "word-building",
+        "letters"
+      ],
+      "retry_hint": {
+        "fr": "Dis le mot, puis cherche le dernier son.",
+        "en": "Say the word, then look for the last sound."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "i",
+            "en": "i"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "t",
+            "en": "t"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "l",
+            "en": "l"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.mots.102",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 2,
+      "difficulty": 2,
+      "story": {
+        "fr": "Quatre blocs de lettres attendent près d’une miche.",
+        "en": "Four letter blocks wait next to a loaf."
+      },
+      "prompt": {
+        "fr": "Remets les lettres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the letters in order to spell the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot de l’image lentement, son après son.",
+        "en": "Say the picture word slowly, sound by sound."
+      },
+      "explain": {
+        "fr": "Les lettres p, a, i, n forment le mot « pain ».",
+        "en": "The letters p, a, i, n make the word « pain » (bread)."
+      },
+      "tags": [
+        "word-building",
+        "letters"
+      ],
+      "retry_hint": {
+        "fr": "Cherche d’abord la lettre du premier son.",
+        "en": "First find the letter of the first sound."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "i",
+            "en": "i"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "n",
+            "en": "n"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "p",
+            "en": "p"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "a",
+            "en": "a"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.mots.103",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 2,
+      "difficulty": 3,
+      "story": {
+        "fr": "Trois pierres de syllabes sont mélangées.",
+        "en": "Three syllable stones are mixed up."
+      },
+      "prompt": {
+        "fr": "Remets les pierres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the stones in order to write the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot et pose les pierres dans l’ordre où tu les entends.",
+        "en": "Say the word and place the stones in the order you hear them."
+      },
+      "explain": {
+        "fr": "cho, puis co, puis lat : on écrit « chocolat ».",
+        "en": "cho, then co, then lat: we write « chocolat »."
+      },
+      "tags": [
+        "word-building",
+        "syllables"
+      ],
+      "retry_hint": {
+        "fr": "Quel morceau entends-tu en premier ?",
+        "en": "Which chunk do you hear first?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "co",
+            "en": "co"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "lat",
+            "en": "lat"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "cho",
+            "en": "cho"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.mots.104",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un mot est étiqueté sous l’image.",
+        "en": "A word label sits under the picture."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quelle est la bonne écriture du mot ?",
+        "en": "Look at the picture. Which is the correct spelling of the word?"
+      },
+      "hint": {
+        "fr": "Dis le mot et pense à sa fin : le son « o » s’écrit parfois autrement.",
+        "en": "Say the word. Think of how its « o » ending can be spelled."
+      },
+      "explain": {
+        "fr": "On écrit « chapeau » avec « eau » à la fin.",
+        "en": "We write « chapeau » with « eau » at the end."
+      },
+      "tags": [
+        "spelling",
+        "eau"
+      ],
+      "retry_hint": {
+        "fr": "Un seul objet : pas de pluriel.",
+        "en": "Just one object: no plural."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "chapo",
+            "en": "chapo"
+          },
+          "misconception": "mis_fr_spelling"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "chapeau",
+            "en": "chapeau"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "chapaux",
+            "en": "chapaux"
+          },
+          "misconception": "mis_fr_spelling"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.mots.105",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 2,
+      "difficulty": 5,
+      "story": {
+        "fr": "Quatre pierres de syllabes sont en désordre.",
+        "en": "Four syllable stones are out of order."
+      },
+      "prompt": {
+        "fr": "Remets les pierres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the stones in order to write the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot lentement et pose une pierre par morceau.",
+        "en": "Say the word slowly and place one stone per chunk."
+      },
+      "explain": {
+        "fr": "or, di, na, teur : on écrit « ordinateur ».",
+        "en": "or, di, na, teur: we write « ordinateur »."
+      },
+      "tags": [
+        "word-building",
+        "syllables"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le morceau que tu entends en premier.",
+        "en": "Find the chunk you hear first."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "na",
+            "en": "na"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "teur",
+            "en": "teur"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "or",
+            "en": "or"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "di",
+            "en": "di"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.accords.101",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 1,
+      "story": {
+        "fr": "Zoé range les objets de la classe.",
+        "en": "Zoé tidies the classroom objects."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel petit mot va devant le mot ?",
+        "en": "Look at the picture. Which small word goes before the word?"
+      },
+      "hint": {
+        "fr": "Essaie de dire « la » ou « le » devant le mot.",
+        "en": "Try saying « la » or « le » before the word."
+      },
+      "explain": {
+        "fr": "On dit « la chaise » : le mot est féminin, avec « une ».",
+        "en": "We say « la chaise »: the word is feminine, with « une »."
+      },
+      "tags": [
+        "gender",
+        "articles"
+      ],
+      "retry_hint": {
+        "fr": "Un seul objet : regarde combien il y en a.",
+        "en": "Only one object: check how many there are."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "un",
+            "en": "un"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "des",
+            "en": "des"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "une",
+            "en": "une"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.accords.102",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 2,
+      "story": {
+        "fr": "Léa regarde le ciel par la fenêtre.",
+        "en": "Léa looks at the sky through the window."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel petit mot va devant « soleil » ?",
+        "en": "Look at the picture. Which small word goes before « soleil »?"
+      },
+      "hint": {
+        "fr": "Un seul soleil : pense au mot qui va avec un seul objet.",
+        "en": "One sun: think of the word that fits a single object."
+      },
+      "explain": {
+        "fr": "On dit « le soleil » : un seul, et le mot est masculin.",
+        "en": "We say « le soleil »: just one, and the word is masculine."
+      },
+      "tags": [
+        "gender",
+        "articles"
+      ],
+      "retry_hint": {
+        "fr": "Dis « le soleil » et « la soleil » à voix haute.",
+        "en": "Say « le soleil » and « la soleil » aloud."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "le",
+            "en": "le"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "la",
+            "en": "la"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "les",
+            "en": "les"
+          },
+          "misconception": "mis_fr_number"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.accords.103",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 2,
+      "difficulty": 3,
+      "story": {
+        "fr": "Des enfants jouent dans la cour.",
+        "en": "Children play in the yard."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel groupe de mots la décrit ?",
+        "en": "Look at the picture. Which group of words describes it?"
+      },
+      "hint": {
+        "fr": "Compte les ballons, puis regarde la fin du mot.",
+        "en": "Count the balloons, then look at the end of the word."
+      },
+      "explain": {
+        "fr": "Il y en a plusieurs : « des ballons » avec un s.",
+        "en": "There are several: « des ballons » with an s."
+      },
+      "tags": [
+        "number",
+        "plural"
+      ],
+      "retry_hint": {
+        "fr": "Plusieurs ou un seul ? Regarde bien.",
+        "en": "Several or just one? Look carefully."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "un ballon",
+            "en": "un ballon"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "des ballons",
+            "en": "des ballons"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "une ballons",
+            "en": "une ballons"
+          },
+          "misconception": "mis_fr_gender"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.accords.104",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "truefalse",
+      "grade": 2,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa regarde une seule pomme sur la table.",
+        "en": "Léa looks at one single apple on the table."
+      },
+      "prompt": {
+        "fr": "Elle dit « des pommes ». A-t-elle raison ?",
+        "en": "She says « des pommes ». Is she right?"
+      },
+      "hint": {
+        "fr": "Compte les pommes avant de choisir : une seule ou plusieurs ?",
+        "en": "Count the apples before choosing: one or several?"
+      },
+      "explain": {
+        "fr": "Pour une seule pomme, on dit « une pomme ». « Des pommes » est pour plusieurs.",
+        "en": "For one apple we say « une pomme ». « Des pommes » is for several."
+      },
+      "tags": [
+        "number",
+        "singular"
+      ],
+      "retry_hint": {
+        "fr": "Regarde combien de pommes il y a sur la table.",
+        "en": "Look at how many apples are on the table."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_fr_number"
+      }
+    },
+    {
+      "id": "francais.accords.105",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "numeric",
+      "grade": 2,
+      "difficulty": 5,
+      "story": {
+        "fr": "Sur le tableau, on lit : « Les chats noirs dorment ».",
+        "en": "On the board we read: « Les chats noirs dorment »."
+      },
+      "prompt": {
+        "fr": "Combien de mots finissent par la lettre s ?",
+        "en": "How many words end with the letter s?"
+      },
+      "hint": {
+        "fr": "Passe ton doigt sur chaque mot et regarde sa dernière lettre.",
+        "en": "Run your finger over each word and look at its last letter."
+      },
+      "explain": {
+        "fr": "Les, chats et noirs finissent par s. dorment finit par t.",
+        "en": "Les, chats and noirs end in s. dorment ends in t."
+      },
+      "tags": [
+        "plural",
+        "letters"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "3"
+      },
+      "common_errors": [
+        {
+          "value": 2,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Regarde la fin de chaque mot, un par un.",
+            "en": "Close! Look at the end of each word, one by one."
+          }
+        },
+        {
+          "value": 4,
+          "misconception": "mis_fr_number",
+          "feedback": {
+            "fr": "Tu as compté tous les mots. On cherche ceux qui finissent par s.",
+            "en": "You counted every word. We want those ending in s."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.mots.106",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 3,
+      "difficulty": 1,
+      "story": {
+        "fr": "Trois pierres de syllabes sont mélangées.",
+        "en": "Three syllable stones are mixed up."
+      },
+      "prompt": {
+        "fr": "Remets les pierres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the stones in order to write the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot lentement et pose une pierre par morceau.",
+        "en": "Say the word slowly and place one stone per chunk."
+      },
+      "explain": {
+        "fr": "pa, pil, lon : on écrit « papillon ».",
+        "en": "pa, pil, lon: we write « papillon »."
+      },
+      "tags": [
+        "word-building",
+        "syllables"
+      ],
+      "retry_hint": {
+        "fr": "Quel morceau entends-tu au début ?",
+        "en": "Which chunk do you hear at the start?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "pil",
+            "en": "pil"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "lon",
+            "en": "lon"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "pa",
+            "en": "pa"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.mots.107",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 2,
+      "story": {
+        "fr": "Un mot est étiqueté sous l’image.",
+        "en": "A word label sits under the picture."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quelle est la bonne écriture du mot ?",
+        "en": "Look at the picture. Which is the correct spelling of the word?"
+      },
+      "hint": {
+        "fr": "Écoute le premier son et pense à la lettre qui le fait.",
+        "en": "Listen to the first sound and think of the letter that makes it."
+      },
+      "explain": {
+        "fr": "En français, on écrit « girafe » avec un g et un seul f.",
+        "en": "In French we write « girafe » with a g and a single f."
+      },
+      "tags": [
+        "spelling",
+        "animals"
+      ],
+      "retry_hint": {
+        "fr": "Compare les trois écritures lettre par lettre.",
+        "en": "Compare the three spellings letter by letter."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "jirafe",
+            "en": "jirafe"
+          },
+          "misconception": "mis_fr_spelling"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "giraffe",
+            "en": "giraffe"
+          },
+          "misconception": "mis_fr_spelling"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "girafe",
+            "en": "girafe"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.mots.108",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 3,
+      "difficulty": 3,
+      "story": {
+        "fr": "Cinq blocs de lettres sont tombés d’un pot.",
+        "en": "Five letter blocks fell out of a pot."
+      },
+      "prompt": {
+        "fr": "Remets les lettres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the letters in order to spell the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot et cherche le premier son, puis le dernier.",
+        "en": "Say the word and find the first sound, then the last."
+      },
+      "explain": {
+        "fr": "Les lettres f, l, e, u, r forment « fleur ».",
+        "en": "The letters f, l, e, u, r make « fleur » (flower)."
+      },
+      "tags": [
+        "word-building",
+        "letters"
+      ],
+      "retry_hint": {
+        "fr": "Deux lettres vont ensemble au début du mot.",
+        "en": "Two letters go together at the start of the word."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "e",
+            "en": "e"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "u",
+            "en": "u"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "r",
+            "en": "r"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "f",
+            "en": "f"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "l",
+            "en": "l"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i5",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.mots.109",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un mot est étiqueté sous l’image.",
+        "en": "A word label sits under the picture."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quelle est la bonne écriture du mot ?",
+        "en": "Look at the picture. Which is the correct spelling of the word?"
+      },
+      "hint": {
+        "fr": "Regarde les accents et le son « f ».",
+        "en": "Look at the accents and the « f » sound."
+      },
+      "explain": {
+        "fr": "On écrit « éléphant » avec deux accents et « ph ».",
+        "en": "We write « éléphant » with two accents and « ph »."
+      },
+      "tags": [
+        "spelling",
+        "accents"
+      ],
+      "retry_hint": {
+        "fr": "Les accents comptent : regarde les lettres du début.",
+        "en": "Accents matter: look at the first letters."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "éléphant",
+            "en": "éléphant"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "éléfant",
+            "en": "éléfant"
+          },
+          "misconception": "mis_fr_spelling"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "éléphent",
+            "en": "éléphent"
+          },
+          "misconception": "mis_fr_spelling"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.mots.110",
+      "quest": "francais.mots",
+      "skill": "ARI-SEN-A05",
+      "type": "order",
+      "grade": 3,
+      "difficulty": 5,
+      "story": {
+        "fr": "Six blocs de lettres brillent sur une branche.",
+        "en": "Six letter blocks shine on a branch."
+      },
+      "prompt": {
+        "fr": "Remets les lettres dans l’ordre pour écrire le mot de l’image.",
+        "en": "Put the letters in order to spell the word in the picture."
+      },
+      "hint": {
+        "fr": "Dis le mot lentement. Quelles voyelles entends-tu ?",
+        "en": "Say the word slowly. Which vowels do you hear?"
+      },
+      "explain": {
+        "fr": "Les lettres forment « oiseau ».",
+        "en": "The letters make « oiseau » (bird)."
+      },
+      "tags": [
+        "word-building",
+        "letters"
+      ],
+      "retry_hint": {
+        "fr": "Commence par le premier son, puis avance doucement.",
+        "en": "Start with the first sound, then go slowly."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "e",
+            "en": "e"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "a",
+            "en": "a"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "u",
+            "en": "u"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "o",
+            "en": "o"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "i",
+            "en": "i"
+          }
+        },
+        {
+          "id": "i6",
+          "text": {
+            "fr": "s",
+            "en": "s"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i5",
+          "i6",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.accords.106",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 1,
+      "story": {
+        "fr": "Quatre voitures attendent au feu.",
+        "en": "Four cars wait at the light."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel groupe de mots est juste ?",
+        "en": "Look at the picture. Which group of words is right?"
+      },
+      "hint": {
+        "fr": "Compte les voitures, puis regarde la fin du mot.",
+        "en": "Count the cars, then look at the end of the word."
+      },
+      "explain": {
+        "fr": "Il y a plusieurs voitures : « des voitures » avec un s.",
+        "en": "There are several cars: « des voitures » with an s."
+      },
+      "tags": [
+        "plural",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Plusieurs voitures : le mot doit le montrer.",
+        "en": "Several cars: the word must show it."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "des voiture",
+            "en": "des voiture"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "des voitures",
+            "en": "des voitures"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "un voitures",
+            "en": "un voitures"
+          },
+          "misconception": "mis_fr_gender"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.accords.107",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "truefalse",
+      "grade": 3,
+      "difficulty": 2,
+      "story": {
+        "fr": "Léa regarde trois oiseaux sur un fil.",
+        "en": "Léa looks at three birds on a wire."
+      },
+      "prompt": {
+        "fr": "Elle écrit « les oiseaux ». A-t-elle raison ?",
+        "en": "She writes « les oiseaux ». Is she right?"
+      },
+      "hint": {
+        "fr": "Compte les oiseaux et regarde la fin du mot.",
+        "en": "Count the birds and look at the end of the word."
+      },
+      "explain": {
+        "fr": "Plusieurs oiseaux : « les oiseaux » avec un s.",
+        "en": "Several birds: « les oiseaux » with an s."
+      },
+      "tags": [
+        "plural",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Plusieurs oiseaux : le mot doit le montrer.",
+        "en": "Several birds: the word must show it."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_fr_number"
+      }
+    },
+    {
+      "id": "francais.accords.108",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 3,
+      "story": {
+        "fr": "Une maison minuscule est au bout du chemin.",
+        "en": "A tiny house stands at the end of the path."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel groupe de mots est juste ?",
+        "en": "Look at the picture. Which group of words is right?"
+      },
+      "hint": {
+        "fr": "Maison est féminin : les autres mots doivent aller avec lui.",
+        "en": "Maison is feminine: the other words must match it."
+      },
+      "explain": {
+        "fr": "« maison » est féminin, donc « une petite maison ».",
+        "en": "« maison » is feminine, so « une petite maison »."
+      },
+      "tags": [
+        "gender",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Dis « la maison » : est-ce un mot féminin ou masculin ?",
+        "en": "Say « la maison »: is it a feminine or masculine word?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "un petit maison",
+            "en": "un petit maison"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "une petit maison",
+            "en": "une petit maison"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "une petite maison",
+            "en": "une petite maison"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.accords.109",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 4,
+      "story": {
+        "fr": "Trois grands animaux courent dans un pré.",
+        "en": "Three big animals run in a meadow."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quel groupe de mots est juste ?",
+        "en": "Look at the picture. Which group of words is right?"
+      },
+      "hint": {
+        "fr": "Au pluriel, certains mots ne prennent pas un s à la fin.",
+        "en": "In the plural, some words do not take an s at the end."
+      },
+      "explain": {
+        "fr": "On écrit « des chevaux » : le pluriel de cheval se fait avec « aux ».",
+        "en": "We write « des chevaux »: the plural of cheval ends in « aux »."
+      },
+      "tags": [
+        "plural",
+        "irregular"
+      ],
+      "retry_hint": {
+        "fr": "Un seul cheval, mais plusieurs : la fin du mot change.",
+        "en": "One cheval, but several: the ending changes."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "des chevaux",
+            "en": "des chevaux"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "des chevals",
+            "en": "des chevals"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "des cheval",
+            "en": "des cheval"
+          },
+          "misconception": "mis_fr_number"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.accords.110",
+      "quest": "francais.accords",
+      "skill": "ARI-SEN-A01a",
+      "type": "numeric",
+      "grade": 3,
+      "difficulty": 5,
+      "story": {
+        "fr": "Sur la fiche, on lit : « Les enfants lisent des livres ».",
+        "en": "On the sheet we read: « Les enfants lisent des livres »."
+      },
+      "prompt": {
+        "fr": "Combien de mots finissent par la lettre s ?",
+        "en": "How many words end with the letter s?"
+      },
+      "hint": {
+        "fr": "Passe ton doigt sur chaque mot et regarde sa dernière lettre.",
+        "en": "Run your finger over each word and look at its last letter."
+      },
+      "explain": {
+        "fr": "Les, enfants, des et livres finissent par s. lisent finit par t.",
+        "en": "Les, enfants, des and livres end in s. lisent ends in t."
+      },
+      "tags": [
+        "plural",
+        "letters"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "4"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Regarde la fin de chaque mot, un par un.",
+            "en": "Close! Look at the end of each word, one by one."
+          }
+        },
+        {
+          "value": 5,
+          "misconception": "mis_fr_number",
+          "feedback": {
+            "fr": "Tu as compté tous les mots. On cherche ceux qui finissent par s.",
+            "en": "You counted every word. We want those ending in s."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.phrases.101",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "order",
+      "grade": 3,
+      "difficulty": 1,
+      "story": {
+        "fr": "Trois mots sont tombés d’une phrase.",
+        "en": "Three words fell out of a sentence."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase.",
+        "en": "Put the words in order to make a sentence."
+      },
+      "hint": {
+        "fr": "Une phrase commence par une majuscule.",
+        "en": "A sentence starts with a capital letter."
+      },
+      "explain": {
+        "fr": "On lit : Le chat dort. Qui dort ? Le chat.",
+        "en": "We read: Le chat dort. Who sleeps? The cat."
+      },
+      "tags": [
+        "sentences",
+        "word-order"
+      ],
+      "retry_hint": {
+        "fr": "Lis la phrase dans ta tête : est-ce qu’elle a du sens ?",
+        "en": "Read the sentence in your head: does it make sense?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "chat",
+            "en": "chat"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "dort",
+            "en": "dort"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "Le",
+            "en": "Le"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.phrases.102",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 2,
+      "story": {
+        "fr": "Sur l’image, une fille lit un livre sous un arbre.",
+        "en": "In the picture, a girl reads a book under a tree."
+      },
+      "prompt": {
+        "fr": "Qui lit le livre ?",
+        "en": "Who reads the book?"
+      },
+      "hint": {
+        "fr": "Cherche celui qui fait l’action de lire.",
+        "en": "Look for the one who does the action of reading."
+      },
+      "explain": {
+        "fr": "C’est la fille qui lit : elle fait l’action.",
+        "en": "It is the girl who reads: she does the action."
+      },
+      "tags": [
+        "sentences",
+        "who-does-what"
+      ],
+      "retry_hint": {
+        "fr": "Qui peut lire : un arbre, un livre ou une personne ?",
+        "en": "Who can read: a tree, a book or a person?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "l’arbre",
+            "en": "l’arbre (the tree)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "la fille",
+            "en": "la fille (the girl)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "le livre",
+            "en": "le livre (the book)"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.phrases.103",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un chien est dans le jardin.",
+        "en": "A dog is in the garden."
+      },
+      "prompt": {
+        "fr": "Quel mot dit ce que fait le chien ?",
+        "en": "Which word says what the dog does?"
+      },
+      "hint": {
+        "fr": "Un verbe dit ce que quelqu’un fait.",
+        "en": "A verb tells what someone does."
+      },
+      "explain": {
+        "fr": "« saute » est le verbe : c’est l’action du chien.",
+        "en": "« saute » is the verb: it is the dog’s action."
+      },
+      "tags": [
+        "verbs",
+        "action"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le mot qui montre un mouvement.",
+        "en": "Look for the word that shows movement."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "blanc",
+            "en": "blanc (white)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "clôture",
+            "en": "clôture (fence)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "saute",
+            "en": "saute (jumps)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.phrases.104",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "order",
+      "grade": 3,
+      "difficulty": 4,
+      "story": {
+        "fr": "Cinq mots jouent à cache-cache.",
+        "en": "Five words are playing hide and seek."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase.",
+        "en": "Put the words in order to make a sentence."
+      },
+      "hint": {
+        "fr": "Une phrase commence par une majuscule. Qui fait l’action ?",
+        "en": "A sentence starts with a capital letter. Who does the action?"
+      },
+      "explain": {
+        "fr": "On lit : Le petit chien joue dehors.",
+        "en": "We read: Le petit chien joue dehors."
+      },
+      "tags": [
+        "sentences",
+        "word-order"
+      ],
+      "retry_hint": {
+        "fr": "Trouve d’abord qui joue, puis ce qu’il fait.",
+        "en": "First find who plays, then what he does."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "chien",
+            "en": "chien"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "joue",
+            "en": "joue"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "dehors",
+            "en": "dehors"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "Le",
+            "en": "Le"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "petit",
+            "en": "petit"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i5",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.phrases.105",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "choice",
+      "grade": 3,
+      "difficulty": 5,
+      "story": {
+        "fr": "Deux chats courent derrière une souris.",
+        "en": "Two cats run behind a mouse."
+      },
+      "prompt": {
+        "fr": "Complète la phrase de l’image : les deux chats ... la souris.",
+        "en": "Complete the sentence of the picture: les deux chats ... la souris."
+      },
+      "hint": {
+        "fr": "Combien de chats vois-tu ? Le verbe doit être d’accord.",
+        "en": "How many cats do you see? The verb must agree."
+      },
+      "explain": {
+        "fr": "Deux chats : le verbe finit par « ent ».",
+        "en": "Two cats: the verb ends with « ent »."
+      },
+      "tags": [
+        "verbs",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Si on parle de plusieurs chats, le verbe change à la fin.",
+        "en": "With several cats, the verb changes at the end."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "chassent",
+            "en": "chassent (chase)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "chasse",
+            "en": "chasse (chases)"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "chasses",
+            "en": "chasses"
+          },
+          "misconception": "mis_fr_number"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.phrases.106",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "truefalse",
+      "grade": 4,
+      "difficulty": 1,
+      "story": {
+        "fr": "Léo mange une pomme dans le jardin.",
+        "en": "Léo eats an apple in the garden."
+      },
+      "prompt": {
+        "fr": "Léo dit : c’est le jardin qui mange. A-t-il raison ?",
+        "en": "Léo says: the garden is the one eating. Is he right?"
+      },
+      "hint": {
+        "fr": "Qui fait l’action de manger ?",
+        "en": "Who does the action of eating?"
+      },
+      "explain": {
+        "fr": "C’est Léo qui mange. Le jardin est seulement le lieu.",
+        "en": "Léo is eating. The garden is only the place."
+      },
+      "tags": [
+        "sentences",
+        "who-does-what"
+      ],
+      "retry_hint": {
+        "fr": "Qui a une bouche pour manger ?",
+        "en": "Who has a mouth to eat with?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_fr_meaning"
+      }
+    },
+    {
+      "id": "francais.phrases.107",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "order",
+      "grade": 4,
+      "difficulty": 2,
+      "story": {
+        "fr": "Quatre mots sont mélangés sur la porte.",
+        "en": "Four words are jumbled on the door."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase.",
+        "en": "Put the words in order to make a sentence."
+      },
+      "hint": {
+        "fr": "Une phrase commence par une majuscule.",
+        "en": "A sentence starts with a capital letter."
+      },
+      "explain": {
+        "fr": "On lit : Elle ouvre la porte.",
+        "en": "We read: Elle ouvre la porte."
+      },
+      "tags": [
+        "sentences",
+        "word-order"
+      ],
+      "retry_hint": {
+        "fr": "Qui fait l’action, puis quelle action ?",
+        "en": "Who acts, then what action?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "la",
+            "en": "la"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "porte",
+            "en": "porte"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "Elle",
+            "en": "Elle"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "ouvre",
+            "en": "ouvre"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.phrases.108",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "story": {
+        "fr": "Sur le tableau : « Le petit chat dort sur le canapé ».",
+        "en": "On the board: « Le petit chat dort sur le canapé »."
+      },
+      "prompt": {
+        "fr": "Combien de mots contient la phrase ?",
+        "en": "How many words does the sentence have?"
+      },
+      "hint": {
+        "fr": "Passe ton doigt sur chaque mot, même les tout petits.",
+        "en": "Run your finger over every word, even the tiny ones."
+      },
+      "explain": {
+        "fr": "Le, petit, chat, dort, sur, le, canapé : sept mots.",
+        "en": "Le, petit, chat, dort, sur, le, canapé: seven words."
+      },
+      "tags": [
+        "sentences",
+        "counting-words"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 7,
+        "calc": "7"
+      },
+      "common_errors": [
+        {
+          "value": 6,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Recompte chaque mot, un par un.",
+            "en": "Close! Count each word again, one by one."
+          }
+        },
+        {
+          "value": 5,
+          "misconception": "mis_fr_small_words",
+          "feedback": {
+            "fr": "Tu as oublié des petits mots. Chaque mot compte.",
+            "en": "You missed some small words. Every word counts."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.phrases.109",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un oiseau passe devant un nuage.",
+        "en": "A bird passes in front of a cloud."
+      },
+      "prompt": {
+        "fr": "Observe l’image. Quelle phrase la décrit ?",
+        "en": "Look at the picture. Which sentence describes it?"
+      },
+      "hint": {
+        "fr": "Lis chaque phrase : est-ce qu’elle montre ce qui se passe ?",
+        "en": "Read each sentence: does it show what happens?"
+      },
+      "explain": {
+        "fr": "L’oiseau vole : c’est lui qui fait l’action.",
+        "en": "The bird flies: it is the one doing the action."
+      },
+      "tags": [
+        "sentences",
+        "meaning"
+      ],
+      "retry_hint": {
+        "fr": "Qui fait l’action, et laquelle ?",
+        "en": "Who does the action, and which one?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Le ciel vole dans l’oiseau.",
+            "en": "Le ciel vole dans l’oiseau."
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "L’oiseau vole dans le ciel.",
+            "en": "L’oiseau vole dans le ciel."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "L’oiseau nage dans le ciel.",
+            "en": "L’oiseau nage dans le ciel."
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.phrases.110",
+      "quest": "francais.phrases",
+      "skill": "ARI-SOP-A01",
+      "type": "order",
+      "grade": 4,
+      "difficulty": 5,
+      "story": {
+        "fr": "Six mots attendent sur une barrière.",
+        "en": "Six words wait on a fence."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase.",
+        "en": "Put the words in order to make a sentence."
+      },
+      "hint": {
+        "fr": "Une phrase commence par une majuscule. Qui fait l’action ?",
+        "en": "A sentence starts with a capital letter. Who does the action?"
+      },
+      "explain": {
+        "fr": "On lit : Les enfants jouent dans le jardin.",
+        "en": "We read: Les enfants jouent dans le jardin."
+      },
+      "tags": [
+        "sentences",
+        "word-order"
+      ],
+      "retry_hint": {
+        "fr": "Trouve qui joue, puis ce qu’ils font, puis où.",
+        "en": "Find who plays, then what they do, then where."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "dans",
+            "en": "dans"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "le",
+            "en": "le"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "jardin",
+            "en": "jardin"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "Les",
+            "en": "Les"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "enfants",
+            "en": "enfants"
+          }
+        },
+        {
+          "id": "i6",
+          "text": {
+            "fr": "jouent",
+            "en": "jouent"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i5",
+          "i6",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.106",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 1,
+      "story": {
+        "fr": "Deux arbres poussent dans le parc.",
+        "en": "Two trees grow in the park."
+      },
+      "prompt": {
+        "fr": "Quel est le contraire de « grand » ?",
+        "en": "What is the opposite of « grand » (tall)?"
+      },
+      "hint": {
+        "fr": "Pense à l’inverse de la taille.",
+        "en": "Think of the reverse of the size."
+      },
+      "explain": {
+        "fr": "Le contraire de « grand » est « petit ».",
+        "en": "The opposite of « grand » is « petit »."
+      },
+      "tags": [
+        "vocabulary",
+        "opposites"
+      ],
+      "retry_hint": {
+        "fr": "Pense à la taille, pas au poids.",
+        "en": "Think of size, not weight."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "gros",
+            "en": "gros (fat)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "haut",
+            "en": "haut (high)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "petit",
+            "en": "petit (small)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.107",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 2,
+      "story": {
+        "fr": "Un atelier contient des outils et un intrus.",
+        "en": "A workshop holds tools and one odd item."
+      },
+      "prompt": {
+        "fr": "Trois objets sont des outils. Lequel n’en est pas un ?",
+        "en": "Three objects are tools. Which one is not a tool?"
+      },
+      "hint": {
+        "fr": "Un outil sert à construire ou à réparer.",
+        "en": "A tool is used to build or repair."
+      },
+      "explain": {
+        "fr": "La poire se mange. Les trois autres servent à travailler.",
+        "en": "The poire is food. The other three are for working."
+      },
+      "tags": [
+        "vocabulary",
+        "odd-one-out"
+      ],
+      "retry_hint": {
+        "fr": "Lequel ne sert pas à travailler ?",
+        "en": "Which one is not used for work?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "poire",
+            "en": "poire (pear)"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "marteau",
+            "en": "marteau (hammer)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "scie",
+            "en": "scie (saw)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "tournevis",
+            "en": "tournevis (screwdriver)"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.108",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un enfant est au pied d’un escalier.",
+        "en": "A child stands at the foot of a staircase."
+      },
+      "prompt": {
+        "fr": "Quel est le contraire du verbe « monter » ?",
+        "en": "What is the opposite of the verb « monter » (to go up)?"
+      },
+      "hint": {
+        "fr": "Cherche l’action dans l’autre sens.",
+        "en": "Look for the action in the other direction."
+      },
+      "explain": {
+        "fr": "On monte l’escalier, puis on le descend : ce sont des contraires.",
+        "en": "We go up the stairs, then down: they are opposites."
+      },
+      "tags": [
+        "vocabulary",
+        "opposites",
+        "verbs"
+      ],
+      "retry_hint": {
+        "fr": "Cherche l’action qui va vers le bas.",
+        "en": "Look for the action that goes down."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "grimper",
+            "en": "grimper (climb)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "descendre",
+            "en": "descendre (go down)"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "marcher",
+            "en": "marcher (walk)"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.109",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa sourit toute la journée.",
+        "en": "Léa smiles all day."
+      },
+      "prompt": {
+        "fr": "Quel mot a presque le même sens que « content » ?",
+        "en": "Which word means almost the same as « content » (happy)?"
+      },
+      "hint": {
+        "fr": "Cherche un mot qui montre la même émotion.",
+        "en": "Look for a word that shows the same feeling."
+      },
+      "explain": {
+        "fr": "« joyeux » et « content » veulent dire presque la même chose.",
+        "en": "« joyeux » and « content » mean almost the same thing."
+      },
+      "tags": [
+        "vocabulary",
+        "synonyms"
+      ],
+      "retry_hint": {
+        "fr": "Quelle émotion fait sourire ?",
+        "en": "Which feeling makes you smile?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "triste",
+            "en": "triste (sad)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "fâché",
+            "en": "fâché (angry)"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "joyeux",
+            "en": "joyeux (joyful)"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.vocabulaire.110",
+      "quest": "francais.vocabulaire",
+      "skill": "ARI-OPE-A13a",
+      "type": "match",
+      "grade": 4,
+      "difficulty": 5,
+      "story": {
+        "fr": "Cinq mots cherchent leur contraire.",
+        "en": "Five words look for their opposite."
+      },
+      "prompt": {
+        "fr": "Relie chaque mot à son contraire.",
+        "en": "Match each word to its opposite."
+      },
+      "hint": {
+        "fr": "Commence par les paires les plus faciles.",
+        "en": "Start with the easiest pairs."
+      },
+      "explain": {
+        "fr": "Lourd et léger, ouvert et fermé, plein et vide, sec et mouillé, tôt et tard sont des contraires.",
+        "en": "Lourd and léger, ouvert and fermé, plein and vide, sec and mouillé, tôt and tard are opposites."
+      },
+      "tags": [
+        "vocabulary",
+        "opposites"
+      ],
+      "retry_hint": {
+        "fr": "Une paire à la fois, en laissant les plus durs pour la fin.",
+        "en": "One pair at a time, leaving the hardest for last."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "lourd",
+              "en": "lourd (heavy)"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "ouvert",
+              "en": "ouvert (open)"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "plein",
+              "en": "plein (full)"
+            }
+          },
+          {
+            "id": "l4",
+            "text": {
+              "fr": "sec",
+              "en": "sec (dry)"
+            }
+          },
+          {
+            "id": "l5",
+            "text": {
+              "fr": "tôt",
+              "en": "tôt (early)"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": {
+              "fr": "vide",
+              "en": "vide (empty)"
+            }
+          },
+          {
+            "id": "r4",
+            "text": {
+              "fr": "mouillé",
+              "en": "mouillé (wet)"
+            }
+          },
+          {
+            "id": "r5",
+            "text": {
+              "fr": "tard",
+              "en": "tard (late)"
+            }
+          },
+          {
+            "id": "r1",
+            "text": {
+              "fr": "léger",
+              "en": "léger (light)"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "fermé",
+              "en": "fermé (closed)"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ],
+          [
+            "l5",
+            "r5"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.lettres.106",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "order",
+      "grade": 4,
+      "difficulty": 1,
+      "story": {
+        "fr": "Quatre blocs sont posés sur la ligne de l’alphabet.",
+        "en": "Four blocks sit on the alphabet line."
+      },
+      "prompt": {
+        "fr": "Range les lettres dans l’ordre de l’alphabet.",
+        "en": "Put the letters in alphabet order."
+      },
+      "hint": {
+        "fr": "Chante l’alphabet dans ta tête et trouve chaque lettre au passage.",
+        "en": "Sing the alphabet in your head and find each letter as you go."
+      },
+      "explain": {
+        "fr": "Dans l’alphabet, p vient avant r, puis s, puis t.",
+        "en": "In the alphabet, p comes before r, then s, then t."
+      },
+      "tags": [
+        "alphabet",
+        "order"
+      ],
+      "retry_hint": {
+        "fr": "Cherche d’abord la lettre la plus proche du début.",
+        "en": "First find the letter nearest to the start."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "r",
+            "en": "r"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "s",
+            "en": "s"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "t",
+            "en": "t"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "p",
+            "en": "p"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.lettres.107",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "choice",
+      "grade": 4,
+      "difficulty": 2,
+      "story": {
+        "fr": "Léa prépare l’étiquette d’un mot.",
+        "en": "Léa prepares a word label."
+      },
+      "prompt": {
+        "fr": "Quelle est la dernière lettre du mot « soleil » ?",
+        "en": "What is the last letter of the word « soleil » (sun)?"
+      },
+      "hint": {
+        "fr": "La dernière lettre est tout à droite du mot.",
+        "en": "The last letter is at the far right of the word."
+      },
+      "explain": {
+        "fr": "Le mot finit par l.",
+        "en": "The word ends with l."
+      },
+      "tags": [
+        "letters",
+        "last-letter"
+      ],
+      "retry_hint": {
+        "fr": "Regarde bien la toute dernière lettre, à droite.",
+        "en": "Look carefully at the very last letter, on the right."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "l",
+            "en": "l"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "i",
+            "en": "i"
+          },
+          "misconception": "mis_fr_letter"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "e",
+            "en": "e"
+          },
+          "misconception": "mis_fr_letter"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.lettres.108",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "numeric",
+      "grade": 4,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un grand animal est écrit en blocs de lettres.",
+        "en": "A big animal is written in letter blocks."
+      },
+      "prompt": {
+        "fr": "Combien de lettres compte le mot « hippopotame » ?",
+        "en": "How many letters does the word « hippopotame » (hippo) have?"
+      },
+      "hint": {
+        "fr": "Touche chaque bloc une seule fois, de gauche à droite.",
+        "en": "Touch each block once, from left to right."
+      },
+      "explain": {
+        "fr": "On compte un bloc par lettre, même quand une lettre revient.",
+        "en": "We count one block per letter, even when a letter repeats."
+      },
+      "tags": [
+        "letters",
+        "counting"
+      ],
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "numeric",
+        "value": 11,
+        "calc": "11"
+      },
+      "common_errors": [
+        {
+          "value": 10,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Presque ! Compte chaque bloc, y compris les lettres doubles.",
+            "en": "Close! Count every block, including the doubled letters."
+          }
+        },
+        {
+          "value": 5,
+          "misconception": "mis_fr_syllable",
+          "feedback": {
+            "fr": "Tu as compté des syllabes. Ici, on compte chaque lettre.",
+            "en": "You counted syllables. Here we count every letter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "francais.lettres.109",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "order",
+      "grade": 4,
+      "difficulty": 4,
+      "story": {
+        "fr": "Quatre fruits ont chacun une étiquette.",
+        "en": "Four fruits have a label each."
+      },
+      "prompt": {
+        "fr": "Range les mots dans l’ordre alphabétique.",
+        "en": "Put the words in alphabetical order."
+      },
+      "hint": {
+        "fr": "Regarde la première lettre de chaque mot.",
+        "en": "Look at the first letter of each word."
+      },
+      "explain": {
+        "fr": "a, b, c, p : abricot, banane, citron, poire.",
+        "en": "a, b, c, p: abricot, banane, citron, poire."
+      },
+      "tags": [
+        "alphabet",
+        "words"
+      ],
+      "retry_hint": {
+        "fr": "Trouve la lettre qui arrive en premier dans l’alphabet.",
+        "en": "Find the letter that comes first in the alphabet."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "citron",
+            "en": "citron"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "poire",
+            "en": "poire"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "abricot",
+            "en": "abricot"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "banane",
+            "en": "banane"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.lettres.110",
+      "quest": "francais.lettres",
+      "skill": "ARI-SEN-A08",
+      "type": "order",
+      "grade": 4,
+      "difficulty": 5,
+      "story": {
+        "fr": "Quatre animaux commencent par la même lettre.",
+        "en": "Four animals start with the same letter."
+      },
+      "prompt": {
+        "fr": "Range les mots dans l’ordre alphabétique.",
+        "en": "Put the words in alphabetical order."
+      },
+      "hint": {
+        "fr": "Si la première lettre est la même, regarde la deuxième.",
+        "en": "If the first letter is the same, look at the second."
+      },
+      "explain": {
+        "fr": "c-a vient avant c-h, puis c-h-a avant c-h-e, puis c-o.",
+        "en": "c-a comes before c-h, then c-h-a before c-h-e, then c-o."
+      },
+      "tags": [
+        "alphabet",
+        "words"
+      ],
+      "retry_hint": {
+        "fr": "Compare d’abord la deuxième lettre.",
+        "en": "First compare the second letter."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "cheval",
+            "en": "cheval"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "cochon",
+            "en": "cochon"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "canard",
+            "en": "canard"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "chat",
+            "en": "chat"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
     }
   ]
 }
