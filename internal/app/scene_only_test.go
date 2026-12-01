@@ -153,7 +153,7 @@ func TestSceneOnlyListedWorldWithoutApprovedPlaysAsBefore(t *testing.T) {
 	}
 }
 
-// The approved medecine pool per grade (the 33 shipped 3D scenes): 10, 15, 2 and 6.
+// The approved medecine pool per grade (the 18 shipped 3D scenes): 8, 9, none at grade 3 and 1.
 func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'medecine' AND status = 'published' AND COALESCE(scene,'') <> ''`)
@@ -170,7 +170,7 @@ func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 			per[g]++
 		}
 	}
-	if want := map[int]int{1: 10, 2: 15, 3: 2, 4: 6}; fmt.Sprint(per) != fmt.Sprint(want) {
+	if want := map[int]int{1: 8, 2: 9, 4: 1}; fmt.Sprint(per) != fmt.Sprint(want) {
 		t.Fatalf("approved medecine scene questions per grade = %v, want %v", per, want)
 	}
 }
