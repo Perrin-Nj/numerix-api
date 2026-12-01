@@ -84,8 +84,20 @@ func (s *Server) StartSession(ctx context.Context, req api.StartSessionRequestOb
 	if err != nil {
 		return nil, err
 	}
-	skill, reason := "", "choisie"
-	if req.Body.SkillId != nil {
+	skill, reason, questID := "", "choisie", ""
+	var placedIDs []string
+	if qt, on := s.trackOn(ctx, world); on { // quest track (spec 004): a quest decides the skill, unlock and band
+		tq, placed, terr := s.chooseQuest(ctx, c.ID, world, s.childGrade(ctx, c), *req.Body, prof, qt, now)
+		if terr != nil {
+			return nil, terr
+		}
+		if tq != nil {
+			skill, questID, placedIDs = tq.Skill, tq.ID, placed
+		}
+	}
+	if questID != "" {
+		// the quest is chosen and unlocked above
+	} else if req.Body.SkillId != nil {
 		sk, gerr := g.graph.Get(*req.Body.SkillId)
 		if gerr != nil || !g.graph.PlayableFor(world, sk.ID, s.childGrade(ctx, c)) { // also refuses a chapter this grade has too few questions for
 			return nil, httpapi.Validation(plField("skill_id", "unknown or not available yet"))
@@ -109,7 +121,7 @@ func (s *Server) StartSession(ctx context.Context, req api.StartSessionRequestOb
 		skill, reason = sel.SkillID, sel.Reason
 	}
 	seed := uint32(g.seed())
-	data := sessData{Kind: string(req.Body.Kind), Skill: skill, Seed: seed, Length: chapterLength, TitleIdx: narrator.TitleIndex(seed), Reason: reason, Lang: lang, Idem: idem}
+	data := sessData{Kind: string(req.Body.Kind), Skill: skill, Seed: seed, Length: chapterLength, TitleIdx: narrator.TitleIndex(seed), Reason: reason, Lang: lang, Idem: idem, QuestID: questID, Placed: placedIDs}
 	raw, _ := json.Marshal(data)
 	id := newID()
 	err = s.Store.WithWriteTx(ctx, func(tx *sql.Tx) error {
@@ -444,7 +456,12 @@ func (s *Server) NextBeat(ctx context.Context, req api.NextBeatRequestObject) (a
 		}
 		var last string
 		_ = tx.QueryRowContext(ctx, `SELECT COALESCE(json_extract(json,'$.shape'),'') FROM beats WHERE session_id = ? ORDER BY idx DESC LIMIT 1`, r.ID).Scan(&last)
-		qid, shape, e := s.pickQuestion(ctx, tx, r.ID, r.ChildID, r.World, r.Data.Skill, s.childGrade(ctx, c), last)
+		var qid, shape string
+		if r.Data.QuestID != "" { // a quest session serves only its own band
+			qid, shape, e = s.pickInBand(ctx, tx, r.ID, r.ChildID, r.World, r.Data.QuestID, last)
+		} else {
+			qid, shape, e = s.pickQuestion(ctx, tx, r.ID, r.ChildID, r.World, r.Data.Skill, s.childGrade(ctx, c), last)
+		}
 		if e != nil {
 			return e
 		}

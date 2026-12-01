@@ -262,6 +262,7 @@ func (e FeedItemKind) Valid() bool {
 // Defines values for JourneyNodeLockedReason.
 const (
 	Grade         JourneyNodeLockedReason = "grade"
+	PreviousQuest JourneyNodeLockedReason = "previous_quest"
 	Prerequisites JourneyNodeLockedReason = "prerequisites"
 )
 
@@ -269,6 +270,8 @@ const (
 func (e JourneyNodeLockedReason) Valid() bool {
 	switch e {
 	case Grade:
+		return true
+	case PreviousQuest:
 		return true
 	case Prerequisites:
 		return true
@@ -1736,14 +1739,23 @@ type JourneyNodeLockedReason string
 
 // JourneyQuest defines model for JourneyQuest.
 type JourneyQuest struct {
+	// DoneByLevel True when placement opened the quest as done because the child's level is above its band (spec 004); it stays replayable.
+	DoneByLevel *bool `json:"done_by_level,omitempty"`
+
 	// Goal What the child practises
 	Goal string `json:"goal"`
+
+	// Grade School year of the quest on a quest track (spec 004).
+	Grade *int `json:"grade,omitempty"`
 
 	// Id Example: cuisine.fournee
 	Id string `json:"id"`
 
 	// Name Example: La fournée de biscuits
 	Name string `json:"name"`
+
+	// Stars Best first-try correct count (0 to 5) of a completed chapter of this quest (spec 004).
+	Stars *int `json:"stars,omitempty"`
 }
 
 // LoginRequest defines model for LoginRequest.
@@ -2351,6 +2363,9 @@ type SkillProgress struct {
 // StartSessionRequest defines model for StartSessionRequest.
 type StartSessionRequest struct {
 	Kind StartSessionRequestKind `json:"kind"`
+
+	// QuestId Optional. Play a quest of the quest track (spec 004). Ignored for a world that is not on the track; a locked quest answers 422 `previous_quest`.
+	QuestId *string `json:"quest_id,omitempty"`
 
 	// SkillId Optional. Replay a specific node from the journey.
 	SkillId *SkillId `json:"skill_id,omitempty"`

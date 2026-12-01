@@ -48,6 +48,10 @@ type Files struct {
 	Hash     string // sha256 of all file names and contents, stored in seed_runs.files_hash
 	// StrictGradeQuota turns rule Q1 (20 published questions per world and grade) from a warning into an error (content gate).
 	StrictGradeQuota bool
+	// QuestTrackWorlds are the worlds of platform.quest_track.worlds: the track rules (quest_track.go) are errors for them, warnings for the rest.
+	QuestTrackWorlds []string
+	// Approved overrides the embedded seed/scene/approved.json for the world_min_approved rule (tests).
+	Approved map[string]bool
 }
 
 // Questions returns every question of every file in file order.
