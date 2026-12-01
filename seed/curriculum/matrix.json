@@ -1122,6 +1122,83 @@
       ],
       "style": "any",
       "source_ref": "francais world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 2,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 3,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 4,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 3,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A07",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 4,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A07",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 3,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A08",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 4,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A02c",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "english world (language content on the closest PDA skill)"
     }
   ],
   "schema": 1
