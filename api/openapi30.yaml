@@ -3981,6 +3981,7 @@ components:
           enum:
             - prerequisites
             - grade
+            - previous_quest
           description: |
             Present only when `state` is `locked`. `prerequisites`: earlier chapters first. `grade`: the quest has fewer
             published questions than the playable threshold (8) for the child's school year, so it is shown but cannot
@@ -4031,6 +4032,15 @@ components:
         goal:
           type: string
           description: What the child practises
+        grade:
+          type: integer
+          description: School year of the quest on a quest track (spec 004).
+        stars:
+          type: integer
+          description: Best first-try correct count (0 to 5) of a completed chapter of this quest (spec 004).
+        done_by_level:
+          type: boolean
+          description: True when placement opened the quest as done because the child's level is above its band (spec 004); it stays replayable.
           in the request language: null
     Journey:
       type: object
@@ -4075,6 +4085,9 @@ components:
           oneOf:
             - $ref: '#/components/schemas/SkillId'
             - type: 'null'
+        quest_id:
+          type: string
+          description: Optional. Play a quest of the quest track (spec 004). Ignored for a world that is not on the track; a locked quest answers 422 `previous_quest`.
     Session:
       type: object
       required:

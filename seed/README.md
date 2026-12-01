@@ -5,7 +5,7 @@ Loaded by `cmd/seed` (idempotent: only changed objects are written). Validate wi
 | File | Content |
 |---|---|
 | `worlds.json` | `{schema:1, worlds:[{id, ord, status?, name{fr,en}, tagline, hook, accent_color, grade_min, grade_max, strand, hero_asset?}]}` 23 worlds: 20 published, plus `histoires`, `english`, `francais` as `status: "draft"` (three sample questions each; closed to children and parents until an admin publishes the world, and a seed run never changes the status of a world that already exists) |
-| `quests.json` | `{schema:1, quests:[{id "world.slug", world, ord, skill (real PDA id), name, goal, grade_min, grade_max, target_count, icon_asset?}]}` 95 quests (89 + 6 of the draft worlds) |
+| `quests.json` | `{schema:1, quests:[{id "world.slug", world, ord, skill (real PDA id), name, goal, grade_min, grade_max, target_count, icon_asset?, grade?, band?, requires?}]}` (`grade` 1..4, `band` `[lo,hi]` and `requires` put a quest on the quest track, see `docs/quest-track-contract.md`; `ord` is unique per world and grade) 95 quests (89 + 6 of the draft worlds) |
 | `misconceptions.json` | extra `mis_*` error codes. The 99 curriculum codes come from the embedded graph. Use only these codes. |
 | `questions/<world>.json` | `{world, schema:1, questions:[Question]}`. `_examples.json` (world `_examples`) is demo data, never loaded in production |
 | `assets/*.json`, `assets/files/` | written by tools/assets: one array of assets per world, `sprites.json`, `vocab.json`; bytes in `files/` |

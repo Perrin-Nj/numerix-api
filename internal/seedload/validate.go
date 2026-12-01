@@ -145,7 +145,7 @@ func (f *Files) Validate(g *engine.Graph) []content.Issue {
 		case q.GradeMin < w.GradeMin || q.GradeMax > w.GradeMax:
 			add("quest_world_grades", q.ID, "quest grades must sit inside the world grades", true)
 		}
-		k := q.World + "#" + strconv.Itoa(q.Ord)
+		k := q.World + "#" + strconv.Itoa(q.Grade) + "#" + strconv.Itoa(q.Ord) // ord is unique per world and grade (grade 0: not on a track)
 		if ordSeen[k] {
 			add("quest_ord", q.ID, "two quests of the world share ord "+strconv.Itoa(q.Ord), false)
 		}
@@ -212,5 +212,6 @@ func (f *Files) Validate(g *engine.Graph) []content.Issue {
 		}
 	}
 	out = append(out, env.ValidateSet(all)...)
+	out = append(out, f.validateQuestTrack()...)
 	return out
 }

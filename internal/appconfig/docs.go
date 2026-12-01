@@ -61,6 +61,50 @@ type Platform struct {
 	ScenesEnabled bool `json:"scenes_enabled"`
 	// ScenesOnlyWorlds serve only questions with an approved 3D scene while ScenesEnabled is on. Default: espace, echecs, medecine (a listed world with no approved scene plays as before).
 	ScenesOnlyWorlds []string `json:"scenes_only_worlds"`
+	// QuestTrack is the quest-by-quest progression of spec 004. Worlds is empty by default: every world plays as before.
+	QuestTrack QuestTrack `json:"quest_track"`
+}
+
+// QuestTrack configures the quest track. Rollback is clearing Worlds.
+type QuestTrack struct {
+	Worlds           []string `json:"worlds"`            // worlds on the track (default none)
+	MinCorrect       int      `json:"min_correct"`       // first-try correct answers of 5 that finish a quest (default 3)
+	PlacementMastery float64  `json:"placement_mastery"` // mastery that lets a child skip q4 of the own grade (default 0.7)
+	// Bands is the default band [lo, hi] of quest 1 to 4 per grade ("1".."4"); the seed bands are authoritative.
+	Bands map[string][][]int `json:"bands"`
+}
+
+// QuestTrackDefaultBands are the bands of spec 004 FR-005.
+func QuestTrackDefaultBands() map[string][][]int {
+	return map[string][][]int{
+		"1": {{1, 2}, {2, 3}, {3, 4}, {4, 5}}, "2": {{1, 3}, {2, 3}, {3, 4}, {4, 5}},
+		"3": {{2, 3}, {2, 4}, {3, 4}, {4, 5}}, "4": {{2, 4}, {3, 4}, {3, 5}, {4, 5}},
+	}
+}
+
+func (t QuestTrack) check() error {
+	if t.MinCorrect < 1 || t.MinCorrect > 5 {
+		return errors.New("invalid config quest_track.min_correct (1 to 5)")
+	}
+	if t.PlacementMastery < 0 || t.PlacementMastery > 1 {
+		return errors.New("invalid config quest_track.placement_mastery (0 to 1)")
+	}
+	for _, w := range t.Worlds {
+		if !worldID.MatchString(w) {
+			return errors.New("invalid config quest_track.worlds: " + w)
+		}
+	}
+	for g, list := range t.Bands {
+		if len(g) != 1 || g[0] < '1' || g[0] > '4' || len(list) != 4 {
+			return errors.New("invalid config quest_track.bands: grades 1 to 4, four bands each")
+		}
+		for i, b := range list {
+			if len(b) != 2 || b[0] < 1 || b[1] > 5 || b[0] > b[1] || (i > 0 && (b[0] < list[i-1][0] || b[1] < list[i-1][1])) {
+				return errors.New("invalid config quest_track.bands: [lo,hi] inside 1 to 5, never decreasing")
+			}
+		}
+	}
+	return nil
 }
 
 // knownWorlds are the world ids a platform list may name (the eight worlds of the admin world list).
@@ -71,6 +115,7 @@ func platformDefault(welcomeGift bool) Platform {
 	return Platform{CardThresholdPct: 70, UnpaidPolicy: "block", TrialDays: 14, DailyTimeLimitMinutesDefault: &limit,
 		ReminderHourLocal: 17, ExpiringWarningDays: 7, DefaultLocale: "fr-CA", DailyGoalDefault: 1, WelcomeGift: welcomeGift,
 		DefaultWorlds: []string{"echecs", "medecine", "espace"}, ReadyWorlds: []string{"echecs", "medecine", "espace"}, ScenesOnlyWorlds: []string{"espace", "echecs", "medecine"},
+		QuestTrack:   QuestTrack{Worlds: []string{}, MinCorrect: 3, PlacementMastery: 0.7, Bands: QuestTrackDefaultBands()},
 		RetryEnabled: true, GradeWindow: true, GradePriorBase: 0.25, GradePriorStep: 0.15,
 		Features: map[string]bool{"feed": true, "challenges": true, "push": false, "payments": true}}
 }
@@ -109,6 +154,9 @@ func (p Platform) check() error {
 				return errors.New("invalid config world id " + w)
 			}
 		}
+	}
+	if err := p.QuestTrack.check(); err != nil {
+		return err
 	}
 	for _, w := range p.ScenesOnlyWorlds {
 		if !slices.Contains(knownWorlds, w) {
