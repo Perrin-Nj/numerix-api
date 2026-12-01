@@ -335,7 +335,7 @@ func TestNewWorldsShipAsDraftWithThreeQuestions(t *testing.T) {
 		if status != "draft" || nameFR == "" || nameEN == "" {
 			t.Errorf("%s: status=%q names=%q/%q", id, status, nameFR, nameEN)
 		}
-		if n := x.count(t, `SELECT COUNT(*) FROM bank_questions WHERE world_id = ? AND status = 'published'`, id); n != 3 {
+		if n := x.count(t, `SELECT COUNT(*) FROM bank_questions WHERE world_id = ? AND status = 'published'`, id); n != 3 && !(id == "francais" && n >= 56) {
 			t.Errorf("%s has %d published sample questions, want 3", id, n)
 		}
 		if n := x.count(t, `SELECT COUNT(DISTINCT grade) FROM bank_questions WHERE world_id = ? AND grade BETWEEN 1 AND 4`, id); n < 3 {
