@@ -10,7 +10,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/oapi-codegen/runtime v1.9.1
 	go.mongodb.org/mongo-driver/v2 v2.10.1
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	modernc.org/sqlite v1.63.0
 )
 
