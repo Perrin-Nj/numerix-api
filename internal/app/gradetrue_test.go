@@ -146,6 +146,7 @@ func TestFlippingTheFlagKeepsTheOpenBeat(t *testing.T) {
 // modes on the same database so both see the same load; the medians are logged and compared with a loose guard
 // (the real 5 percent comparison is in docs/specs notes, measured with several runs).
 func TestPickQuestionTimingWindowVsLegacy(t *testing.T) {
+	t.Parallel()
 	f := newFeedFixture(t, true)
 	seedBank(t, f, gradeBank)
 	ctx := context.Background()
@@ -177,6 +178,7 @@ func TestPickQuestionTimingWindowVsLegacy(t *testing.T) {
 // F1: questions that were never tagged are derived from the skill: grade 2 on a drill skill is a drill, so a grade 3
 // child is served them at most in the 10 percent drill share.
 func TestUntaggedDrillSkillQuestionsFollowTheDrillRule(t *testing.T) {
+	t.Parallel()
 	f := newFeedFixture(t, true)
 	f.setPlatform(t, func(p *appconfig.Platform) { p.GradeWindow = true })
 	seedBank(t, f, func(files *seedload.Files) {

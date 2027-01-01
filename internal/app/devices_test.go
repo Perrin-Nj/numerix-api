@@ -148,6 +148,7 @@ func TestLogoutRevokesCurrentDevice(t *testing.T) {
 }
 
 func TestChildPINSkippedOnlyOnRememberedDevice(t *testing.T) {
+	t.Parallel()
 	h, _ := newTestServer(t)
 	tok, cookie := dvRegister(t, h, "kid@example.com")
 	rec := dvCall(t, h, "POST", "/v1/children", tok, "", map[string]any{"display_name": "Zoé", "grade": 3, "avatar_id": "fox", "pin": "1234"})

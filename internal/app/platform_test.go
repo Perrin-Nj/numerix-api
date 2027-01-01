@@ -44,6 +44,7 @@ func plWant(t *testing.T, got int, body map[string]any, want int, label string) 
 func plStr(m map[string]any, k string) string { s, _ := m[k].(string); return s }
 
 func TestPlatformFullFlow(t *testing.T) {
+	t.Parallel()
 	h, _ := newTestServer(t)
 	pw := "correct-horse-battery"
 
