@@ -209,6 +209,9 @@ func (f *Files) Validate(g *engine.Graph) []content.Issue {
 				is.Field = qf.Name + ":" + is.Field
 				out = append(out, is)
 			}
+		}
+		// the ramp also binds a draft world once it carries grade 5 or 6 content
+		if qf.World != ExamplesFile && (!draftWorld[qf.World] || content.HasUpperGrades(qf.Questions)) {
 			for _, is := range env.GradeRamp(qf.World, qf.Questions, f.Quests) {
 				is.Field = qf.Name + ":" + is.Field
 				out = append(out, is)
