@@ -10898,6 +10898,4937 @@
      "c": "64-29"
     }
    }
+  },
+  {
+   "id": "espace.planetes.201",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Le tableau de la station affiche la gravité de trois astres.",
+    "en": "The station board shows the gravity of three bodies."
+   },
+   "prompt": {
+    "fr": "Quel astre a la plus grande gravité ?",
+    "en": "Which body has the biggest gravity?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Mars : 3,7",
+      "en": "Mars: 3.7"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Vénus : 8,9",
+      "en": "Venus: 8.9"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "la Lune : 1,6",
+      "en": "the Moon: 1.6"
+     },
+     "misconception": "mis_order_reversed"
+    }
+   ],
+   "hint": {
+    "fr": "Compare d’abord les unités, avant la virgule.",
+    "en": "Compare the ones first, before the decimal point."
+   },
+   "explain": {
+    "fr": "8 est plus grand que 3 et que 1. Donc 8,9 est le plus grand nombre : c’est Vénus.",
+    "en": "8 is bigger than 3 and 1. So 8.9 is the biggest number: it is Venus."
+   },
+   "tags": [
+    "decimals",
+    "compare"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "planet-board",
+      "object": "gravity-card",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.planetes.202",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Deux sondes ont mesuré la durée d’un orage sur Jupiter. La première a noté 2,5 h et la seconde 2,45 h.",
+    "en": "Two probes timed a storm on Jupiter. The first noted 2.5 h and the second 2.45 h."
+   },
+   "prompt": {
+    "fr": "Mia dit que l’orage de 2,5 h est plus long que celui de 2,45 h. A-t-elle raison ?",
+    "en": "Mia says the 2.5 h storm is longer than the 2.45 h one. Is she right?"
+   },
+   "math_text": "2,5 > 2,45",
+   "hint": {
+    "fr": "Écris 2,5 avec deux chiffres après la virgule.",
+    "en": "Write 2.5 with two digits after the decimal point."
+   },
+   "explain": {
+    "fr": "2,5 s’écrit aussi 2,50. Et 50 centièmes est plus que 45 centièmes. Mia a raison.",
+    "en": "2.5 is also written 2.50. And 50 hundredths is more than 45 hundredths. Mia is right."
+   },
+   "tags": [
+    "true-false",
+    "decimals"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "storm-log",
+      "object": "timer-card",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": true,
+    "misconception": "mis_decimal_longer_bigger"
+   }
+  },
+  {
+   "id": "espace.planetes.203",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Trois échantillons de roche lunaire sont posés sur la balance du laboratoire.",
+    "en": "Three moon rock samples sit on the lab scale."
+   },
+   "prompt": {
+    "fr": "Quel échantillon a la plus petite masse ?",
+    "en": "Which sample has the smallest mass?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "0,5 kg",
+      "en": "0.5 kg"
+     },
+     "misconception": "mis_decimal_longer_bigger"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "0,35 kg",
+      "en": "0.35 kg"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "0,305 kg",
+      "en": "0.305 kg"
+     }
+    }
+   ],
+   "hint": {
+    "fr": "Écris les trois nombres avec trois chiffres après la virgule.",
+    "en": "Write the three numbers with three digits after the decimal point."
+   },
+   "explain": {
+    "fr": "0,350, 0,500 et 0,305. Le plus petit est 0,305 kg, même s’il a le plus de chiffres.",
+    "en": "0.350, 0.500 and 0.305. The smallest is 0.305 kg, even though it has the most digits."
+   },
+   "tags": [
+    "decimals",
+    "compare",
+    "smallest"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "rock-sample",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.planetes.204",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre morceaux d’astéroïde attendent dans le laboratoire. Chacun porte sa masse en kilogrammes.",
+    "en": "Four asteroid pieces wait in the lab. Each one shows its mass in kilograms."
+   },
+   "prompt": {
+    "fr": "Range les morceaux du plus léger au plus lourd.",
+    "en": "Put the pieces in order from the lightest to the heaviest."
+   },
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "0,8 kg",
+      "en": "0.8 kg"
+     },
+     "key": "0.8"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "0,08 kg",
+      "en": "0.08 kg"
+     },
+     "key": "0.08"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "0,88 kg",
+      "en": "0.88 kg"
+     },
+     "key": "0.88"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "0,808 kg",
+      "en": "0.808 kg"
+     },
+     "key": "0.808"
+    }
+   ],
+   "hint": {
+    "fr": "Compare les dixièmes, puis les centièmes, puis les millièmes.",
+    "en": "Compare the tenths, then the hundredths, then the thousandths."
+   },
+   "explain": {
+    "fr": "0,08 est le plus petit, puis 0,8, puis 0,808, puis 0,88.",
+    "en": "0.08 is the smallest, then 0.8, then 0.808, then 0.88."
+   },
+   "tags": [
+    "decimals",
+    "order"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "asteroid-piece",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i1",
+     "i4",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order_partial"
+   }
+  },
+  {
+   "id": "espace.planetes.205",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le rover doit s’arrêter à une distance entre 4,3 km et 4,4 km de la base.",
+    "en": "The rover must stop between 4.3 km and 4.4 km from the base."
+   },
+   "prompt": {
+    "fr": "Quelle distance est entre 4,3 km et 4,4 km ?",
+    "en": "Which distance is between 4.3 km and 4.4 km?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "4,5 km",
+      "en": "4.5 km"
+     },
+     "misconception": "mis_order_reversed"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "4,04 km",
+      "en": "4.04 km"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "4,35 km",
+      "en": "4.35 km"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "4,25 km",
+      "en": "4.25 km"
+     },
+     "misconception": "mis_decimal_longer_bigger"
+    }
+   ],
+   "hint": {
+    "fr": "Coupe chaque dixième en dix centièmes.",
+    "en": "Cut each tenth into ten hundredths."
+   },
+   "explain": {
+    "fr": "4,3 = 4,30 et 4,4 = 4,40. Entre les deux, il y a 4,35.",
+    "en": "4.3 = 4.30 and 4.4 = 4.40. Between them there is 4.35."
+   },
+   "tags": [
+    "decimals",
+    "between"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "rover-track",
+      "object": "distance-sign",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.planetes.206",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "visual",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "La règle du laboratoire va de 5 à 6. Une flèche montre la position d’une météorite.",
+    "en": "The lab ruler goes from 5 to 6. An arrow shows where a meteorite sits."
+   },
+   "prompt": {
+    "fr": "Quel nombre décimal indique la flèche ?",
+    "en": "Which decimal number does the arrow show?"
+   },
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 5,
+     "max": 6,
+     "step": 0.1,
+     "labels": [
+      5,
+      5.5,
+      6
+     ],
+     "arrow": 5.7,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Il y a dix petits pas entre 5 et 6. Compte à partir de 5.",
+    "en": "There are ten small steps between 5 and 6. Count from 5."
+   },
+   "explain": {
+    "fr": "La flèche est 7 petits pas après 5. Chaque pas vaut 0,1. Donc 5,7.",
+    "en": "The arrow is 7 small steps after 5. Each step is 0.1. So 5.7."
+   },
+   "tags": [
+    "decimals",
+    "number-line"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "meteorite-ruler",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 5.7,
+    "calc": "5.7"
+   },
+   "common_errors": [
+    {
+     "value": 5.07,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Un pas vaut un dixième, pas un centième.",
+      "en": "One step is a tenth, not a hundredth."
+     }
+    },
+    {
+     "value": 5.3,
+     "misconception": "mis_read_scale",
+     "feedback": {
+      "fr": "Compte les pas à partir de 5, vers la droite.",
+      "en": "Count the steps from 5, to the right."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.planetes.207",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Le carnet de bord note une mesure avec des mots : six dixièmes et quatre centièmes.",
+    "en": "The logbook writes a measure in words: six tenths and four hundredths."
+   },
+   "prompt": {
+    "fr": "Écris cette mesure en nombre décimal.",
+    "en": "Write this measure as a decimal number."
+   },
+   "hint": {
+    "fr": "Les dixièmes sont juste après la virgule, puis les centièmes.",
+    "en": "Tenths come right after the decimal point, then hundredths."
+   },
+   "explain": {
+    "fr": "6 dixièmes font 0,6 et 4 centièmes font 0,04. Ensemble : 0,64.",
+    "en": "6 tenths make 0.6 and 4 hundredths make 0.04. Together: 0.64."
+   },
+   "tags": [
+    "decimals",
+    "place-value"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "logbook",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 0.64,
+    "calc": "0.6+0.04"
+   },
+   "common_errors": [
+    {
+     "value": 0.46,
+     "misconception": "mis_digit_swap",
+     "feedback": {
+      "fr": "Les dixièmes viennent avant les centièmes.",
+      "en": "Tenths come before hundredths."
+     }
+    },
+    {
+     "value": 6.4,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Les deux chiffres sont après la virgule.",
+      "en": "Both digits are after the decimal point."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.planetes.208",
+   "quest": "espace.planetes",
+   "skill": "ARI-SEN-C08",
+   "type": "match",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre mesures de longueur sont notées dans le laboratoire. Chaque mesure doit aller dans la bonne case de la règle.",
+    "en": "Four length measures are logged in the lab. Each measure must go in the right box of the ruler."
+   },
+   "prompt": {
+    "fr": "Relie chaque mesure à la case qui la contient.",
+    "en": "Match each measure to the box that holds it."
+   },
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "0,95 m",
+       "en": "0.95 m"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "1,08 m",
+       "en": "1.08 m"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "2,5 m",
+       "en": "2.5 m"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "3,05 m",
+       "en": "3.05 m"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r3",
+      "text": {
+       "fr": "entre 2 m et 3 m",
+       "en": "between 2 m and 3 m"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "entre 0 m et 1 m",
+       "en": "between 0 m and 1 m"
+      }
+     },
+     {
+      "id": "r4",
+      "text": {
+       "fr": "entre 3 m et 4 m",
+       "en": "between 3 m and 4 m"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "entre 1 m et 2 m",
+       "en": "between 1 m and 2 m"
+      }
+     }
+    ]
+   },
+   "hint": {
+    "fr": "Regarde la partie entière, avant la virgule, puis les dixièmes.",
+    "en": "Look at the whole part before the point, then the tenths."
+   },
+   "explain": {
+    "fr": "0,95 est avant 1. 1,08 est après 1. 2,5 est après 2. 3,05 est après 3.",
+    "en": "0.95 is before 1. 1.08 is after 1. 2.5 is after 2. 3.05 is after 3."
+   },
+   "tags": [
+    "decimals",
+    "match"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "ruler",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "espace.ravitaillement.201",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "visual",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Le réservoir de la navette est fait de 8 cases égales. Les cases pleines sont colorées.",
+    "en": "The shuttle tank is made of 8 equal cells. The full cells are coloured."
+   },
+   "prompt": {
+    "fr": "Quelle fraction du réservoir est pleine ?",
+    "en": "What fraction of the tank is full?"
+   },
+   "visual": {
+    "kind": "fraction",
+    "data": {
+     "parts": 8,
+     "filled": 6
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "6/8",
+      "en": "6/8"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "2/8",
+      "en": "2/8"
+     },
+     "misconception": "mis_partial_result"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "8/6",
+      "en": "8/6"
+     },
+     "misconception": "mis_fraction_denominator"
+    }
+   ],
+   "hint": {
+    "fr": "Le dénominateur dit combien de cases il y a en tout.",
+    "en": "The denominator says how many cells there are in all."
+   },
+   "explain": {
+    "fr": "6 cases sur 8 sont pleines. La fraction est donc 6/8.",
+    "en": "6 cells out of 8 are full. The fraction is 6/8."
+   },
+   "tags": [
+    "fractions",
+    "part-of-whole"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "fuel",
+      "object": "fuel-tank",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "espace.ravitaillement.202",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "L’équipage compte 12 astronautes. Le quart d’entre eux sont pilotes.",
+    "en": "The crew has 12 astronauts. One quarter of them are pilots."
+   },
+   "prompt": {
+    "fr": "Combien d’astronautes sont pilotes ?",
+    "en": "How many astronauts are pilots?"
+   },
+   "hint": {
+    "fr": "Partage les 12 astronautes en 4 groupes égaux.",
+    "en": "Share the 12 astronauts into 4 equal groups."
+   },
+   "explain": {
+    "fr": "12 divisé par 4 égale 3. Il y a 3 pilotes.",
+    "en": "12 divided by 4 equals 3. There are 3 pilots."
+   },
+   "tags": [
+    "fractions",
+    "fraction-of-group"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "crew-deck",
+      "object": "astronaut",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 3,
+    "calc": "12/4"
+   },
+   "common_errors": [
+    {
+     "value": 9,
+     "misconception": "mis_fraction_denominator",
+     "feedback": {
+      "fr": "Tu as pris une autre part du groupe, pas le quart.",
+      "en": "You took another part of the group, not the quarter."
+     }
+    },
+    {
+     "value": 48,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Prendre un quart, c’est partager, pas multiplier.",
+      "en": "Taking a quarter means sharing, not multiplying."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.ravitaillement.203",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Une cargaison contient 40 boîtes. Les 3/5 des boîtes sont des vivres.",
+    "en": "A cargo holds 40 boxes. Three fifths of the boxes are food."
+   },
+   "prompt": {
+    "fr": "Combien de boîtes de vivres y a-t-il ?",
+    "en": "How many boxes of food are there?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord 1/5 de 40.",
+    "en": "Find 1/5 of 40 first."
+   },
+   "explain": {
+    "fr": "1/5 de 40 égale 8. Les 3/5 font 3 fois 8, donc 24 boîtes.",
+    "en": "1/5 of 40 is 8. Three fifths make 3 times 8, so 24 boxes."
+   },
+   "tags": [
+    "fractions",
+    "fraction-of-group"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "cargo-bay",
+      "object": "supply-box",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 24,
+    "calc": "40/5*3"
+   },
+   "common_errors": [
+    {
+     "value": 8,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé un cinquième. Il en faut trois.",
+      "en": "You found one fifth. You need three."
+     }
+    },
+    {
+     "value": 120,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as multiplié 40 par 3. Il faut d’abord partager.",
+      "en": "You multiplied 40 by 3. Share first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.ravitaillement.204",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Yann vérifie un pourcentage sur l’écran de la soute. La soute contient 40 kg de sable lunaire.",
+    "en": "Yann checks a percentage on the cargo screen. The bay holds 40 kg of moon sand."
+   },
+   "prompt": {
+    "fr": "Yann dit que 25 % de 40 kg, c’est 20 kg. A-t-il raison ?",
+    "en": "Yann says 25% of 40 kg is 20 kg. Is he right?"
+   },
+   "math_text": "25 % de 40 = 20",
+   "hint": {
+    "fr": "25 % est un quart. Essaie de partager en 4.",
+    "en": "25% is a quarter. Try sharing into 4."
+   },
+   "explain": {
+    "fr": "25 % égale 1/4. Un quart de 40 est 10. Yann se trompe : c’est 10 kg.",
+    "en": "25% equals 1/4. A quarter of 40 is 10. Yann is wrong: it is 10 kg."
+   },
+   "tags": [
+    "true-false",
+    "percent"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "cargo-bay",
+      "object": "sand-bag",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_fraction_denominator"
+   }
+  },
+  {
+   "id": "espace.ravitaillement.205",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "match",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le tableau de contrôle affiche des fractions de 24 capsules. Chaque fraction a son résultat caché.",
+    "en": "The control panel shows fractions of 24 capsules. Each fraction has a hidden result."
+   },
+   "prompt": {
+    "fr": "Relie chaque fraction de 24 capsules à son nombre de capsules.",
+    "en": "Match each fraction of 24 capsules to its number of capsules."
+   },
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "1/2 de 24",
+       "en": "1/2 of 24"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "1/4 de 24",
+       "en": "1/4 of 24"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "1/3 de 24",
+       "en": "1/3 of 24"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "3/4 de 24",
+       "en": "3/4 of 24"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r3",
+      "text": {
+       "fr": "8 capsules",
+       "en": "8 capsules"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "12 capsules",
+       "en": "12 capsules"
+      }
+     },
+     {
+      "id": "r4",
+      "text": {
+       "fr": "18 capsules",
+       "en": "18 capsules"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "6 capsules",
+       "en": "6 capsules"
+      }
+     }
+    ]
+   },
+   "hint": {
+    "fr": "Divise 24 par le dénominateur, puis multiplie par le numérateur.",
+    "en": "Divide 24 by the denominator, then multiply by the numerator."
+   },
+   "explain": {
+    "fr": "1/2 de 24 = 12, 1/4 = 6, 1/3 = 8 et 3/4 = 18.",
+    "en": "1/2 of 24 = 12, 1/4 = 6, 1/3 = 8 and 3/4 = 18."
+   },
+   "tags": [
+    "fractions",
+    "match"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "control-room",
+      "object": "capsule",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "espace.ravitaillement.206",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "La station a 60 panneaux solaires. Le tiers des panneaux est en panne. Puis l’équipe en répare 5.",
+    "en": "The station has 60 solar panels. One third of the panels are broken. Then the crew repairs 5 of them."
+   },
+   "prompt": {
+    "fr": "Combien de panneaux fonctionnent maintenant ?",
+    "en": "How many panels work now?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord le nombre de panneaux en panne.",
+    "en": "Find the number of broken panels first."
+   },
+   "explain": {
+    "fr": "Le tiers de 60 est 20. Il reste 60 - 20 = 40 panneaux. Après 5 réparations : 45.",
+    "en": "A third of 60 is 20. That leaves 60 - 20 = 40 panels. After 5 repairs: 45."
+   },
+   "tags": [
+    "fractions",
+    "word-problem",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "solar-panel",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 45,
+    "calc": "60-60/3+5"
+   },
+   "common_errors": [
+    {
+     "value": 40,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a une deuxième étape : les réparations.",
+      "en": "There is a second step: the repairs."
+     }
+    },
+    {
+     "value": 25,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Les panneaux réparés fonctionnent : on les ajoute.",
+      "en": "Repaired panels work again: add them."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.ravitaillement.207",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Dans un hangar, il y a 36 capsules. Le tiers est rouge et le quart est bleu. Les autres sont blanches.",
+    "en": "In a hangar there are 36 capsules. A third are red and a quarter are blue. The rest are white."
+   },
+   "prompt": {
+    "fr": "Combien de capsules sont blanches ?",
+    "en": "How many capsules are white?"
+   },
+   "hint": {
+    "fr": "Trouve les rouges, puis les bleues, puis enlève les deux du total.",
+    "en": "Find the red ones, then the blue ones, then take both from the total."
+   },
+   "explain": {
+    "fr": "Le tiers de 36 est 12 et le quart est 9. Rouges et bleues : 21. Il reste 36 - 21 = 15 capsules blanches.",
+    "en": "A third of 36 is 12 and a quarter is 9. Red and blue: 21. That leaves 36 - 21 = 15 white capsules."
+   },
+   "tags": [
+    "fractions",
+    "word-problem",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "hangar",
+      "object": "capsule",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 15,
+    "calc": "36-36/3-36/4"
+   },
+   "common_errors": [
+    {
+     "value": 24,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as enlevé les rouges seulement. Il y a aussi les bleues.",
+      "en": "You took away the red ones only. There are blue ones too."
+     }
+    },
+    {
+     "value": 21,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé les rouges et les bleues. On cherche les blanches.",
+      "en": "You found the red and blue ones. We want the white ones."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.ravitaillement.208",
+   "quest": "espace.ravitaillement",
+   "skill": "ARI-SEN-B03",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un réservoir est rempli aux 3/5 de sa capacité.",
+    "en": "A tank is filled to 3/5 of its capacity."
+   },
+   "prompt": {
+    "fr": "Quel pourcentage du réservoir est rempli ?",
+    "en": "What percent of the tank is filled?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "35 %",
+      "en": "35%"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "60 %",
+      "en": "60%"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "30 %",
+      "en": "30%"
+     },
+     "misconception": "mis_partial_result"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "53 %",
+      "en": "53%"
+     },
+     "misconception": "mis_fraction_denominator"
+    }
+   ],
+   "hint": {
+    "fr": "1/5 est 20 %. Combien de cinquièmes sont pleins ?",
+    "en": "1/5 is 20%. How many fifths are full?"
+   },
+   "explain": {
+    "fr": "1/5 égale 20 %. Trois cinquièmes font 3 × 20 % = 60 %.",
+    "en": "1/5 equals 20%. Three fifths make 3 × 20% = 60%."
+   },
+   "tags": [
+    "fractions",
+    "percent"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "fuel",
+      "object": "fuel-tank",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.sondes.201",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Une sonde descend de 2,4 km vers un cratère. Puis elle descend encore de 1,8 km.",
+    "en": "A probe dives 2.4 km toward a crater. Then it dives another 1.8 km."
+   },
+   "prompt": {
+    "fr": "Quelle distance totale a-t-elle descendue, en km ?",
+    "en": "What total distance did it dive, in km?"
+   },
+   "hint": {
+    "fr": "Additionne les dixièmes d’abord : 4 dixièmes et 8 dixièmes.",
+    "en": "Add the tenths first: 4 tenths and 8 tenths."
+   },
+   "explain": {
+    "fr": "4 dixièmes + 8 dixièmes = 12 dixièmes, soit 1 km et 2 dixièmes. Le total est 4,2 km.",
+    "en": "4 tenths + 8 tenths = 12 tenths, which is 1 km and 2 tenths. The total is 4.2 km."
+   },
+   "tags": [
+    "decimals",
+    "addition"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "probe-dive",
+      "object": "probe",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 4.2,
+    "calc": "2.4+1.8"
+   },
+   "common_errors": [
+    {
+     "value": 3.12,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Les dixièmes dépassent 10 : il faut une retenue.",
+      "en": "The tenths pass 10: you need to carry."
+     }
+    },
+    {
+     "value": 0.6,
+     "misconception": "mis_add_instead_of_subtract",
+     "feedback": {
+      "fr": "Les deux descentes s’ajoutent.",
+      "en": "The two dives add up."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.202",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le réservoir de la sonde contient 10 L d’eau. Les instruments en utilisent 3,75 L.",
+    "en": "The probe tank holds 10 L of water. The instruments use 3.75 L."
+   },
+   "prompt": {
+    "fr": "Combien de litres d’eau reste-t-il ?",
+    "en": "How many litres of water are left?"
+   },
+   "hint": {
+    "fr": "Écris 10 comme 10,00 avant de soustraire.",
+    "en": "Write 10 as 10.00 before subtracting."
+   },
+   "explain": {
+    "fr": "10,00 - 3,75 = 6,25. Il reste 6,25 L.",
+    "en": "10.00 - 3.75 = 6.25. There are 6.25 L left."
+   },
+   "tags": [
+    "decimals",
+    "subtraction"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "probe-lab",
+      "object": "water-tank",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 6.25,
+    "calc": "10-3.75"
+   },
+   "common_errors": [
+    {
+     "value": 7.35,
+     "misconception": "mis_forgot_borrow",
+     "feedback": {
+      "fr": "Il faut emprunter quand le chiffre du haut est plus petit.",
+      "en": "You must borrow when the top digit is smaller."
+     }
+    },
+    {
+     "value": 13.75,
+     "misconception": "mis_subtract_instead_of_add",
+     "feedback": {
+      "fr": "Les instruments utilisent de l’eau : on retire.",
+      "en": "The instruments use water: take it away."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.203",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "visual",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le diagramme montre trois étapes du trajet d’un rover en kilomètres.",
+    "en": "The chart shows three stages of a rover trip in kilometres."
+   },
+   "prompt": {
+    "fr": "Quelle est la longueur totale du trajet, en km ?",
+    "en": "What is the total length of the trip, in km?"
+   },
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Étapes (km)",
+      "en": "Stages (km)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "étape 1",
+        "en": "stage 1"
+       },
+       "value": 1.5
+      },
+      {
+       "label": {
+        "fr": "étape 2",
+        "en": "stage 2"
+       },
+       "value": 2.25
+      },
+      {
+       "label": {
+        "fr": "étape 3",
+        "en": "stage 3"
+       },
+       "value": 0.75
+      }
+     ],
+     "max": 3,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Lis les trois barres, puis additionne les décimaux.",
+    "en": "Read the three bars, then add the decimals."
+   },
+   "explain": {
+    "fr": "1,5 + 2,25 + 0,75 = 4,5. Le trajet fait 4,5 km.",
+    "en": "1.5 + 2.25 + 0.75 = 4.5. The trip is 4.5 km long."
+   },
+   "tags": [
+    "decimals",
+    "bar-chart",
+    "addition"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "rover-track",
+      "object": "rover",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 4.5,
+    "calc": "1.5+2.25+0.75"
+   },
+   "common_errors": [
+    {
+     "value": 3.75,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a trois barres à lire. Pas deux.",
+      "en": "There are three bars to read. Not two."
+     }
+    },
+    {
+     "value": 3.5,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Aligne les virgules avant d’additionner.",
+      "en": "Line up the decimal points before adding."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.204",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "estimate",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Trois échantillons sont pesés : 4,9 kg, 3,1 kg et 1,95 kg.",
+    "en": "Three samples are weighed: 4.9 kg, 3.1 kg and 1.95 kg."
+   },
+   "prompt": {
+    "fr": "Environ combien de kilogrammes pèsent-ils en tout ?",
+    "en": "About how many kilograms do they weigh in all?"
+   },
+   "hint": {
+    "fr": "Arrondis chaque nombre à l’unité la plus proche.",
+    "en": "Round each number to the nearest whole number."
+   },
+   "explain": {
+    "fr": "4,9 est proche de 5, 3,1 de 3 et 1,95 de 2. Le total est environ 10 kg.",
+    "en": "4.9 is close to 5, 3.1 to 3 and 1.95 to 2. The total is about 10 kg."
+   },
+   "tags": [
+    "decimals",
+    "estimation"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "sample-scale",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "range",
+    "min": 9.5,
+    "max": 10.5,
+    "exact_for_check": 9.95,
+    "calc": "4.9+3.1+1.95"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_subtract_instead_of_add",
+     "feedback": {
+      "fr": "On réunit les trois échantillons : on additionne.",
+      "en": "We put the three samples together: add."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.205",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "La mission doit couvrir 30 km. Le rover a roulé 12,5 km lundi et 9,25 km mardi.",
+    "en": "The mission must cover 30 km. The rover drove 12.5 km on Monday and 9.25 km on Tuesday."
+   },
+   "prompt": {
+    "fr": "Combien de km reste-t-il à parcourir ?",
+    "en": "How many km are left to drive?"
+   },
+   "hint": {
+    "fr": "Additionne les deux jours, puis enlève du total de 30.",
+    "en": "Add the two days, then take them from the 30 total."
+   },
+   "explain": {
+    "fr": "12,5 + 9,25 = 21,75. Puis 30 - 21,75 = 8,25. Il reste 8,25 km.",
+    "en": "12.5 + 9.25 = 21.75. Then 30 - 21.75 = 8.25. There are 8.25 km left."
+   },
+   "tags": [
+    "decimals",
+    "word-problem",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "rover-track",
+      "object": "rover",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 8.25,
+    "calc": "30-12.5-9.25"
+   },
+   "common_errors": [
+    {
+     "value": 21.75,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé ce qui est fait. Cherche ce qui reste.",
+      "en": "You found what is done. Find what is left."
+     }
+    },
+    {
+     "value": 51.75,
+     "misconception": "mis_add_instead_of_subtract",
+     "feedback": {
+      "fr": "Il reste de la route à faire : on enlève.",
+      "en": "There is road left to drive: take away."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.206",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Mia soustrait deux mesures de température d’un capteur : 15,3 et 7,8.",
+    "en": "Mia subtracts two sensor temperature readings: 15.3 and 7.8."
+   },
+   "prompt": {
+    "fr": "Mia trouve 8,5 pour 15,3 - 7,8. A-t-elle raison ?",
+    "en": "Mia gets 8.5 for 15.3 - 7.8. Is she right?"
+   },
+   "math_text": "15,3 - 7,8 = 8,5",
+   "hint": {
+    "fr": "Vérifie en additionnant 7,8 et son résultat.",
+    "en": "Check by adding 7.8 and her result."
+   },
+   "explain": {
+    "fr": "7,8 + 8,5 = 16,3, pas 15,3. Le bon résultat est 7,5. Mia se trompe.",
+    "en": "7.8 + 8.5 = 16.3, not 15.3. The right result is 7.5. Mia is wrong."
+   },
+   "tags": [
+    "true-false",
+    "decimals",
+    "subtraction"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "probe-lab",
+      "object": "sensor",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_forgot_borrow"
+   }
+  },
+  {
+   "id": "espace.sondes.207",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le réservoir du rover contient 6,4 L. Il en utilise 2,75 L, puis un camion lui en apporte 1,5 L.",
+    "en": "The rover tank holds 6.4 L. It uses 2.75 L, then a truck brings it 1.5 L."
+   },
+   "prompt": {
+    "fr": "Combien de litres contient le réservoir à la fin ?",
+    "en": "How many litres does the tank hold at the end?"
+   },
+   "hint": {
+    "fr": "Soustrais d’abord ce qui est utilisé, puis ajoute ce qui arrive.",
+    "en": "Subtract what is used first, then add what arrives."
+   },
+   "explain": {
+    "fr": "6,4 - 2,75 = 3,65. Puis 3,65 + 1,5 = 5,15. Le réservoir contient 5,15 L.",
+    "en": "6.4 - 2.75 = 3.65. Then 3.65 + 1.5 = 5.15. The tank holds 5.15 L."
+   },
+   "tags": [
+    "decimals",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "rover-track",
+      "object": "fuel-tank",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 5.15,
+    "calc": "6.4-2.75+1.5"
+   },
+   "common_errors": [
+    {
+     "value": 3.65,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a une deuxième étape : le camion apporte du carburant.",
+      "en": "There is a second step: the truck brings fuel."
+     }
+    },
+    {
+     "value": 10.65,
+     "misconception": "mis_add_instead_of_subtract",
+     "feedback": {
+      "fr": "Le rover utilise 2,75 L : on les enlève.",
+      "en": "The rover uses 2.75 L: take them away."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.sondes.208",
+   "quest": "espace.sondes",
+   "skill": "ARI-OPE-C02a",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Deux pièces de métal doivent peser exactement 10 kg ensemble pour équilibrer la nacelle.",
+    "en": "Two metal pieces must weigh exactly 10 kg together to balance the pod."
+   },
+   "prompt": {
+    "fr": "Quelle paire de masses donne exactement 10 kg ?",
+    "en": "Which pair of masses gives exactly 10 kg?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "3,75 kg + 6,35 kg",
+      "en": "3.75 kg + 6.35 kg"
+     },
+     "misconception": "mis_forgot_carry"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "2,9 kg + 7,01 kg",
+      "en": "2.9 kg + 7.01 kg"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "4,25 kg + 5,75 kg",
+      "en": "4.25 kg + 5.75 kg"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "6,5 kg + 3,05 kg",
+      "en": "6.5 kg + 3.05 kg"
+     },
+     "misconception": "mis_place_value"
+    }
+   ],
+   "hint": {
+    "fr": "Additionne chaque paire en alignant les virgules.",
+    "en": "Add each pair, lining up the decimal points."
+   },
+   "explain": {
+    "fr": "4,25 + 5,75 = 10,00. Les autres paires donnent 10,10, 9,91 ou 9,55.",
+    "en": "4.25 + 5.75 = 10.00. The other pairs give 10.10, 9.91 or 9.55."
+   },
+   "tags": [
+    "decimals",
+    "addition",
+    "check"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "lab",
+      "object": "metal-piece",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.champsolaire.201",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un panneau solaire de la station est un rectangle de 6,5 m sur 4 m.",
+    "en": "A station solar panel is a rectangle 6.5 m by 4 m."
+   },
+   "prompt": {
+    "fr": "Quelle est l’aire du panneau, en m² ?",
+    "en": "What is the area of the panel, in m²?"
+   },
+   "hint": {
+    "fr": "L’aire d’un rectangle, c’est longueur fois largeur.",
+    "en": "The area of a rectangle is length times width."
+   },
+   "explain": {
+    "fr": "6,5 × 4 = 26. L’aire est de 26 m².",
+    "en": "6.5 × 4 = 26. The area is 26 m²."
+   },
+   "tags": [
+    "area",
+    "rectangle"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "solar-panel",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 26,
+    "calc": "6.5*4"
+   },
+   "common_errors": [
+    {
+     "value": 21,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Tu as additionné le tour. L’aire couvre toute la surface.",
+      "en": "You added the edge. Area covers the whole surface."
+     }
+    },
+    {
+     "value": 10.5,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Additionner 6,5 et 4 ne donne pas l’aire.",
+      "en": "Adding 6.5 and 4 does not give the area."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.champsolaire.202",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un champ solaire a la forme d’un L. Il est fait d’un rectangle de 8 m sur 5 m, avec un carré de 3 m de côté collé contre lui.",
+    "en": "A solar field is shaped like an L. It is made of a rectangle 8 m by 5 m, with a square of side 3 m stuck to it."
+   },
+   "prompt": {
+    "fr": "Quelle est l’aire totale du champ, en m² ?",
+    "en": "What is the total area of the field, in m²?"
+   },
+   "hint": {
+    "fr": "Calcule l’aire de chaque morceau, puis additionne.",
+    "en": "Find the area of each piece, then add."
+   },
+   "explain": {
+    "fr": "Le rectangle fait 8 × 5 = 40. Le carré fait 3 × 3 = 9. Total : 49 m².",
+    "en": "The rectangle is 8 × 5 = 40. The square is 3 × 3 = 9. Total: 49 m²."
+   },
+   "tags": [
+    "area",
+    "composite-shape"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "l-shaped-field",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 49,
+    "calc": "8*5+3*3"
+   },
+   "common_errors": [
+    {
+     "value": 40,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a un deuxième morceau : le carré.",
+      "en": "There is a second piece: the square."
+     }
+    },
+    {
+     "value": 46,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Le carré a une aire de 3 × 3, pas 3 + 3.",
+      "en": "The square has area 3 × 3, not 3 + 3."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.champsolaire.203",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Une caisse de matériel a 5 m de long, 4 m de large et 3 m de haut.",
+    "en": "A supply crate is 5 m long, 4 m wide and 3 m high."
+   },
+   "prompt": {
+    "fr": "Quel est le volume de la caisse ?",
+    "en": "What is the volume of the crate?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "12 m³",
+      "en": "12 m³"
+     },
+     "misconception": "mis_add_instead_of_multiply"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "60 m³",
+      "en": "60 m³"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "20 m³",
+      "en": "20 m³"
+     },
+     "misconception": "mis_partial_result"
+    }
+   ],
+   "hint": {
+    "fr": "Le volume, c’est longueur × largeur × hauteur.",
+    "en": "Volume is length × width × height."
+   },
+   "explain": {
+    "fr": "5 × 4 × 3 = 60. Le volume est de 60 m³.",
+    "en": "5 × 4 × 3 = 60. The volume is 60 m³."
+   },
+   "tags": [
+    "volume",
+    "box"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "cargo-bay",
+      "object": "crate",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.champsolaire.204",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un panneau est un rectangle de 2 m sur 1,5 m. La station en installe 12 pareils.",
+    "en": "A panel is a rectangle 2 m by 1.5 m. The station installs 12 identical ones."
+   },
+   "prompt": {
+    "fr": "Quelle aire couvrent les 12 panneaux, en m² ?",
+    "en": "What area do the 12 panels cover, in m²?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord l’aire d’un seul panneau.",
+    "en": "Find the area of a single panel first."
+   },
+   "explain": {
+    "fr": "Un panneau : 2 × 1,5 = 3 m². Douze panneaux : 12 × 3 = 36 m².",
+    "en": "One panel: 2 × 1.5 = 3 m². Twelve panels: 12 × 3 = 36 m²."
+   },
+   "tags": [
+    "area",
+    "decimals",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "solar-panel",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 36,
+    "calc": "2*1.5*12"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé un seul panneau. Il y en a douze.",
+      "en": "You found one panel. There are twelve."
+     }
+    },
+    {
+     "value": 84,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Tu as calculé le tour (7 m) de chaque panneau.",
+      "en": "You worked out the edge (7 m) of each panel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.champsolaire.205",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "match",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le plan de la base montre quatre zones. Chaque zone a ses mesures et une aire à retrouver.",
+    "en": "The base plan shows four zones. Each zone has its measures and an area to find."
+   },
+   "prompt": {
+    "fr": "Relie chaque zone à son aire.",
+    "en": "Match each zone to its area."
+   },
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "rectangle 2,5 m sur 4 m",
+       "en": "rectangle 2.5 m by 4 m"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "carré de 1,5 m de côté",
+       "en": "square with side 1.5 m"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "rectangle 0,5 m sur 6 m",
+       "en": "rectangle 0.5 m by 6 m"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "rectangle 3,2 m sur 2,5 m",
+       "en": "rectangle 3.2 m by 2.5 m"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r4",
+      "text": {
+       "fr": "8 m²",
+       "en": "8 m²"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "2,25 m²",
+       "en": "2.25 m²"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "10 m²",
+       "en": "10 m²"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "3 m²",
+       "en": "3 m²"
+      }
+     }
+    ]
+   },
+   "hint": {
+    "fr": "Multiplie les deux mesures, même si elles sont décimales.",
+    "en": "Multiply the two measures, even when they are decimals."
+   },
+   "explain": {
+    "fr": "2,5 × 4 = 10, 1,5 × 1,5 = 2,25, 0,5 × 6 = 3 et 3,2 × 2,5 = 8.",
+    "en": "2.5 × 4 = 10, 1.5 × 1.5 = 2.25, 0.5 × 6 = 3 and 3.2 × 2.5 = 8."
+   },
+   "tags": [
+    "area",
+    "decimals",
+    "match"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "base-plan",
+      "object": "zone-map",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "espace.champsolaire.206",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un terrain rectangulaire mesure 30 m sur 20 m. Les panneaux recouvrent les 3/4 de sa surface.",
+    "en": "A rectangular lot measures 30 m by 20 m. Panels cover 3/4 of its surface."
+   },
+   "prompt": {
+    "fr": "Combien de m² restent libres ?",
+    "en": "How many m² stay free?"
+   },
+   "hint": {
+    "fr": "Trouve l’aire du terrain, puis la part qui reste.",
+    "en": "Find the area of the lot, then the part that is left."
+   },
+   "explain": {
+    "fr": "Aire : 30 × 20 = 600 m². Il reste 1/4 libre : 600 ÷ 4 = 150 m².",
+    "en": "Area: 30 × 20 = 600 m². 1/4 stays free: 600 ÷ 4 = 150 m²."
+   },
+   "tags": [
+    "area",
+    "fractions",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "solar-field",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 150,
+    "calc": "30*20/4"
+   },
+   "common_errors": [
+    {
+     "value": 450,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé la surface couverte. On cherche ce qui reste libre.",
+      "en": "You found the covered part. We want the free part."
+     }
+    },
+    {
+     "value": 50,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Il faut l’aire (30 × 20), pas le tour.",
+      "en": "You need the area (30 × 20), not the edge."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.champsolaire.207",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un cube de rangement de la station a 3 m d’arête.",
+    "en": "A station storage cube has an edge of 3 m."
+   },
+   "prompt": {
+    "fr": "Quel est le volume du cube, en m³ ?",
+    "en": "What is the volume of the cube, in m³?"
+   },
+   "hint": {
+    "fr": "Le volume d’un cube, c’est arête × arête × arête.",
+    "en": "The volume of a cube is edge × edge × edge."
+   },
+   "explain": {
+    "fr": "3 × 3 × 3 = 27. Le volume est de 27 m³.",
+    "en": "3 × 3 × 3 = 27. The volume is 27 m³."
+   },
+   "tags": [
+    "volume",
+    "cube"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "cargo-bay",
+      "object": "storage-cube",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 27,
+    "calc": "3*3*3"
+   },
+   "common_errors": [
+    {
+     "value": 9,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé l’aire d’une face. Il faut la hauteur aussi.",
+      "en": "You found the area of one face. You need the height too."
+     }
+    },
+    {
+     "value": 12,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Tu as calculé le tour d’une face.",
+      "en": "You worked out the edge of one face."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.champsolaire.208",
+   "quest": "espace.champsolaire",
+   "skill": "MES-B01b",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le sol d’une salle de 12 m sur 8 m est recouvert de dalles carrées de 2 m de côté.",
+    "en": "The floor of a 12 m by 8 m room is covered with square tiles of side 2 m."
+   },
+   "prompt": {
+    "fr": "Combien de dalles faut-il ?",
+    "en": "How many tiles are needed?"
+   },
+   "hint": {
+    "fr": "Compare l’aire de la salle à l’aire d’une dalle.",
+    "en": "Compare the area of the room to the area of one tile."
+   },
+   "explain": {
+    "fr": "Salle : 12 × 8 = 96 m². Une dalle : 2 × 2 = 4 m². Alors 96 ÷ 4 = 24 dalles.",
+    "en": "Room: 12 × 8 = 96 m². One tile: 2 × 2 = 4 m². So 96 ÷ 4 = 24 tiles."
+   },
+   "tags": [
+    "area",
+    "division",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "station-deck",
+      "object": "floor-tile",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 24,
+    "calc": "12*8/(2*2)"
+   },
+   "common_errors": [
+    {
+     "value": 96,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé l’aire de la salle. Il faut la diviser par celle d’une dalle.",
+      "en": "You found the area of the room. Divide it by the area of one tile."
+     }
+    },
+    {
+     "value": 48,
+     "misconception": "mis_perimeter_area",
+     "feedback": {
+      "fr": "Tu as divisé par 2. Une dalle couvre 2 × 2.",
+      "en": "You divided by 2. A tile covers 2 × 2."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.galaxie.201",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le thermomètre de la station est une droite numérique. La flèche rouge montre la température du hangar.",
+    "en": "The station thermometer is a number line. The red arrow shows the hangar temperature."
+   },
+   "prompt": {
+    "fr": "Quel nombre indique la flèche ?",
+    "en": "Which number does the arrow show?"
+   },
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": -50,
+     "max": 0,
+     "step": 10,
+     "labels": [
+      -50,
+      -30,
+      -10
+     ],
+     "arrow": -35,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Le zéro est à droite. Chaque grand pas vaut 10 : coupe un pas en deux.",
+    "en": "Zero is on the right. Each big step is 10: cut one step in two."
+   },
+   "explain": {
+    "fr": "La flèche est 3 pas et demi à gauche de 0. Elle montre -35.",
+    "en": "The arrow is 3 and a half steps left of 0. It shows -35."
+   },
+   "tags": [
+    "integers",
+    "number-line"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "hangar",
+      "object": "thermometer",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": -35,
+    "calc": "0-35"
+   },
+   "common_errors": [
+    {
+     "value": 35,
+     "misconception": "mis_direction",
+     "feedback": {
+      "fr": "La flèche est à gauche du zéro : le nombre est négatif.",
+      "en": "The arrow is left of zero: the number is negative."
+     }
+    },
+    {
+     "value": -30,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "La flèche est entre deux traits, pas sur l’un d’eux.",
+      "en": "The arrow is between two marks, not on one."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.galaxie.202",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre températures sont notées à la surface de la Lune.",
+    "en": "Four temperatures are logged on the Moon surface."
+   },
+   "prompt": {
+    "fr": "Quelle température est la plus froide ?",
+    "en": "Which temperature is the coldest?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "-12 °C",
+      "en": "-12 °C"
+     },
+     "misconception": "mis_order_reversed"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "1 °C",
+      "en": "1 °C"
+     },
+     "misconception": "mis_order"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "-21 °C",
+      "en": "-21 °C"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "-2 °C",
+      "en": "-2 °C"
+     },
+     "misconception": "mis_order_reversed"
+    }
+   ],
+   "hint": {
+    "fr": "Sur la droite, le plus froid est le plus à gauche.",
+    "en": "On the line, the coldest is the furthest left."
+   },
+   "explain": {
+    "fr": "-21 est à gauche de -12, de -2 et de 1. C’est la température la plus froide.",
+    "en": "-21 is left of -12, -2 and 1. It is the coldest temperature."
+   },
+   "tags": [
+    "integers",
+    "compare"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "moon-surface",
+      "object": "thermometer",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.galaxie.203",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Un écran de la base donne la distance entre Mars et le Soleil : 228 000 000 km.",
+    "en": "A base screen gives the distance between Mars and the Sun: 228 000 000 km."
+   },
+   "prompt": {
+    "fr": "Sami dit que ce nombre se lit « 228 millions ». A-t-il raison ?",
+    "en": "Sami says this number reads “228 million”. Is he right?"
+   },
+   "math_text": "228 000 000 = 228 millions",
+   "hint": {
+    "fr": "Compte les groupes de trois chiffres à partir de la droite.",
+    "en": "Count the groups of three digits from the right."
+   },
+   "explain": {
+    "fr": "Les trois derniers zéros sont les unités, puis les trois zéros des milliers, puis 228 millions. Sami a raison.",
+    "en": "The last three zeros are the ones, then the three zeros of the thousands, then 228 million. Sami is right."
+   },
+   "tags": [
+    "true-false",
+    "big-numbers"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "control-room",
+      "object": "distance-screen",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": true,
+    "misconception": "mis_place_value"
+   }
+  },
+  {
+   "id": "espace.galaxie.204",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "order",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre capteurs notent la température de l’espace autour de la station.",
+    "en": "Four sensors log the temperature of space around the station."
+   },
+   "prompt": {
+    "fr": "Range les températures de la plus froide à la plus chaude.",
+    "en": "Put the temperatures in order from the coldest to the warmest."
+   },
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "0 °C",
+      "en": "0 °C"
+     },
+     "key": "0"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "-15 °C",
+      "en": "-15 °C"
+     },
+     "key": "-15"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "12 °C",
+      "en": "12 °C"
+     },
+     "key": "12"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "-40 °C",
+      "en": "-40 °C"
+     },
+     "key": "-40"
+    }
+   ],
+   "hint": {
+    "fr": "Les nombres négatifs sont plus petits que zéro.",
+    "en": "Negative numbers are smaller than zero."
+   },
+   "explain": {
+    "fr": "-40 < -15 < 0 < 12. Le plus froid est -40.",
+    "en": "-40 < -15 < 0 < 12. The coldest is -40."
+   },
+   "tags": [
+    "integers",
+    "order"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "station-deck",
+      "object": "sensor",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i4",
+     "i2",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order_reversed"
+   }
+  },
+  {
+   "id": "espace.galaxie.205",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La droite de la carte galactique va de 2 000 000 à 3 000 000 années-lumière. La flèche montre une étoile.",
+    "en": "The galaxy map line goes from 2 000 000 to 3 000 000 light-years. The arrow shows a star."
+   },
+   "prompt": {
+    "fr": "Quel nombre indique la flèche ?",
+    "en": "Which number does the arrow show?"
+   },
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 2000000,
+     "max": 3000000,
+     "step": 100000,
+     "labels": [
+      2000000,
+      2500000,
+      3000000
+     ],
+     "arrow": 2750000,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Il y a dix grands pas de 100 000. Compte, puis coupe un pas en deux.",
+    "en": "There are ten big steps of 100 000. Count, then cut one step in two."
+   },
+   "explain": {
+    "fr": "La flèche est à 7 pas et demi après 2 000 000 : 2 000 000 + 750 000 = 2 750 000.",
+    "en": "The arrow is at 7 and a half steps after 2 000 000: 2 000 000 + 750 000 = 2 750 000."
+   },
+   "tags": [
+    "big-numbers",
+    "number-line"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "star-map",
+      "object": "star",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 2750000,
+    "calc": "2000000+750000"
+   },
+   "common_errors": [
+    {
+     "value": 2075000,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Un grand pas vaut 100 000, pas 10 000.",
+      "en": "A big step is 100 000, not 10 000."
+     }
+    },
+    {
+     "value": 2700000,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "La flèche est entre deux traits, pas sur l’un d’eux.",
+      "en": "The arrow is between two marks, not on one."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.galaxie.206",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Pendant la nuit lunaire, la température est -18 °C. Au lever du Soleil, elle monte de 35 degrés. Puis un nuage fait baisser de 12 degrés.",
+    "en": "During the lunar night the temperature is -18 °C. At sunrise it rises by 35 degrees. Then a cloud drops it by 12 degrees."
+   },
+   "prompt": {
+    "fr": "Quelle température indique alors le thermomètre, en °C ?",
+    "en": "What temperature does the thermometer show then, in °C?"
+   },
+   "hint": {
+    "fr": "Avance sur la droite pour monter, recule pour baisser.",
+    "en": "Move right on the line to go up, left to go down."
+   },
+   "explain": {
+    "fr": "-18 + 35 = 17. Puis 17 - 12 = 5. Le thermomètre indique 5 °C.",
+    "en": "-18 + 35 = 17. Then 17 - 12 = 5. The thermometer shows 5 °C."
+   },
+   "tags": [
+    "integers",
+    "word-problem",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "moon-surface",
+      "object": "thermometer",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 5,
+    "calc": "-18+35-12"
+   },
+   "common_errors": [
+    {
+     "value": 17,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a une deuxième étape : le nuage.",
+      "en": "There is a second step: the cloud."
+     }
+    },
+    {
+     "value": -41,
+     "misconception": "mis_direction",
+     "feedback": {
+      "fr": "Monter de 35 t’amène à droite, vers les nombres plus grands.",
+      "en": "Going up 35 takes you right, to bigger numbers."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.galaxie.207",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le hangar est à 8 m au-dessus du niveau de référence. Le tunnel est 20 m plus bas que le hangar.",
+    "en": "The hangar is 8 m above the reference level. The tunnel is 20 m lower than the hangar."
+   },
+   "prompt": {
+    "fr": "À quelle altitude est le tunnel, en m ?",
+    "en": "At what altitude is the tunnel, in m?"
+   },
+   "hint": {
+    "fr": "Descendre, c’est reculer sur la droite numérique.",
+    "en": "Going down means moving back on the number line."
+   },
+   "explain": {
+    "fr": "8 - 20 = -12. Le tunnel est à -12 m, sous le niveau de référence.",
+    "en": "8 - 20 = -12. The tunnel is at -12 m, below the reference level."
+   },
+   "tags": [
+    "integers",
+    "subtraction"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "hangar",
+      "object": "lift",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": -12,
+    "calc": "8-20"
+   },
+   "common_errors": [
+    {
+     "value": 12,
+     "misconception": "mis_direction",
+     "feedback": {
+      "fr": "Le tunnel est plus bas que le niveau 0 : le nombre est négatif.",
+      "en": "The tunnel is below level 0: the number is negative."
+     }
+    },
+    {
+     "value": 28,
+     "misconception": "mis_add_instead_of_subtract",
+     "feedback": {
+      "fr": "Le tunnel est plus bas : on soustrait.",
+      "en": "The tunnel is lower: subtract."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.galaxie.208",
+   "quest": "espace.galaxie",
+   "skill": "ARI-SEN-A10",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un écran de la station affiche la distance à une étoile : 36 450 000 km.",
+    "en": "A station screen shows the distance to a star: 36 450 000 km."
+   },
+   "prompt": {
+    "fr": "Quelle est la valeur du chiffre 6 dans ce nombre ?",
+    "en": "What is the value of the digit 6 in this number?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "600 000",
+      "en": "600 000"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "6 000 000",
+      "en": "6 000 000"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "60 000",
+      "en": "60 000"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "6 000",
+      "en": "6 000"
+     },
+     "misconception": "mis_place_value"
+    }
+   ],
+   "hint": {
+    "fr": "Compte les rangs à partir de la droite : unités, dizaines, centaines...",
+    "en": "Count the places from the right: ones, tens, hundreds..."
+   },
+   "explain": {
+    "fr": "Le 6 est au rang des millions. Sa valeur est 6 000 000.",
+    "en": "The 6 is in the millions place. Its value is 6 000 000."
+   },
+   "tags": [
+    "big-numbers",
+    "place-value"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "control-room",
+      "object": "distance-screen",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.vitesse.201",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le rover roule à 3,5 km par heure sur le sol lunaire.",
+    "en": "The rover drives at 3.5 km per hour across the lunar ground."
+   },
+   "prompt": {
+    "fr": "Combien de kilomètres parcourt-il en 6 heures ?",
+    "en": "How many kilometres does it cover in 6 hours?"
+   },
+   "hint": {
+    "fr": "Chaque heure apporte 3,5 km. Répète 6 fois.",
+    "en": "Each hour brings 3.5 km. Repeat 6 times."
+   },
+   "explain": {
+    "fr": "6 fois 3,5 km égale 21 km.",
+    "en": "6 times 3.5 km is 21 km."
+   },
+   "tags": [
+    "rate",
+    "speed"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "moon-surface",
+      "object": "rover",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 21,
+    "calc": "3.5*6"
+   },
+   "common_errors": [
+    {
+     "value": 9.5,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque heure ajoute 3,5 km : il faut répéter, pas additionner.",
+      "en": "Each hour adds 3.5 km: repeat, do not add."
+     }
+    },
+    {
+     "value": 2.5,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as soustrait. La distance grandit avec le temps.",
+      "en": "You subtracted. The distance grows with time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.vitesse.202",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le moteur d’une navette utilise 2 L de carburant pour 5 km.",
+    "en": "A shuttle engine uses 2 L of fuel for 5 km."
+   },
+   "prompt": {
+    "fr": "Combien de litres faut-il pour 15 km ?",
+    "en": "How many litres are needed for 15 km?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "13 L",
+      "en": "13 L"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "10 L",
+      "en": "10 L"
+     },
+     "misconception": "mis_wrong_operation"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "6 L",
+      "en": "6 L"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "7,5 L",
+      "en": "7.5 L"
+     },
+     "misconception": "mis_wrong_operation"
+    }
+   ],
+   "hint": {
+    "fr": "15 km, c’est combien de fois 5 km ?",
+    "en": "How many times is 15 km of 5 km?"
+   },
+   "explain": {
+    "fr": "15 km, c’est 3 fois 5 km. Il faut donc 3 fois 2 L, soit 6 L.",
+    "en": "15 km is 3 times 5 km. So you need 3 times 2 L, which is 6 L."
+   },
+   "tags": [
+    "ratio",
+    "proportion"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "shuttle-deck",
+      "object": "fuel-gauge",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.vitesse.203",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La batterie de la station a une capacité de 200 unités. Elle est chargée à 35 %.",
+    "en": "The station battery has a capacity of 200 units. It is charged to 35%."
+   },
+   "prompt": {
+    "fr": "Combien d’unités d’énergie contient-elle ?",
+    "en": "How many units of energy does it hold?"
+   },
+   "hint": {
+    "fr": "Trouve 10 % de 200, puis 5 %.",
+    "en": "Find 10% of 200, then 5%."
+   },
+   "explain": {
+    "fr": "10 % de 200 = 20, donc 30 % = 60. 5 % = 10. Alors 35 % = 70 unités.",
+    "en": "10% of 200 = 20, so 30% = 60. 5% = 10. So 35% = 70 units."
+   },
+   "tags": [
+    "percent",
+    "fraction-of-group"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "station-deck",
+      "object": "battery",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 70,
+    "calc": "200*35/100"
+   },
+   "common_errors": [
+    {
+     "value": 35,
+     "misconception": "mis_fraction_denominator",
+     "feedback": {
+      "fr": "Le pourcentage n’est pas le nombre d’unités.",
+      "en": "The percent is not the number of units."
+     }
+    },
+    {
+     "value": 7,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Tu as pris 35 % de 20, pas de 200.",
+      "en": "You took 35% of 20, not of 200."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.vitesse.204",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La citerne de la base contient 240 litres d’eau. Le technicien veut en garder 15 % en réserve.",
+    "en": "The base tank holds 240 litres of water. The technician wants to keep 15% in reserve."
+   },
+   "prompt": {
+    "fr": "Il dit que 15 % de 240 L, c’est 32 L. A-t-il raison ?",
+    "en": "He says 15% of 240 L is 32 L. Is he right?"
+   },
+   "math_text": "15 % de 240 = 32",
+   "hint": {
+    "fr": "Trouve 10 % de 240, puis 5 %.",
+    "en": "Find 10% of 240, then 5%."
+   },
+   "explain": {
+    "fr": "10 % de 240 = 24 et 5 % = 12. Donc 15 % = 36 L. Le technicien se trompe.",
+    "en": "10% of 240 = 24 and 5% = 12. So 15% = 36 L. The technician is wrong."
+   },
+   "tags": [
+    "true-false",
+    "percent"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "base-tank",
+      "object": "water-tank",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_place_value"
+   }
+  },
+  {
+   "id": "espace.vitesse.205",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "match",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Quatre navettes ont parcouru des distances en des temps différents. On veut leurs vitesses.",
+    "en": "Four shuttles covered distances in different times. We want their speeds."
+   },
+   "prompt": {
+    "fr": "Relie chaque trajet à sa vitesse.",
+    "en": "Match each trip to its speed."
+   },
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "120 km en 2 h",
+       "en": "120 km in 2 h"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "150 km en 3 h",
+       "en": "150 km in 3 h"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "72 km en 1,5 h",
+       "en": "72 km in 1.5 h"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "180 km en 4 h",
+       "en": "180 km in 4 h"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r2",
+      "text": {
+       "fr": "50 km/h",
+       "en": "50 km/h"
+      }
+     },
+     {
+      "id": "r4",
+      "text": {
+       "fr": "45 km/h",
+       "en": "45 km/h"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "60 km/h",
+       "en": "60 km/h"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "48 km/h",
+       "en": "48 km/h"
+      }
+     }
+    ]
+   },
+   "hint": {
+    "fr": "La vitesse, c’est la distance divisée par le temps.",
+    "en": "Speed is the distance divided by the time."
+   },
+   "explain": {
+    "fr": "120 ÷ 2 = 60, 150 ÷ 3 = 50, 72 ÷ 1,5 = 48 et 180 ÷ 4 = 45.",
+    "en": "120 ÷ 2 = 60, 150 ÷ 3 = 50, 72 ÷ 1.5 = 48 and 180 ÷ 4 = 45."
+   },
+   "tags": [
+    "speed",
+    "match"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "launch-control",
+      "object": "speed-board",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
+  },
+  {
+   "id": "espace.vitesse.206",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Une sonde voyage à 15 km par seconde. Elle reste 3 minutes dans la zone d’ombre.",
+    "en": "A probe travels at 15 km per second. It stays 3 minutes in the shadow zone."
+   },
+   "prompt": {
+    "fr": "Quelle distance parcourt-elle dans l’ombre, en km ?",
+    "en": "What distance does it cover in the shadow, in km?"
+   },
+   "hint": {
+    "fr": "Change d’abord les minutes en secondes.",
+    "en": "Change the minutes into seconds first."
+   },
+   "explain": {
+    "fr": "3 minutes = 180 secondes. Puis 15 × 180 = 2 700 km.",
+    "en": "3 minutes = 180 seconds. Then 15 × 180 = 2 700 km."
+   },
+   "tags": [
+    "speed",
+    "unit-conversion",
+    "two-steps"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "deep-space",
+      "object": "probe",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 2700,
+    "calc": "15*3*60"
+   },
+   "common_errors": [
+    {
+     "value": 45,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Les secondes et les minutes ne se mélangent pas : convertis.",
+      "en": "Seconds and minutes do not mix: convert."
+     }
+    },
+    {
+     "value": 900,
+     "misconception": "mis_time_base",
+     "feedback": {
+      "fr": "Tu as compté une seule minute de 60 secondes.",
+      "en": "You counted one minute of 60 seconds."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.vitesse.207",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Une navette roule 2 heures à 80 km/h, puis 3 heures à 60 km/h.",
+    "en": "A shuttle drives 2 hours at 80 km/h, then 3 hours at 60 km/h."
+   },
+   "prompt": {
+    "fr": "Quelle est sa vitesse moyenne sur tout le trajet, en km/h ?",
+    "en": "What is its mean speed over the whole trip, in km/h?"
+   },
+   "hint": {
+    "fr": "Cherche la distance totale, puis le temps total.",
+    "en": "Find the total distance, then the total time."
+   },
+   "explain": {
+    "fr": "Distance : 160 + 180 = 340 km. Temps : 5 h. Vitesse : 340 ÷ 5 = 68 km/h.",
+    "en": "Distance: 160 + 180 = 340 km. Time: 5 h. Speed: 340 ÷ 5 = 68 km/h."
+   },
+   "tags": [
+    "speed",
+    "mean",
+    "multi-step"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "launch-control",
+      "object": "shuttle",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 68,
+    "calc": "(80*2+60*3)/(2+3)"
+   },
+   "common_errors": [
+    {
+     "value": 70,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Les deux vitesses ne durent pas le même temps : ne fais pas la moyenne des vitesses.",
+      "en": "The two speeds do not last the same time: do not average the speeds."
+     }
+    },
+    {
+     "value": 340,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé la distance. Divise par le temps.",
+      "en": "You found the distance. Divide by the time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.vitesse.208",
+   "quest": "espace.vitesse",
+   "skill": "ARI-SOP-A03a",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un mélange pour la serre contient 3 parts de terre pour 2 parts d’eau. On prépare 15 L de mélange.",
+    "en": "A greenhouse mix has 3 parts soil for 2 parts water. We make 15 L of mix."
+   },
+   "prompt": {
+    "fr": "Combien de litres de terre faut-il ?",
+    "en": "How many litres of soil are needed?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "6 L",
+      "en": "6 L"
+     },
+     "misconception": "mis_partial_result"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "10 L",
+      "en": "10 L"
+     },
+     "misconception": "mis_wrong_operation"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "9 L",
+      "en": "9 L"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "5 L",
+      "en": "5 L"
+     },
+     "misconception": "mis_wrong_operation"
+    }
+   ],
+   "hint": {
+    "fr": "3 parts et 2 parts font combien de parts en tout ?",
+    "en": "How many parts do 3 parts and 2 parts make in all?"
+   },
+   "explain": {
+    "fr": "Il y a 3 + 2 = 5 parts. Une part vaut 15 ÷ 5 = 3 L. La terre : 3 × 3 = 9 L.",
+    "en": "There are 3 + 2 = 5 parts. One part is 15 ÷ 5 = 3 L. The soil: 3 × 3 = 9 L."
+   },
+   "tags": [
+    "ratio",
+    "proportion"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "greenhouse",
+      "object": "soil-bag",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "espace.probabilite.201",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le dé de la salle de jeux a six faces, numérotées de 1 à 6.",
+    "en": "The game room die has six faces numbered 1 to 6."
+   },
+   "prompt": {
+    "fr": "Combien de résultats sont pairs ou plus grands que 3 ?",
+    "en": "How many results are even or bigger than 3?"
+   },
+   "visual": {
+    "kind": "dice",
+    "data": {
+     "dice": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "hint": {
+    "fr": "Liste les résultats pairs, puis ceux plus grands que 3. Ne compte aucun résultat deux fois.",
+    "en": "List the even results, then those bigger than 3. Do not count any result twice."
+   },
+   "explain": {
+    "fr": "Pairs : 2, 4, 6. Plus grands que 3 : 4, 5, 6. Ensemble : 2, 4, 5, 6, soit 4 résultats.",
+    "en": "Even: 2, 4, 6. Bigger than 3: 4, 5, 6. Together: 2, 4, 5, 6, which is 4 results."
+   },
+   "tags": [
+    "probability",
+    "dice"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "die",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "4"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_even_odd",
+     "feedback": {
+      "fr": "Tu n’as compté que les nombres pairs.",
+      "en": "You only counted the even numbers."
+     }
+    },
+    {
+     "value": 5,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Un résultat qui est dans les deux groupes ne compte qu’une fois.",
+      "en": "A result that is in both groups counts only once."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.probabilite.202",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un sac contient 10 jetons de planètes : 5 rouges, 3 bleus et 2 verts. On tire un jeton sans regarder.",
+    "en": "A bag holds 10 planet tokens: 5 red, 3 blue and 2 green. You draw one without looking."
+   },
+   "prompt": {
+    "fr": "Quelle est la chance de tirer un jeton bleu ?",
+    "en": "What is the chance of drawing a blue token?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "3 sur 7",
+      "en": "3 in 7"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "3 sur 10",
+      "en": "3 in 10"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "1 sur 3",
+      "en": "1 in 3"
+     },
+     "misconception": "mis_chance_equal"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "3 sur 5",
+      "en": "3 in 5"
+     },
+     "misconception": "mis_fraction_denominator"
+    }
+   ],
+   "hint": {
+    "fr": "Compare les jetons bleus au nombre total de jetons.",
+    "en": "Compare the blue tokens to the total number of tokens."
+   },
+   "explain": {
+    "fr": "Il y a 3 jetons bleus sur 10. La chance est de 3 sur 10.",
+    "en": "There are 3 blue tokens out of 10. The chance is 3 in 10."
+   },
+   "tags": [
+    "probability",
+    "fractions"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "token-bag",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.probabilite.203",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le robot de la station lance deux pièces, une après l’autre. Chaque pièce montre pile ou face.",
+    "en": "The station robot flips two coins, one after the other. Each coin shows heads or tails."
+   },
+   "prompt": {
+    "fr": "Combien de résultats possibles y a-t-il pour les deux pièces ?",
+    "en": "How many possible results are there for the two coins?"
+   },
+   "hint": {
+    "fr": "Écris tous les couples : pile-pile, pile-face, ...",
+    "en": "Write all the pairs: heads-heads, heads-tails, ..."
+   },
+   "explain": {
+    "fr": "Pile-pile, pile-face, face-pile et face-face : 4 résultats.",
+    "en": "Heads-heads, heads-tails, tails-heads and tails-tails: 4 results."
+   },
+   "tags": [
+    "probability",
+    "outcomes"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "coin",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "2*2"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Pile-face et face-pile sont deux résultats différents.",
+      "en": "Heads-tails and tails-heads are two different results."
+     }
+    },
+    {
+     "value": 2,
+     "misconception": "mis_chance_equal",
+     "feedback": {
+      "fr": "Tu as compté une seule pièce.",
+      "en": "You counted only one coin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.probabilite.204",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un dé à six faces est lancé dans la salle de jeux.",
+    "en": "A six-sided die is rolled in the game room."
+   },
+   "prompt": {
+    "fr": "Nina dit que 3 résultats sur 6 sont plus grands que 4. A-t-elle raison ?",
+    "en": "Nina says 3 results out of 6 are bigger than 4. Is she right?"
+   },
+   "math_text": "3 résultats sur 6 sont plus grands que 4",
+   "hint": {
+    "fr": "Liste les faces plus grandes que 4.",
+    "en": "List the faces bigger than 4."
+   },
+   "explain": {
+    "fr": "Seuls 5 et 6 sont plus grands que 4. Cela fait 2 résultats sur 6. Nina se trompe.",
+    "en": "Only 5 and 6 are bigger than 4. That is 2 results out of 6. Nina is wrong."
+   },
+   "tags": [
+    "true-false",
+    "dice"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "die",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_off_by_one"
+   }
+  },
+  {
+   "id": "espace.probabilite.205",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le rover a 3 couleurs de coque, 2 types de roues et 4 antennes au choix.",
+    "en": "The rover comes in 3 hull colours, 2 wheel types and 4 antennas to choose from."
+   },
+   "prompt": {
+    "fr": "Combien de rovers différents peut-on assembler ?",
+    "en": "How many different rovers can be built?"
+   },
+   "hint": {
+    "fr": "Pour chaque couleur, essaie tous les types de roues, puis toutes les antennes.",
+    "en": "For each colour, try every wheel type, then every antenna."
+   },
+   "explain": {
+    "fr": "3 × 2 = 6 couleurs-roues, puis 6 × 4 = 24 rovers possibles.",
+    "en": "3 × 2 = 6 colour-wheel pairs, then 6 × 4 = 24 possible rovers."
+   },
+   "tags": [
+    "probability",
+    "outcomes",
+    "counting"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "workshop",
+      "object": "rover",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 24,
+    "calc": "3*2*4"
+   },
+   "common_errors": [
+    {
+     "value": 9,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque choix se combine avec les autres : on multiplie.",
+      "en": "Each choice combines with the others: multiply."
+     }
+    },
+    {
+     "value": 12,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il reste un choix à combiner : les antennes.",
+      "en": "One choice is still to combine: the antennas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.probabilite.206",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un sac contient 3 billets rouges et 5 billets bleus. On veut ajouter des billets rouges pour avoir autant de chances de tirer un rouge qu’un bleu.",
+    "en": "A bag holds 3 red tickets and 5 blue tickets. We want to add red tickets so that red and blue are equally likely to be drawn."
+   },
+   "prompt": {
+    "fr": "Combien de billets rouges faut-il ajouter ?",
+    "en": "How many red tickets must be added?"
+   },
+   "hint": {
+    "fr": "Autant de chances, cela veut dire autant de billets de chaque couleur.",
+    "en": "Equally likely means the same number of tickets of each colour."
+   },
+   "explain": {
+    "fr": "Il faut 5 billets rouges pour égaler les 5 bleus. Il y en a déjà 3, donc on en ajoute 2.",
+    "en": "You need 5 red tickets to match the 5 blue. There are already 3, so add 2."
+   },
+   "tags": [
+    "probability",
+    "equal-chance",
+    "word-problem"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "ticket-bag",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 2,
+    "calc": "5-3"
+   },
+   "common_errors": [
+    {
+     "value": 5,
+     "misconception": "mis_chance_equal",
+     "feedback": {
+      "fr": "Il y a déjà 3 billets rouges dans le sac.",
+      "en": "There are already 3 red tickets in the bag."
+     }
+    },
+    {
+     "value": 8,
+     "misconception": "mis_add_instead_of_subtract",
+     "feedback": {
+      "fr": "Il faut trouver l’écart entre rouge et bleu.",
+      "en": "Find the gap between red and blue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.probabilite.207",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "On lance deux dés à six faces, un rouge et un bleu. On regarde la somme des deux.",
+    "en": "Two six-sided dice are rolled, one red and one blue. We look at the sum of the two."
+   },
+   "prompt": {
+    "fr": "Combien de lancers différents donnent une somme de 8 ?",
+    "en": "How many different rolls give a sum of 8?"
+   },
+   "hint": {
+    "fr": "Écris les couples (rouge, bleu) qui font 8, dans les deux ordres.",
+    "en": "Write the (red, blue) pairs that make 8, in both orders."
+   },
+   "explain": {
+    "fr": "(2,6), (3,5), (4,4), (5,3) et (6,2) : 5 lancers.",
+    "en": "(2,6), (3,5), (4,4), (5,3) and (6,2): 5 rolls."
+   },
+   "tags": [
+    "probability",
+    "outcomes",
+    "dice"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "die",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 5,
+    "calc": "5"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Le dé rouge et le dé bleu sont différents : (2,6) et (6,2) comptent deux fois.",
+      "en": "The red and blue dice are different: (2,6) and (6,2) count twice."
+     }
+    },
+    {
+     "value": 4,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Il manque un couple. Vérifie avec le 4 et le 4.",
+      "en": "A pair is missing. Check with 4 and 4."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.probabilite.208",
+   "quest": "espace.probabilite",
+   "skill": "PRO-08a",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un sac contient 2 jetons rouges, 3 jetons bleus et 5 jetons verts. On tire un jeton sans regarder.",
+    "en": "A bag holds 2 red tokens, 3 blue tokens and 5 green tokens. You draw one without looking."
+   },
+   "prompt": {
+    "fr": "Quelle phrase est vraie ?",
+    "en": "Which sentence is true?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Tirer un bleu est plus probable que tirer un vert.",
+      "en": "Drawing a blue is more likely than drawing a green."
+     },
+     "misconception": "mis_chance_equal"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Rouge ou bleu est aussi probable que vert.",
+      "en": "Red or blue is as likely as green."
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Tirer un rouge est aussi probable que tirer un bleu.",
+      "en": "Drawing a red is as likely as drawing a blue."
+     },
+     "misconception": "mis_chance_equal"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Tirer un vert est moins probable que tirer un rouge.",
+      "en": "Drawing a green is less likely than drawing a red."
+     },
+     "misconception": "mis_chance_certain"
+    }
+   ],
+   "hint": {
+    "fr": "Compte les résultats favorables de chaque phrase.",
+    "en": "Count the favourable results of each sentence."
+   },
+   "explain": {
+    "fr": "Rouge ou bleu : 2 + 3 = 5 jetons. Vert : 5 jetons. Les deux ont 5 chances sur 10.",
+    "en": "Red or blue: 2 + 3 = 5 tokens. Green: 5 tokens. Both have 5 chances in 10."
+   },
+   "tags": [
+    "probability",
+    "compare-chances"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "game-room",
+      "object": "token-bag",
+      "mood": "playful",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "espace.graphiques.201",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le diagramme montre la distance parcourue par un rover pendant quatre jours.",
+    "en": "The chart shows the distance a rover drove over four days."
+   },
+   "prompt": {
+    "fr": "De combien de km le jour 4 dépasse-t-il la moyenne des quatre jours ?",
+    "en": "By how many km does day 4 go above the mean of the four days?"
+   },
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Distance (km)",
+      "en": "Distance (km)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "jour 1",
+        "en": "day 1"
+       },
+       "value": 120
+      },
+      {
+       "label": {
+        "fr": "jour 2",
+        "en": "day 2"
+       },
+       "value": 180
+      },
+      {
+       "label": {
+        "fr": "jour 3",
+        "en": "day 3"
+       },
+       "value": 150
+      },
+      {
+       "label": {
+        "fr": "jour 4",
+        "en": "day 4"
+       },
+       "value": 210
+      }
+     ],
+     "max": 250,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Trouve d’abord la moyenne des quatre barres.",
+    "en": "Find the mean of the four bars first."
+   },
+   "explain": {
+    "fr": "120 + 180 + 150 + 210 = 660 et 660 ÷ 4 = 165. Le jour 4 fait 210 - 165 = 45 km de plus.",
+    "en": "120 + 180 + 150 + 210 = 660 and 660 ÷ 4 = 165. Day 4 is 210 - 165 = 45 km above."
+   },
+   "tags": [
+    "graph",
+    "bar-chart",
+    "mean"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "rover-track",
+      "object": "rover",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 45,
+    "calc": "210-(120+180+150+210)/4"
+   },
+   "common_errors": [
+    {
+     "value": 165,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé la moyenne. Il faut aussi la comparer au jour 4.",
+      "en": "You found the mean. You must also compare it to day 4."
+     }
+    },
+    {
+     "value": 90,
+     "misconception": "mis_read_wrong_bar",
+     "feedback": {
+      "fr": "Tu as comparé le jour 4 au jour 1, pas à la moyenne.",
+      "en": "You compared day 4 to day 1, not to the mean."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.graphiques.202",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le tableau d’une serre spatiale donne la température de cinq jours. Jour 1 : 2 °C, jour 2 : 5 °C, jour 3 : 4 °C, jour 4 : 9 °C, jour 5 : 1 °C.",
+    "en": "The space greenhouse table gives the temperature of five days. Day 1: 2 °C, day 2: 5 °C, day 3: 4 °C, day 4: 9 °C, day 5: 1 °C."
+   },
+   "prompt": {
+    "fr": "Entre quels jours la température a-t-elle le plus changé, en montant ou en descendant ?",
+    "en": "Between which days did the temperature change the most, up or down?"
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "du jour 1 au jour 2",
+      "en": "from day 1 to day 2"
+     },
+     "misconception": "mis_partial_result"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "du jour 2 au jour 3",
+      "en": "from day 2 to day 3"
+     },
+     "misconception": "mis_read_wrong_bar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "du jour 3 au jour 4",
+      "en": "from day 3 to day 4"
+     },
+     "misconception": "mis_direction"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "du jour 4 au jour 5",
+      "en": "from day 4 to day 5"
+     }
+    }
+   ],
+   "hint": {
+    "fr": "Calcule l’écart entre chaque jour et le suivant, sans regarder le signe.",
+    "en": "Work out the gap between each day and the next, ignoring the sign."
+   },
+   "explain": {
+    "fr": "Les écarts sont 3, 1, 5 et 8. Le plus grand est 8, du jour 4 au jour 5 (une baisse).",
+    "en": "The gaps are 3, 1, 5 and 8. The biggest is 8, from day 4 to day 5 (a drop)."
+   },
+   "tags": [
+    "graph",
+    "table",
+    "change"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "greenhouse",
+      "object": "thermometer",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
+   }
+  },
+  {
+   "id": "espace.graphiques.203",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le diagramme à pictogrammes compte les rations mangées par l’équipage. Chaque étoile vaut 5 rations.",
+    "en": "The pictograph counts the rations the crew ate. Each star is worth 5 rations."
+   },
+   "prompt": {
+    "fr": "Combien de rations ont été mangées en tout ?",
+    "en": "How many rations were eaten in all?"
+   },
+   "visual": {
+    "kind": "pictograph",
+    "data": {
+     "title": {
+      "fr": "Rations",
+      "en": "Rations"
+     },
+     "each": 5,
+     "rows": [
+      {
+       "label": {
+        "fr": "lundi",
+        "en": "Monday"
+       },
+       "count": 6
+      },
+      {
+       "label": {
+        "fr": "mardi",
+        "en": "Tuesday"
+       },
+       "count": 9
+      },
+      {
+       "label": {
+        "fr": "mercredi",
+        "en": "Wednesday"
+       },
+       "count": 4
+      }
+     ],
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Compte les étoiles, puis multiplie par 5.",
+    "en": "Count the stars, then multiply by 5."
+   },
+   "explain": {
+    "fr": "6 + 9 + 4 = 19 étoiles. 19 × 5 = 95 rations.",
+    "en": "6 + 9 + 4 = 19 stars. 19 × 5 = 95 rations."
+   },
+   "tags": [
+    "graph",
+    "pictograph",
+    "scale"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "station-deck",
+      "object": "ration-bag",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 95,
+    "calc": "(6+9+4)*5"
+   },
+   "common_errors": [
+    {
+     "value": 19,
+     "misconception": "mis_read_scale",
+     "feedback": {
+      "fr": "Chaque étoile vaut 5 rations, pas une.",
+      "en": "Each star is worth 5 rations, not one."
+     }
+    },
+    {
+     "value": 70,
+     "misconception": "mis_read_wrong_bar",
+     "feedback": {
+      "fr": "Il y a trois lignes à lire. Pas deux.",
+      "en": "There are three rows to read. Not two."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.graphiques.204",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le diagramme donne le nombre de capsules lancées : jour 1 : 40, jour 2 : 55, jour 3 : 80.",
+    "en": "The chart gives the number of capsules launched: day 1: 40, day 2: 55, day 3: 80."
+   },
+   "prompt": {
+    "fr": "Yara dit que le nombre de capsules augmente du même nombre chaque jour. A-t-elle raison ?",
+    "en": "Yara says the number of capsules grows by the same amount each day. Is she right?"
+   },
+   "math_text": "40, 55, 80",
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Capsules",
+      "en": "Capsules"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "jour 1",
+        "en": "day 1"
+       },
+       "value": 40
+      },
+      {
+       "label": {
+        "fr": "jour 2",
+        "en": "day 2"
+       },
+       "value": 55
+      },
+      {
+       "label": {
+        "fr": "jour 3",
+        "en": "day 3"
+       },
+       "value": 80
+      }
+     ],
+     "max": 100,
+     "theme": "space"
+    }
+   },
+   "hint": {
+    "fr": "Calcule la hausse du jour 1 au jour 2, puis du jour 2 au jour 3.",
+    "en": "Work out the rise from day 1 to day 2, then from day 2 to day 3."
+   },
+   "explain": {
+    "fr": "De 40 à 55, la hausse est 15. De 55 à 80, elle est 25. Ce n’est pas la même : Yara se trompe.",
+    "en": "From 40 to 55 the rise is 15. From 55 to 80 it is 25. It is not the same: Yara is wrong."
+   },
+   "tags": [
+    "graph",
+    "change",
+    "true-false"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "launch-pad",
+      "object": "capsule",
+      "mood": "calm",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_read_scale"
+   }
+  },
+  {
+   "id": "espace.graphiques.205",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "order",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le tableau de contrôle note la distance et la durée de quatre sondes. Il faut comparer leurs vitesses en km par minute.",
+    "en": "The control table logs the distance and duration of four probes. You must compare their speeds in km per minute."
+   },
+   "prompt": {
+    "fr": "Range les sondes de la plus lente à la plus rapide.",
+    "en": "Put the probes in order from the slowest to the fastest."
+   },
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "sonde A : 90 km en 10 min",
+      "en": "probe A: 90 km in 10 min"
+     },
+     "key": "9"
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "sonde B : 56 km en 8 min",
+      "en": "probe B: 56 km in 8 min"
+     },
+     "key": "7"
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "sonde C : 60 km en 5 min",
+      "en": "probe C: 60 km in 5 min"
+     },
+     "key": "12"
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "sonde D : 45 km en 9 min",
+      "en": "probe D: 45 km in 9 min"
+     },
+     "key": "5"
+    }
+   ],
+   "hint": {
+    "fr": "Divise la distance par la durée pour chaque sonde.",
+    "en": "Divide the distance by the duration for each probe."
+   },
+   "explain": {
+    "fr": "D : 45 ÷ 9 = 5, B : 56 ÷ 8 = 7, A : 90 ÷ 10 = 9, C : 60 ÷ 5 = 12.",
+    "en": "D: 45 ÷ 9 = 5, B: 56 ÷ 8 = 7, A: 90 ÷ 10 = 9, C: 60 ÷ 5 = 12."
+   },
+   "tags": [
+    "graph",
+    "table",
+    "rate"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "control-room",
+      "object": "probe",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i4",
+     "i2",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order_partial"
+   }
+  },
+  {
+   "id": "espace.graphiques.206",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le tableau des réparations donne le nombre de panneaux réparés : lundi 14, mardi 22, mercredi 18, jeudi 26, vendredi 25.",
+    "en": "The repair table gives the number of panels repaired: Monday 14, Tuesday 22, Wednesday 18, Thursday 26, Friday 25."
+   },
+   "prompt": {
+    "fr": "Quel est le nombre moyen de panneaux réparés par jour ?",
+    "en": "What is the mean number of panels repaired per day?"
+   },
+   "hint": {
+    "fr": "Additionne les cinq jours, puis partage en parts égales.",
+    "en": "Add the five days, then share equally."
+   },
+   "explain": {
+    "fr": "14 + 22 + 18 + 26 + 25 = 105. Puis 105 ÷ 5 = 21 panneaux par jour.",
+    "en": "14 + 22 + 18 + 26 + 25 = 105. Then 105 ÷ 5 = 21 panels per day."
+   },
+   "tags": [
+    "graph",
+    "table",
+    "mean"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "solar-panels",
+      "object": "solar-panel",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 21,
+    "calc": "(14+22+18+26+25)/5"
+   },
+   "common_errors": [
+    {
+     "value": 105,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as seulement additionné. Partage ensuite entre les jours.",
+      "en": "You only added. Then share between the days."
+     }
+    },
+    {
+     "value": 26,
+     "misconception": "mis_read_wrong_bar",
+     "feedback": {
+      "fr": "La moyenne n’est pas la plus grande valeur.",
+      "en": "The mean is not the biggest value."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.graphiques.207",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le tableau du carburant donne la quantité utilisée par quatre sondes : 12,5 L, 9,5 L, 14 L et 16 L.",
+    "en": "The fuel table gives the amount used by four probes: 12.5 L, 9.5 L, 14 L and 16 L."
+   },
+   "prompt": {
+    "fr": "Quelle est la quantité moyenne utilisée par sonde, en L ?",
+    "en": "What is the mean amount used per probe, in L?"
+   },
+   "hint": {
+    "fr": "Additionne les quatre quantités, puis partage en 4.",
+    "en": "Add the four amounts, then share by 4."
+   },
+   "explain": {
+    "fr": "12,5 + 9,5 + 14 + 16 = 52. Puis 52 ÷ 4 = 13 L par sonde.",
+    "en": "12.5 + 9.5 + 14 + 16 = 52. Then 52 ÷ 4 = 13 L per probe."
+   },
+   "tags": [
+    "graph",
+    "table",
+    "mean"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "probe-lab",
+      "object": "fuel-tank",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "numeric",
+    "value": 13,
+    "calc": "(12.5+9.5+14+16)/4"
+   },
+   "common_errors": [
+    {
+     "value": 52,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as seulement additionné. Partage ensuite entre les sondes.",
+      "en": "You only added. Then share between the probes."
+     }
+    },
+    {
+     "value": 14,
+     "misconception": "mis_read_wrong_bar",
+     "feedback": {
+      "fr": "La moyenne n’est pas la valeur du milieu du tableau.",
+      "en": "The mean is not the middle value of the table."
+     }
+    }
+   ]
+  },
+  {
+   "id": "espace.graphiques.208",
+   "quest": "espace.graphiques",
+   "skill": "STA-03b",
+   "type": "match",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Quatre séries de mesures sont notées dans le tableau de contrôle. Chaque série a une moyenne.",
+    "en": "Four series of measures are logged in the control table. Each series has a mean."
+   },
+   "prompt": {
+    "fr": "Relie chaque série à sa moyenne.",
+    "en": "Match each series to its mean."
+   },
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "4, 8, 12",
+       "en": "4, 8, 12"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "5, 5, 20",
+       "en": "5, 5, 20"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "2, 6, 7, 9",
+       "en": "2, 6, 7, 9"
+      }
+     },
+     {
+      "id": "l4",
+      "text": {
+       "fr": "10, 0, 5, 9, 1",
+       "en": "10, 0, 5, 9, 1"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r4",
+      "text": {
+       "fr": "moyenne 5",
+       "en": "mean 5"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "moyenne 10",
+       "en": "mean 10"
+      }
+     },
+     {
+      "id": "r1",
+      "text": {
+       "fr": "moyenne 8",
+       "en": "mean 8"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "moyenne 6",
+       "en": "mean 6"
+      }
+     }
+    ]
+   },
+   "hint": {
+    "fr": "Additionne la série, puis divise par le nombre de mesures.",
+    "en": "Add the series, then divide by the number of measures."
+   },
+   "explain": {
+    "fr": "4 + 8 + 12 = 24, ÷ 3 = 8. 5 + 5 + 20 = 30, ÷ 3 = 10. 2 + 6 + 7 + 9 = 24, ÷ 4 = 6. 10 + 0 + 5 + 9 + 1 = 25, ÷ 5 = 5.",
+    "en": "4 + 8 + 12 = 24, ÷ 3 = 8. 5 + 5 + 20 = 30, ÷ 3 = 10. 2 + 6 + 7 + 9 = 24, ÷ 4 = 6. 10 + 0 + 5 + 9 + 1 = 25, ÷ 5 = 5."
+   },
+   "tags": [
+    "graph",
+    "table",
+    "mean"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "espace",
+      "topic": "control-room",
+      "object": "data-table",
+      "mood": "busy",
+      "kind": "illustration"
+     }
+    }
+   ],
+   "style": "context",
+   "status": "published",
+   "author": "numerix-content-espace",
+   "version": 1,
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ],
+     [
+      "l4",
+      "r4"
+     ]
+    ],
+    "misconception": "mis_match"
+   }
   }
  ]
 }
