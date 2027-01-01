@@ -2193,6 +2193,188 @@
       "grade_min": 3,
       "grade_max": 4,
       "target_count": 6
+    },
+    {
+      "id": "histoires.kente",
+      "world": "histoires",
+      "ord": 1,
+      "skill": "MES-A05a",
+      "name": {
+        "fr": "Le kenté du Ghana",
+        "en": "Ghana kente cloth"
+      },
+      "goal": {
+        "fr": "Passer d’une unité de longueur à une autre",
+        "en": "Change between units of length"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "histoires.sacs",
+      "world": "histoires",
+      "ord": 2,
+      "skill": "ARI-OPE-A07a",
+      "name": {
+        "fr": "Les sacs de mil",
+        "en": "The millet bags"
+      },
+      "goal": {
+        "fr": "Multiplier et diviser de plus grands nombres",
+        "en": "Multiply and divide bigger numbers"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ],
+      "requires": "histoires.kente"
+    },
+    {
+      "id": "histoires.calebasses",
+      "world": "histoires",
+      "ord": 3,
+      "skill": "ARI-SEN-B07",
+      "name": {
+        "fr": "Les calebasses partagées",
+        "en": "The shared gourds"
+      },
+      "goal": {
+        "fr": "Comparer une fraction à 0, à 1/2 et à 1",
+        "en": "Compare a fraction to 0, 1/2 and 1"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "histoires.sacs"
+    },
+    {
+      "id": "histoires.balances",
+      "world": "histoires",
+      "ord": 4,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Les balances du marché",
+        "en": "The market scales"
+      },
+      "goal": {
+        "fr": "Additionner et soustraire des nombres décimaux",
+        "en": "Add and subtract decimal numbers"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.calebasses"
+    },
+    {
+      "id": "histoires.champs",
+      "world": "histoires",
+      "ord": 1,
+      "skill": "MES-B01b",
+      "name": {
+        "fr": "Les champs du village",
+        "en": "The village fields"
+      },
+      "goal": {
+        "fr": "Calculer l’aire de rectangles et de figures en L",
+        "en": "Find the area of rectangles and L shapes"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "histoires.paniers",
+      "world": "histoires",
+      "ord": 2,
+      "skill": "ARI-OPE-A08",
+      "name": {
+        "fr": "Les paniers de perles",
+        "en": "The bead baskets"
+      },
+      "goal": {
+        "fr": "Trouver le terme manquant d’une multiplication",
+        "en": "Find the missing number in a multiplication"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        5
+      ],
+      "requires": "histoires.champs"
+    },
+    {
+      "id": "histoires.groupes",
+      "world": "histoires",
+      "ord": 3,
+      "skill": "ARI-SEN-B03",
+      "name": {
+        "fr": "Les groupes de danseurs",
+        "en": "The dance groups"
+      },
+      "goal": {
+        "fr": "Trouver la fraction d’un groupe",
+        "en": "Find the fraction of a group"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.paniers"
+    },
+    {
+      "id": "histoires.combinaisons",
+      "world": "histoires",
+      "ord": 4,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "Les tenues de fête",
+        "en": "The party outfits"
+      },
+      "goal": {
+        "fr": "Compter tous les résultats possibles",
+        "en": "Count all the possible results"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "histoires.groupes"
     }
   ]
 }
