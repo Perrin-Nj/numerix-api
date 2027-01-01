@@ -2197,7 +2197,7 @@
     {
       "id": "francais.participe",
       "world": "francais",
-      "ord": 9,
+      "ord": 1,
       "skill": "ARI-SEN-B07",
       "name": {
         "fr": "Les participes passés",
@@ -2219,7 +2219,7 @@
     {
       "id": "francais.temps",
       "world": "francais",
-      "ord": 10,
+      "ord": 2,
       "skill": "ARI-SEN-B10",
       "name": {
         "fr": "Le voyage des temps",
@@ -2242,7 +2242,7 @@
     {
       "id": "francais.sens",
       "world": "francais",
-      "ord": 11,
+      "ord": 3,
       "skill": "ARI-OPE-C02a",
       "name": {
         "fr": "L’atelier du sens",
@@ -2265,7 +2265,7 @@
     {
       "id": "francais.lecture",
       "world": "francais",
-      "ord": 12,
+      "ord": 4,
       "skill": "ARI-OPE-C03a",
       "name": {
         "fr": "Le carnet de lecture",
@@ -2288,7 +2288,7 @@
     {
       "id": "francais.grammaire",
       "world": "francais",
-      "ord": 13,
+      "ord": 1,
       "skill": "ARI-SEN-C04",
       "name": {
         "fr": "La phrase en pièces",
@@ -2310,7 +2310,7 @@
     {
       "id": "francais.conjugaison",
       "world": "francais",
-      "ord": 14,
+      "ord": 2,
       "skill": "ARI-SEN-B05",
       "name": {
         "fr": "Le laboratoire des verbes",
@@ -2333,7 +2333,7 @@
     {
       "id": "francais.lexique",
       "world": "francais",
-      "ord": 15,
+      "ord": 3,
       "skill": "ARI-SEN-B06",
       "name": {
         "fr": "Le grand lexique",
@@ -2356,7 +2356,7 @@
     {
       "id": "francais.inference",
       "world": "francais",
-      "ord": 16,
+      "ord": 4,
       "skill": "ARI-SEN-A13",
       "name": {
         "fr": "Le détective des textes",

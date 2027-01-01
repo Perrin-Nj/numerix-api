@@ -7436,6 +7436,987 @@
         "kind": "choice",
         "correct": "a"
       }
+    },
+    {
+      "id": "francais.participe.507",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Paul range la bibliothèque de sa classe.",
+        "en": "Paul tidies his class library."
+      },
+      "prompt": {
+        "fr": "Complète : « Les livres que Paul a ___ sont lourds. »",
+        "en": "Complete: « Les livres que Paul a ___ sont lourds. »"
+      },
+      "hint": {
+        "fr": "Trouve le mot que « que » remplace : il est placé avant le verbe.",
+        "en": "Find the word « que » stands for: it comes before the verb."
+      },
+      "explain": {
+        "fr": "« Que » remplace « les livres », masculin pluriel, placé avant avoir : on écrit « achetés ».",
+        "en": "« Que » stands for « les livres », masculine plural, placed before avoir: we write « achetés »."
+      },
+      "tags": [
+        "past-participle",
+        "avoir",
+        "complement-before"
+      ],
+      "retry_hint": {
+        "fr": "Quel est le genre et le nombre de « les livres » ?",
+        "en": "What are the gender and number of « les livres »?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "acheté",
+            "en": "acheté"
+          },
+          "misconception": "mis_fr_participle"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "achetées",
+            "en": "achetées"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "achetés",
+            "en": "achetés"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.participe.508",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Nina relit une rédaction sur un concert.",
+        "en": "Nina rereads an essay about a concert."
+      },
+      "prompt": {
+        "fr": "Elle lit : « Les chansons que nous avons chanté plaisent à tous. » Est-ce bien écrit ?",
+        "en": "She reads: « Les chansons que nous avons chanté plaisent à tous. » Is it written correctly?"
+      },
+      "hint": {
+        "fr": "Cherche le complément d’objet placé avant le verbe avoir.",
+        "en": "Look for the object placed before the verb avoir."
+      },
+      "explain": {
+        "fr": "« Que » remplace « les chansons », féminin pluriel : il faut écrire « chantées ».",
+        "en": "« Que » stands for « les chansons », feminine plural: we must write « chantées »."
+      },
+      "tags": [
+        "past-participle",
+        "avoir"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot « que » remplace-t-il ?",
+        "en": "Which word does « que » stand for?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_fr_participle"
+      }
+    },
+    {
+      "id": "francais.temps.507",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Hier soir, avant le repas, Malik a aidé à la maison.",
+        "en": "Yesterday evening, before the meal, Malik helped at home."
+      },
+      "prompt": {
+        "fr": "Complète : « Hier soir, mon frère ___ son vélo à la cave. »",
+        "en": "Complete: « Hier soir, mon frère ___ son vélo à la cave. »"
+      },
+      "hint": {
+        "fr": "« Hier soir » parle d’une action finie.",
+        "en": "« Hier soir » talks about a finished action."
+      },
+      "explain": {
+        "fr": "Une action finie hier se dit au passé composé : il a rangé.",
+        "en": "An action finished yesterday is said in the passé composé: il a rangé."
+      },
+      "tags": [
+        "verbs",
+        "passé-composé"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le temps d’un fait terminé.",
+        "en": "Look for the tense of a finished event."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "rangera",
+            "en": "rangera"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "rangerait",
+            "en": "rangerait"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "a rangé",
+            "en": "a rangé"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.temps.508",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léo prépare une sortie avec sa classe.",
+        "en": "Léo prepares an outing with his class."
+      },
+      "prompt": {
+        "fr": "Complète : « Si la météo est bonne, nous ___ au parc demain. »",
+        "en": "Complete: « Si la météo est bonne, nous ___ au parc demain. »"
+      },
+      "hint": {
+        "fr": "Après « si » au présent, on emploie le futur, pas le conditionnel.",
+        "en": "After « si » in the present, we use the future, not the conditional."
+      },
+      "explain": {
+        "fr": "La condition est au présent : le verbe de la suite est au futur, donc « nous irons ».",
+        "en": "The condition is in the present: the next verb is in the future, so « nous irons »."
+      },
+      "tags": [
+        "verbs",
+        "futur",
+        "conditionnel"
+      ],
+      "retry_hint": {
+        "fr": "Regarde le temps du verbe après « si ».",
+        "en": "Look at the tense of the verb after « si »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "irions",
+            "en": "irions"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "irons",
+            "en": "irons"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "allions",
+            "en": "allions"
+          },
+          "misconception": "mis_fr_tense"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.507",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un message arrive avec un petit mot à choisir.",
+        "en": "A message arrives with a little word to pick."
+      },
+      "prompt": {
+        "fr": "Choisis le bon mot : « Mes amis ___ arrivés en retard. »",
+        "en": "Pick the right word: « Mes amis ___ arrivés en retard. »"
+      },
+      "hint": {
+        "fr": "Remplace le mot par « étaient » : la phrase garde-t-elle son sens ?",
+        "en": "Replace the word with « étaient »: does the sentence keep its meaning?"
+      },
+      "explain": {
+        "fr": "On écrit « sont » quand on peut dire « étaient ». « Son » marque la possession.",
+        "en": "We write « sont » when we can say « étaient ». « Son » shows possession."
+      },
+      "tags": [
+        "homophones",
+        "sont-son"
+      ],
+      "retry_hint": {
+        "fr": "Essaie « étaient » à la place du mot.",
+        "en": "Try « étaient » in place of the word."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "son",
+            "en": "son"
+          },
+          "misconception": "mis_fr_homophone"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "sont",
+            "en": "sont"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "sons",
+            "en": "sons"
+          },
+          "misconception": "mis_fr_homophone"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.508",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un club de lecture joue avec les images des mots.",
+        "en": "A reading club plays with the pictures words make."
+      },
+      "prompt": {
+        "fr": "Dans quelle phrase le verbe « avaler » est-il employé au sens figuré ?",
+        "en": "In which sentence is the verb « avaler » used in a figurative sense?"
+      },
+      "hint": {
+        "fr": "Demande-toi si on avale vraiment quelque chose dans la bouche.",
+        "en": "Ask yourself whether something is really swallowed."
+      },
+      "explain": {
+        "fr": "« Avaler tous les livres » veut dire les lire avec appétit. Les autres phrases parlent de manger.",
+        "en": "« Avaler tous les livres » means to read them eagerly. The other sentences are about eating."
+      },
+      "tags": [
+        "figurative",
+        "meaning"
+      ],
+      "retry_hint": {
+        "fr": "Cherche la phrase où personne ne mange rien.",
+        "en": "Look for the sentence where nobody eats anything."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il avale sa soupe chaude.",
+            "en": "Il avale sa soupe chaude."
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Le serpent avale une souris.",
+            "en": "Le serpent avale une souris."
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Elle avale tous les livres de la classe.",
+            "en": "Elle avale tous les livres de la classe."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.507",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Sur le quai, Mia serre son billet très fort. Elle regarde son grand-père qui s’éloigne en agitant la main. Ses yeux brillent.",
+        "en": "On the platform, Mia squeezes her ticket tightly. She watches her grandfather walk away, waving. Her eyes shine."
+      },
+      "prompt": {
+        "fr": "Que ressent Mia ?",
+        "en": "What does Mia feel?"
+      },
+      "hint": {
+        "fr": "Observe ses gestes : elle serre son billet et ses yeux brillent.",
+        "en": "Look at her actions: she squeezes her ticket and her eyes shine."
+      },
+      "explain": {
+        "fr": "Un départ, un billet serré et des yeux qui brillent montrent qu’elle est triste de partir.",
+        "en": "A departure, a tight ticket and shining eyes show she is sad to leave."
+      },
+      "tags": [
+        "reading",
+        "inference",
+        "feelings"
+      ],
+      "retry_hint": {
+        "fr": "Que ressent-on quand on quitte quelqu’un qu’on aime ?",
+        "en": "What do we feel when we leave someone we love?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Elle est en colère.",
+            "en": "She is angry."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Elle s’ennuie.",
+            "en": "She is bored."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Elle est triste de partir.",
+            "en": "She is sad to leave."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.508",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Le chat de Jules a disparu depuis trois jours. Chaque soir, Jules laisse la fenêtre entrouverte et une assiette de lait sur le rebord.",
+        "en": "Jules’s cat has been missing for three days. Every evening, Jules leaves the window slightly open and a plate of milk on the sill."
+      },
+      "prompt": {
+        "fr": "Que pense Jules ?",
+        "en": "What does Jules think?"
+      },
+      "hint": {
+        "fr": "Pourquoi laisser du lait et une fenêtre ouverte chaque soir ?",
+        "en": "Why leave milk and an open window every evening?"
+      },
+      "explain": {
+        "fr": "Jules prépare tout pour que son chat puisse revenir : il espère son retour.",
+        "en": "Jules gets everything ready so his cat can come back: he hopes it will return."
+      },
+      "tags": [
+        "reading",
+        "inference"
+      ],
+      "retry_hint": {
+        "fr": "Pense à ce que ces gestes permettent à un chat.",
+        "en": "Think about what these actions allow a cat to do."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il espère le retour de son chat.",
+            "en": "He hopes his cat will return."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il veut aérer sa chambre.",
+            "en": "He wants to air his room."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il a oublié de fermer la fenêtre.",
+            "en": "He forgot to close the window."
+          },
+          "misconception": "mis_fr_inference"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.grammaire.607",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "La classe étudie la nature des mots.",
+        "en": "The class studies the nature of words."
+      },
+      "prompt": {
+        "fr": "Dans « Le petit chien dort », quelle est la nature du mot « petit » ?",
+        "en": "In « Le petit chien dort », what is the word class of « petit »?"
+      },
+      "hint": {
+        "fr": "Ce mot donne une précision sur le nom « chien ».",
+        "en": "This word gives more information about the noun « chien »."
+      },
+      "explain": {
+        "fr": "« Petit » décrit le chien et s’accorde avec lui : c’est un adjectif.",
+        "en": "« Petit » describes the dog and agrees with it: it is an adjective."
+      },
+      "tags": [
+        "grammar",
+        "word-class"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot précise le nom ?",
+        "en": "Which word describes the noun?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "nom",
+            "en": "noun"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "verbe",
+            "en": "verb"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "adjectif",
+            "en": "adjective"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.grammaire.608",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "truefalse",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un élève compte les propositions d’une phrase longue.",
+        "en": "A student counts the clauses of a long sentence."
+      },
+      "prompt": {
+        "fr": "La phrase « Je pense que tu as raison parce que tu as bien lu » contient trois propositions. Est-ce vrai ?",
+        "en": "The sentence « Je pense que tu as raison parce que tu as bien lu » contains three clauses. Is that true?"
+      },
+      "hint": {
+        "fr": "Repère chaque verbe conjugué, un par proposition.",
+        "en": "Spot each conjugated verb, one per clause."
+      },
+      "explain": {
+        "fr": "Les verbes « pense », « as » et « as lu » forment trois propositions.",
+        "en": "The verbs « pense », « as » and « as lu » form three clauses."
+      },
+      "tags": [
+        "grammar",
+        "clauses"
+      ],
+      "retry_hint": {
+        "fr": "Compte les verbes conjugués un par un.",
+        "en": "Count the conjugated verbs one by one."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_fr_function"
+      }
+    },
+    {
+      "id": "francais.conjugaison.607",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "À table, une maman donne un ordre à sa fille.",
+        "en": "At the table, a mother gives an order to her daughter."
+      },
+      "prompt": {
+        "fr": "Quelle forme de l’impératif est bien écrite ?",
+        "en": "Which imperative form is written correctly?"
+      },
+      "hint": {
+        "fr": "Pour les verbes en -er, la forme « tu » de l’impératif perd son s final.",
+        "en": "For verbs in -er, the « tu » imperative form loses its final s."
+      },
+      "explain": {
+        "fr": "À l’impératif, « manger » donne « mange » à la deuxième personne du singulier, sans s.",
+        "en": "In the imperative, « manger » gives « mange » in the second person singular, without an s."
+      },
+      "tags": [
+        "verbs",
+        "imperatif"
+      ],
+      "retry_hint": {
+        "fr": "Compare avec « tu manges » : que perd-on ?",
+        "en": "Compare with « tu manges »: what is lost?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Manges ta soupe !",
+            "en": "Manges ta soupe !"
+          },
+          "misconception": "mis_fr_spelling"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Mange ta soupe !",
+            "en": "Mange ta soupe !"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Mangeons ta soupe !",
+            "en": "Mangeons ta soupe !"
+          },
+          "misconception": "mis_fr_tense"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.conjugaison.608",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "L’entraîneur prépare le départ de l’équipe.",
+        "en": "The coach gets the team ready to leave."
+      },
+      "prompt": {
+        "fr": "Complète : « Il faut que nous ___ prêts à huit heures. »",
+        "en": "Complete: « Il faut que nous ___ prêts à huit heures. »"
+      },
+      "hint": {
+        "fr": "Après « il faut que », le verbe se met au subjonctif présent.",
+        "en": "After « il faut que », the verb takes the present subjunctive."
+      },
+      "explain": {
+        "fr": "Le subjonctif présent du verbe être avec « nous » s’écrit « soyons ».",
+        "en": "The present subjunctive of être with « nous » is written « soyons »."
+      },
+      "tags": [
+        "verbs",
+        "subjonctif"
+      ],
+      "retry_hint": {
+        "fr": "Quelle forme n’est ni au présent ni au futur ?",
+        "en": "Which form is neither present nor future?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "sommes",
+            "en": "sommes"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "serons",
+            "en": "serons"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "soyons",
+            "en": "soyons"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lexique.607",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un dictionnaire des contraires est ouvert sur la table.",
+        "en": "A dictionary of opposites is open on the table."
+      },
+      "prompt": {
+        "fr": "Quel mot est le contraire de « généreux » ?",
+        "en": "Which word is the opposite of « généreux »?"
+      },
+      "hint": {
+        "fr": "Un contraire exprime l’idée inverse : celui qui ne veut jamais partager.",
+        "en": "An opposite expresses the reverse idea: the one who never wants to share."
+      },
+      "explain": {
+        "fr": "« Avare » désigne quelqu’un qui garde tout pour lui, le contraire de généreux.",
+        "en": "« Avare » names someone who keeps everything, the opposite of generous."
+      },
+      "tags": [
+        "vocabulary",
+        "antonyms"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le mot qui dit « ne donne jamais ».",
+        "en": "Look for the word that says « never gives »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "prodigue",
+            "en": "lavish"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "avare",
+            "en": "stingy"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "riche",
+            "en": "rich"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.lexique.608",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un jeu de familles de mots a un intrus.",
+        "en": "A word-family game has an odd one out."
+      },
+      "prompt": {
+        "fr": "Quel mot n’est pas de la famille du mot « chant » ?",
+        "en": "Which word is not from the family of the word « chant »?"
+      },
+      "hint": {
+        "fr": "Les mots de la même famille partagent le même radical et le même sens.",
+        "en": "Words of the same family share the same root and the same meaning."
+      },
+      "explain": {
+        "fr": "« Chanteur » et « enchanter » viennent de chant, mais « champ » n’a pas la même origine.",
+        "en": "« Chanteur » and « enchanter » come from chant, but « champ » does not have the same origin."
+      },
+      "tags": [
+        "vocabulary",
+        "word-family"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot ne parle pas de musique ?",
+        "en": "Which word does not talk about music?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "chanteur",
+            "en": "singer"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "champ",
+            "en": "field"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "enchanter",
+            "en": "to delight"
+          },
+          "misconception": "mis_fr_word_parts"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.inference.607",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "« Encore toi ! » soupire Malo en voyant son petit frère entrer sans frapper. Il referme son cahier d’un geste sec.",
+        "en": "« You again! » sighs Malo as he sees his little brother come in without knocking. He closes his notebook with a sharp move."
+      },
+      "prompt": {
+        "fr": "Que montre la réaction de Malo ?",
+        "en": "What does Malo’s reaction show?"
+      },
+      "hint": {
+        "fr": "Observe ce qu’il dit, son soupir et le geste qu’il fait.",
+        "en": "Look at what he says, his sigh and the move he makes."
+      },
+      "explain": {
+        "fr": "Le soupir, les mots et le cahier refermé sèchement montrent qu’il est agacé d’être dérangé.",
+        "en": "The sigh, the words and the notebook closed sharply show he is annoyed at being disturbed."
+      },
+      "tags": [
+        "reading",
+        "inference",
+        "feelings"
+      ],
+      "retry_hint": {
+        "fr": "Les gestes de Malo sont-ils doux ou secs ?",
+        "en": "Are Malo’s actions gentle or sharp?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il est ravi de la visite.",
+            "en": "He is delighted by the visit."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il est agacé d’être dérangé.",
+            "en": "He is annoyed to be disturbed."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il a peur de son frère.",
+            "en": "He is afraid of his brother."
+          },
+          "misconception": "mis_fr_inference"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.inference.608",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Au printemps, on recueille la sève de l’érable dans des seaux, puis on la fait bouillir longtemps pour obtenir le sirop. Il faut quarante litres de sève pour un seul litre de sirop.",
+        "en": "In spring, maple sap is collected in buckets, then boiled for a long time to make syrup. It takes forty liters of sap for a single liter of syrup."
+      },
+      "prompt": {
+        "fr": "Pourquoi le sirop d’érable coûte-t-il cher ?",
+        "en": "Why is maple syrup expensive?"
+      },
+      "hint": {
+        "fr": "Compare la quantité de sève au départ et la quantité de sirop à la fin.",
+        "en": "Compare the amount of sap at the start with the amount of syrup at the end."
+      },
+      "explain": {
+        "fr": "Il faut beaucoup de sève et de temps pour en faire très peu : le sirop est cher.",
+        "en": "It takes a lot of sap and time to make very little: the syrup is expensive."
+      },
+      "tags": [
+        "reading",
+        "inference",
+        "cause"
+      ],
+      "retry_hint": {
+        "fr": "Que devient la sève quand on la fait bouillir ?",
+        "en": "What happens to the sap when it is boiled?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Parce que les érables sont rares en hiver.",
+            "en": "Because maple trees are rare in winter."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Parce que le sirop se fabrique en été.",
+            "en": "Because syrup is made in summer."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Parce qu’il faut beaucoup de sève pour en faire peu.",
+            "en": "Because it takes a lot of sap to make little."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
     }
   ]
 }
