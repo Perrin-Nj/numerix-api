@@ -366,6 +366,48 @@
       }
     },
     {
+      "code": "mis_en_past_form",
+      "desc": {
+        "fr": "Se trompe sur le passé d'un verbe anglais",
+        "en": "Gets the past form of an English verb wrong"
+      }
+    },
+    {
+      "code": "mis_en_comparative",
+      "desc": {
+        "fr": "Se trompe sur more, er ou est",
+        "en": "Gets more, er or est wrong"
+      }
+    },
+    {
+      "code": "mis_en_modal",
+      "desc": {
+        "fr": "Confond can, must, might et should",
+        "en": "Mixes up can, must, might and should"
+      }
+    },
+    {
+      "code": "mis_en_question_form",
+      "desc": {
+        "fr": "Place mal le verbe dans la question",
+        "en": "Puts the verb in the wrong place in a question"
+      }
+    },
+    {
+      "code": "mis_en_continuous",
+      "desc": {
+        "fr": "Confond présent simple et présent continu",
+        "en": "Mixes up simple and continuous present"
+      }
+    },
+    {
+      "code": "mis_en_detail_missed",
+      "desc": {
+        "fr": "Oublie un détail du texte",
+        "en": "Misses a detail of the text"
+      }
+    },
+    {
       "code": "mis_fr_letter",
       "desc": {
         "fr": "Confond une lettre avec une autre",
@@ -419,6 +461,62 @@
       "desc": {
         "fr": "Oublie les petits mots d’une phrase",
         "en": "Forgets the small words of a sentence"
+      }
+    },
+    {
+      "code": "mis_fr_participle",
+      "desc": {
+        "fr": "Oublie d’accorder le participe passé ou l’accorde à tort",
+        "en": "Forgets to agree the past participle or agrees it wrongly"
+      }
+    },
+    {
+      "code": "mis_fr_tense",
+      "desc": {
+        "fr": "Confond deux temps de conjugaison",
+        "en": "Mixes up two verb tenses"
+      }
+    },
+    {
+      "code": "mis_fr_homophone",
+      "desc": {
+        "fr": "Confond deux mots qui se prononcent pareil",
+        "en": "Mixes up two words that sound the same"
+      }
+    },
+    {
+      "code": "mis_fr_word_parts",
+      "desc": {
+        "fr": "Se trompe sur le radical, le préfixe ou le suffixe",
+        "en": "Gets the root, prefix or suffix wrong"
+      }
+    },
+    {
+      "code": "mis_fr_figurative",
+      "desc": {
+        "fr": "Prend un sens figuré au sens propre, ou l’inverse",
+        "en": "Reads a figurative sense as literal, or the reverse"
+      }
+    },
+    {
+      "code": "mis_fr_inference",
+      "desc": {
+        "fr": "Choisit une idée que le texte ne permet pas de déduire",
+        "en": "Picks an idea the text does not support"
+      }
+    },
+    {
+      "code": "mis_fr_main_idea",
+      "desc": {
+        "fr": "Prend un détail pour l’idée principale",
+        "en": "Takes a detail for the main idea"
+      }
+    },
+    {
+      "code": "mis_fr_function",
+      "desc": {
+        "fr": "Confond la fonction ou la nature d’un groupe de mots",
+        "en": "Mixes up the function or word class of a group of words"
       }
     }
   ]
