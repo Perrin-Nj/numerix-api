@@ -85,6 +85,7 @@ type Graph struct {
 	bank        map[string]int         // "world|skill" -> published bank questions
 	bankGrade   map[string]map[int]int // "world|skill" -> published questions per question grade
 	questWorlds map[string][]string    // skill -> worlds that have a quest for it (any number of questions)
+	worldMax    map[string]int         // world -> worlds.grade_max (grade-true caps for a grade 5 or 6 child)
 	bankOnly    map[string]bool        // worlds that play only their written questions: no generated chapter, no school-year or prerequisite lock
 }
 
@@ -103,6 +104,50 @@ func (gr *Graph) SetBank(entries []BankEntry) {
 	gr.mu.Lock()
 	defer gr.mu.Unlock()
 	gr.bank, gr.bankGrade, gr.questWorlds = bank, byGrade, qw
+}
+
+// SetWorldGradeMax records worlds.grade_max per world (called with the bank overlay).
+func (gr *Graph) SetWorldGradeMax(m map[string]int) {
+	gr.mu.Lock()
+	defer gr.mu.Unlock()
+	gr.worldMax = m
+}
+
+// EffectiveGrade is the school year a child is served in a world: the child's own year, except that from grade 5 on
+// it is capped at the world's grade_max (a grade 6 child of a grade 4 world plays year 4).
+func (gr *Graph) EffectiveGrade(world string, grade int) int {
+	gr.mu.RLock()
+	defer gr.mu.RUnlock()
+	return gr.effGrade(world, grade)
+}
+
+// WorldGradeMax is worlds.grade_max of a world (0 when unknown).
+func (gr *Graph) WorldGradeMax(world string) int {
+	gr.mu.RLock()
+	defer gr.mu.RUnlock()
+	return gr.worldMax[world]
+}
+
+func (gr *Graph) effGrade(world string, grade int) int {
+	if m := gr.worldMax[world]; grade >= 5 && m > 0 && gr.gradeWindow.Load() {
+		return min(grade, m)
+	}
+	return grade
+}
+
+// GradeFloor is the lowest question year served to a grade 5 or 6 child in grade-true play: one below the effective
+// grade. 0 (no floor) for grades 1 to 4 and when grade-true play is off.
+func (gr *Graph) GradeFloor(world string, grade int) int {
+	gr.mu.RLock()
+	defer gr.mu.RUnlock()
+	return gr.gradeFloor(world, grade)
+}
+
+func (gr *Graph) gradeFloor(world string, grade int) int {
+	if grade < 5 || !gr.gradeWindow.Load() {
+		return 0
+	}
+	return max(0, gr.effGrade(world, grade)-1)
 }
 
 // implemented reports whether a skill can be played: a generator exists, or some world has enough bank questions.
@@ -203,8 +248,13 @@ func (gr *Graph) bankFor(world, id string, grade int) int {
 // bankIn counts the bank questions of a quest for a school year, with or without the grade window.
 func (gr *Graph) bankIn(world, id string, grade int, window bool) int {
 	n := 0
+	floor := gr.gradeFloor(world, grade) // grade 5 and 6: never below the year before the effective grade, window or not
+	grade = gr.effGrade(world, grade)
+	if floor > 0 {
+		window = true
+	}
 	for g, c := range gr.bankGrade[world+"|"+id] {
-		if g <= grade && (!window || g >= grade-1) { // grade-true: this year and the one before only
+		if g <= grade && (!window || g >= grade-1) && g >= floor { // grade-true: this year and the one before only
 			n += c
 		}
 	}

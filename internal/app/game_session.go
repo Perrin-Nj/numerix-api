@@ -516,13 +516,16 @@ func paramsHash(skill, statement string) string {
 func (s *Server) pickQuestion(ctx context.Context, tx *sql.Tx, sessionID, childID, world, skill string, grade int, avoidShape string) (id, shape string, err error) {
 	now := plTS(s.game().now())
 	var curated bool
-	if sceneOnlyWorld(s.plConfig(ctx), world) { // only approved scene questions; ok is false when the world has none, then it plays as before
+	if sceneOnlyWorld(s.plConfig(ctx), world) { // only approved scene questions, never a plain one
 		var reserved bool
 		if id, shape, reserved, curated, err = s.pickSceneOnly(ctx, tx, sessionID, childID, world, skill, grade, avoidShape); err != nil {
 			return "", "", err
 		}
 		if reserved {
 			return id, shape, nil
+		}
+		if !curated { // no approved scene question for this child: a locked chapter (409), not a fall-through to plain questions
+			return "", "", plConflict("no_question_available", "No question is available for this chapter yet.")
 		}
 	}
 	if !curated {
@@ -552,7 +555,7 @@ func (s *Server) pickQuestion(ctx context.Context, tx *sql.Tx, sessionID, childI
 // bankOnlyWorlds are the worlds whose questions all come from the written bank (each has its own diagram and reaction).
 // When a child has seen every bank question of a skill there, an old one is served again; a generated question,
 // which has no matching diagram or reaction, is only the last resort.
-var bankOnlyWorlds = []string{"echecs", "medecine", "espace"}
+var bankOnlyWorlds = []string{"echecs", "medecine", "espace", "histoires", "english", "francais"}
 
 // reserveBank serves again the least recently seen bank question of this skill in this world (ok false when the child has seen none).
 func (s *Server) reserveBank(ctx context.Context, tx *sql.Tx, sessionID string, grade int, childID, world, skill, avoidShape, now string) (id, shape string, ok bool, err error) {
@@ -617,8 +620,8 @@ func (s *Server) pickGenerated(ctx context.Context, tx *sql.Tx, sessionID string
 	case errors.Is(gerr, engine.ErrNoFreshProblem), errors.Is(gerr, engine.ErrNotImplemented):
 		// 3. everything seen, or no generator for this skill: re-serve the oldest question of this world, preferring another shape
 		err = tx.QueryRowContext(ctx, `SELECT q.id, q.shape FROM questions q JOIN child_questions cq ON cq.question_id = q.id
-			WHERE q.skill_id = ? AND cq.child_id = ? AND (q.origin = 'generated' OR q.bank_id IN (SELECT id FROM bank_questions WHERE world_id = ?))
-			ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 1`, skill, childID, world, avoidShape).Scan(&id, &shape)
+			WHERE q.skill_id = ? AND cq.child_id = ? AND (q.origin = 'generated' OR q.bank_id IN (SELECT id FROM bank_questions WHERE world_id = ? AND grade >= ?))
+			ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 1`, skill, childID, world, g.graph.GradeFloor(world, grade), avoidShape).Scan(&id, &shape)
 		if errors.Is(err, sql.ErrNoRows) {
 			return "", "", false, plConflict("no_question_available", "No question is available for this chapter yet.")
 		}
@@ -639,9 +642,9 @@ func (s *Server) pickGenerated(ctx context.Context, tx *sql.Tx, sessionID string
 func (s *Server) reserveBankGradeTrue(ctx context.Context, tx *sql.Tx, sessionID string, grade int, childID, world, skill, avoidShape, now string) (id, shape string, ok bool, err error) {
 	rows, err := tx.QueryContext(ctx, `SELECT q.id, q.shape, b.grade, COALESCE(json_extract(b.content_json, '$.style'), '')
 		FROM questions q JOIN child_questions cq ON cq.question_id = q.id JOIN bank_questions b ON b.id = q.bank_id
-		WHERE q.skill_id = ? AND cq.child_id = ? AND b.world_id = ? AND b.status = 'published' AND b.grade <= ?
+		WHERE q.skill_id = ? AND cq.child_id = ? AND b.world_id = ? AND b.status = 'published' AND b.grade <= ? AND b.grade >= ?
 		  AND q.id NOT IN (SELECT question_id FROM beats WHERE session_id = ?)
-		ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 60`, skill, childID, world, grade, sessionID, avoidShape)
+		ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 60`, skill, childID, world, s.game().graph.EffectiveGrade(world, grade), s.game().graph.GradeFloor(world, grade), sessionID, avoidShape)
 	if err != nil {
 		return "", "", false, err
 	}
