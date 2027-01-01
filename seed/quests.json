@@ -2195,6 +2195,188 @@
       "target_count": 6
     },
     {
+      "id": "english.past5",
+      "world": "english",
+      "ord": 1,
+      "skill": "ARI-SEN-A08",
+      "name": {
+        "fr": "Le passé en anglais",
+        "en": "The past in English"
+      },
+      "goal": {
+        "fr": "Ranger les mots des phrases au passé",
+        "en": "Order the words of past sentences"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "english.words5",
+      "world": "english",
+      "ord": 2,
+      "skill": "ARI-SEN-A03",
+      "name": {
+        "fr": "Verbes du passé",
+        "en": "Past verbs"
+      },
+      "goal": {
+        "fr": "Choisir le bon verbe au passé",
+        "en": "Choose the right past verb"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "english.past5"
+    },
+    {
+      "id": "english.text5",
+      "world": "english",
+      "ord": 3,
+      "skill": "ARI-SEN-A02c",
+      "name": {
+        "fr": "Lire et compter",
+        "en": "Read and count"
+      },
+      "goal": {
+        "fr": "Lire un petit texte et compter les détails",
+        "en": "Read a short text and count the details"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.words5"
+    },
+    {
+      "id": "english.compare5",
+      "world": "english",
+      "ord": 4,
+      "skill": "ARI-SEN-A07",
+      "name": {
+        "fr": "Comparer",
+        "en": "Compare"
+      },
+      "goal": {
+        "fr": "Comparer avec more, than et the most",
+        "en": "Compare with more, than and the most"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.text5"
+    },
+    {
+      "id": "english.present6",
+      "world": "english",
+      "ord": 1,
+      "skill": "ARI-SEN-A08",
+      "name": {
+        "fr": "Maintenant ou toujours",
+        "en": "Now or always"
+      },
+      "goal": {
+        "fr": "Choisir entre présent simple et continu",
+        "en": "Choose between simple and continuous present"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "english.words6",
+      "world": "english",
+      "ord": 2,
+      "skill": "ARI-SEN-A03",
+      "name": {
+        "fr": "Les petits mots utiles",
+        "en": "Helpful small words"
+      },
+      "goal": {
+        "fr": "Choisir can, must, might et should",
+        "en": "Choose can, must, might and should"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.present6"
+    },
+    {
+      "id": "english.text6",
+      "world": "english",
+      "ord": 3,
+      "skill": "ARI-SEN-A02c",
+      "name": {
+        "fr": "Lire de près",
+        "en": "Close reading"
+      },
+      "goal": {
+        "fr": "Lire un texte et calculer les détails",
+        "en": "Read a text and work out the details"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.words6"
+    },
+    {
+      "id": "english.compare6",
+      "world": "english",
+      "ord": 4,
+      "skill": "ARI-SEN-A07",
+      "name": {
+        "fr": "Mieux comparer",
+        "en": "Compare better"
+      },
+      "goal": {
+        "fr": "Comparer avec as, than et the most",
+        "en": "Compare with as, than and the most"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "english.text6"
+    },
+    {
       "id": "histoires.kente",
       "world": "histoires",
       "ord": 1,
