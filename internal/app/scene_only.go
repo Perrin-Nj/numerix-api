@@ -50,7 +50,7 @@ func (s *Server) sceneRows(ctx context.Context, tx *sql.Tx, sessionID, childID, 
 }
 
 // pickSceneOnly chooses a scene question for a scene-only world. ok is false when the world has no approved scene
-// question at all (the caller then plays the world as before). reserved is true when the child had seen it already.
+// question at all or none in the child's year window (the caller then refuses the chapter, never serves a plain question). reserved is true when the child had seen it already.
 // Order of preference: never seen before re-served; inside each, this skill in the grade window, this skill at or
 // below the grade, any skill of the world in the window, at or below the grade, then any year.
 func (s *Server) pickSceneOnly(ctx context.Context, tx *sql.Tx, sessionID, childID, world, skill string, grade int, avoidShape string) (id, shape string, reserved, ok bool, err error) {
@@ -60,24 +60,30 @@ func (s *Server) pickSceneOnly(ctx context.Context, tx *sql.Tx, sessionID, child
 	}
 	// Fail closed above grade 4: scene content tops out at the highest year the world has, so a g5/g6 child is
 	// ranked as a child of that year (never widened to a lower tier). Grades 1 to 4 are untouched.
+	floor := s.game().graph.GradeFloor(world, grade) // grade 5 and 6: no question below the year before the effective grade
 	if grade > 4 {
-		top := 4
-		for _, r := range all {
-			top = max(top, r.Grade)
+		if wm := s.game().graph.WorldGradeMax(world); wm > 0 {
+			grade = min(grade, wm) // the world's own top year (worlds.grade_max), not the top of what is approved
+		} else {
+			top := 4
+			for _, r := range all {
+				top = max(top, r.Grade)
+			}
+			grade = min(grade, top)
 		}
-		grade = min(grade, top)
 	}
 	lo := 0
 	cfg := s.plConfig(ctx)
 	if cfg.GradeWindow && s.game().graph.WindowFor(world, grade) {
 		lo = grade - 1
 	}
+	lo = max(lo, floor)
 	tiers := []func(r sceneRow) bool{
 		func(r sceneRow) bool { return r.skill == skill && r.Grade >= lo && r.Grade <= grade },
-		func(r sceneRow) bool { return r.skill == skill && r.Grade <= grade },
+		func(r sceneRow) bool { return r.skill == skill && r.Grade >= floor && r.Grade <= grade },
 		func(r sceneRow) bool { return r.Grade >= lo && r.Grade <= grade },
-		func(r sceneRow) bool { return r.Grade <= grade },
-		func(r sceneRow) bool { return true },
+		func(r sceneRow) bool { return r.Grade >= floor && r.Grade <= grade },
+		func(r sceneRow) bool { return r.Grade >= floor },
 	}
 	pick := func(keep func(sceneRow) bool) []sceneRow {
 		var out []sceneRow
@@ -102,7 +108,7 @@ func (s *Server) pickSceneOnly(ctx context.Context, tx *sql.Tx, sessionID, child
 		for i, r := range pool {
 			cands[i] = r.Candidate
 		}
-		best, found := contentdb.RankGrade(cands, childID, avoidShape, contentdb.TargetDifficulty(mastery), grade, served)
+		best, found := contentdb.RankGradeFloor(cands, childID, avoidShape, contentdb.TargetDifficulty(mastery), grade, served, floor)
 		if !found {
 			continue
 		}

@@ -114,6 +114,10 @@ func TestBulkFreeAndEndFree(t *testing.T) {
 		t.Fatalf("again: %v", r)
 	}
 	_, m = call2(body([]string{p}, "end_free", 0, ""))
+	if r := resultOf(m, p); r["status"] != "skipped" || r["reason"] != "would_block" { // expired period: ending the grant would block the family
+		t.Fatalf("end must not block: %v", r)
+	}
+	_, m = call2(`{"parent_ids":["` + p + `"],"action":"end_free","force_block":true}`)
 	if r := resultOf(m, p); r["status"] != "ok" {
 		t.Fatalf("end: %v", r)
 	}

@@ -1287,6 +1287,94 @@
       ],
       "style": "any",
       "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "mesure",
+      "skill": "MES-A05a",
+      "difficulty_range": [
+        2,
+        3
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-A07a",
+      "difficulty_range": [
+        2,
+        4
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B07",
+      "difficulty_range": [
+        3,
+        4
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C03a",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 6,
+      "strand": "mesure",
+      "skill": "MES-B01b",
+      "difficulty_range": [
+        2,
+        4
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-A08",
+      "difficulty_range": [
+        2,
+        5
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B03",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
+    },
+    {
+      "grade": 6,
+      "strand": "probabilite",
+      "skill": "PRO-08a",
+      "difficulty_range": [
+        4,
+        5
+      ],
+      "style": "context",
+      "source_ref": "grades 5 and 6 extension, histoires"
     }
   ],
   "schema": 1
