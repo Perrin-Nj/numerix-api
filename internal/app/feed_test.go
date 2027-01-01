@@ -349,3 +349,15 @@ func TestGiftHomeAndQuest(t *testing.T) {
 		t.Fatalf("home of a sibling: %d", code)
 	}
 }
+
+// The home screen shows at most four recent cards, however many the child owns.
+func TestHomeRecentCardsCapped(t *testing.T) {
+	f := newFeedFixture(t, true)
+	for i := 0; i < 9; i++ {
+		f.sql(t, `INSERT INTO collection (child_id, card_id, json, acquired_at) VALUES ('11111111-1111-4111-8111-111111111111', ?, '{}', ?)`, fmt.Sprintf("card-%d", i), fmt.Sprintf("2026-01-0%dT00:00:00Z", i+1))
+	}
+	_, home := f.call(t, "GET", "/v1/children/11111111-1111-4111-8111-111111111111/home", f.childTok, "")
+	if n := len(home["recent_cards"].([]any)); n != 4 {
+		t.Fatalf("recent_cards = %d, want 4", n)
+	}
+}

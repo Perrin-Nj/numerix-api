@@ -930,7 +930,7 @@ func (a *API) coverage(w http.ResponseWriter, r *http.Request) {
 		for g, n := range c.ByGrade {
 			wc.ByGrade[g] += n
 		}
-		for g := max(1, c.GradeMin); g <= min(4, c.GradeMax); g++ {
+		for g := max(1, c.GradeMin); g <= min(6, c.GradeMax); g++ {
 			served[c.World][g] = true
 		}
 	}

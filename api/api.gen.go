@@ -1404,7 +1404,7 @@ type Child struct {
 	DisplayName   string   `json:"display_name"`
 	FavoriteWorld *WorldId `json:"favorite_world,omitempty"`
 
-	// Grade Quebec primary year covered today
+	// Grade Quebec primary year covered (1 to 6)
 	Grade               int                `json:"grade"`
 	HasPin              bool               `json:"has_pin"`
 	Id                  openapi_types.UUID `json:"id"`

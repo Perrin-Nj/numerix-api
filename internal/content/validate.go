@@ -1211,7 +1211,7 @@ func (e *Env) GradeQuota(world string, qs []*Question, quests []Quest, strict bo
 	served := map[int]bool{}
 	for _, qu := range quests {
 		if qu.World == world {
-			for g := max(1, qu.GradeMin); g <= min(4, qu.GradeMax); g++ {
+			for g := max(1, qu.GradeMin); g <= min(6, qu.GradeMax); g++ {
 				served[g] = true
 			}
 		}
@@ -1223,7 +1223,7 @@ func (e *Env) GradeQuota(world string, qs []*Question, quests []Quest, strict bo
 		}
 	}
 	var out []Issue
-	for g := 1; g <= 4; g++ {
+	for g := 1; g <= 6; g++ {
 		if served[g] && count[g] < GradeQuotaMin {
 			out = append(out, Issue{Code: "world_grade_quota", Field: world, Warning: !strict,
 				Message: fmt.Sprintf("grade %d has %d published questions, the quota is %d", g, count[g], GradeQuotaMin)})

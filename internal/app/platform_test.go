@@ -95,11 +95,18 @@ func TestPlatformFullFlow(t *testing.T) {
 	}{
 		{"empty name", map[string]any{"display_name": " ", "grade": 2, "avatar_id": "fox"}},
 		{"grade 9", map[string]any{"display_name": "Zoé", "grade": 9, "avatar_id": "fox"}},
+		{"grade 7", map[string]any{"display_name": "Zoé", "grade": 7, "avatar_id": "fox"}},
 		{"pin letters", map[string]any{"display_name": "Zoé", "grade": 2, "avatar_id": "fox", "pin": "12ab"}},
 		{"bad zone", map[string]any{"display_name": "Zoé", "grade": 2, "avatar_id": "fox", "timezone": "Mars/Base"}},
 	} {
 		code, body, _ = plCall(t, h, "POST", "/v1/children", tok, c.in)
 		plWant(t, code, body, 422, c.name)
+	}
+	for _, g := range []int{5, 6} { // B1: years 5 and 6 are accepted
+		code, _, _ = plCall(t, h, "POST", "/v1/children", tok, map[string]any{"display_name": "Yu", "grade": g, "avatar_id": "fox"})
+		if code != 201 {
+			t.Fatalf("grade %d create: %d", g, code)
+		}
 	}
 	code, kid, _ := plCall(t, h, "POST", "/v1/children", tok, map[string]any{"display_name": "Zoé", "grade": 3, "avatar_id": "fox", "pin": "1234"})
 	plWant(t, code, kid, 201, "create child")
@@ -114,7 +121,7 @@ func TestPlatformFullFlow(t *testing.T) {
 	plWant(t, code, nopin, 201, "create second child")
 	code, list, _ := plCall(t, h, "GET", "/v1/children", tok, nil)
 	plWant(t, code, list, 200, "list")
-	if n := len(list["items"].([]any)); n != 2 {
+	if n := len(list["items"].([]any)); n != 4 {
 		t.Fatalf("items %d", n)
 	}
 

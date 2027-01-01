@@ -219,3 +219,27 @@ func TestApprovedPoolPerGrade(t *testing.T) {
 		t.Fatalf("a grade has no approved scene question: %v", per)
 	}
 }
+
+// Fail closed: a grade 5 or 6 child of a scene-only world is served approved scene questions of the world's highest
+// year (4 today), never a crash, never a plain question, never a year above the bank.
+func TestSceneOnlyAboveGrade4ServesTopYear(t *testing.T) {
+	if testing.Short() {
+		t.Skip("simulation")
+	}
+	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
+	for _, world := range []string{"espace", "echecs", "medecine"} {
+		for _, grade := range []int{5, 6} {
+			r := playScenes(t, f, grade, world, 30)
+			if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 30 || r.plain > 0 {
+				t.Fatalf("%s grade %d: %d beats, plain=%d %v", world, grade, r.beats, r.plain, r.problems)
+			}
+			for id := range r.ids {
+				var g int
+				_ = f.s.Store.R.QueryRow(`SELECT grade FROM bank_questions WHERE id = ?`, id).Scan(&g)
+				if g > 4 {
+					t.Fatalf("%s grade %d child got a grade %d question", world, grade, g)
+				}
+			}
+		}
+	}
+}

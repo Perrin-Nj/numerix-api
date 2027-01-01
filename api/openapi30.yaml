@@ -555,7 +555,7 @@ paths:
           schema:
             type: integer
             minimum: 1
-            maximum: 4
+            maximum: 6
         - name: implemented
           in: query
           description: Only skills that can be played today (a generator exists or at least 8 published bank questions)
@@ -3173,8 +3173,8 @@ components:
         grade:
           type: integer
           minimum: 1
-          maximum: 4
-          description: Quebec primary year covered today
+          maximum: 6
+          description: Quebec primary year covered (1 to 6)
         avatar_id:
           type: string
         has_pin:
@@ -3221,7 +3221,7 @@ components:
         grade:
           type: integer
           minimum: 1
-          maximum: 4
+          maximum: 6
         avatar_id:
           type: string
         timezone:
@@ -3238,7 +3238,7 @@ components:
         grade:
           type: integer
           minimum: 1
-          maximum: 4
+          maximum: 6
         avatar_id:
           type: string
         onboarding_completed:

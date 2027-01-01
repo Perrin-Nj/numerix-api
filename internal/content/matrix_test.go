@@ -66,7 +66,7 @@ func TestMatrixShapeAndGraphDiffs(t *testing.T) {
 	seen := map[[2]any]bool{}
 	var diffs []string
 	for _, r := range rows {
-		if r.Grade < 1 || r.Grade > 4 || r.Diff[0] < 1 || r.Diff[1] > 5 || r.Diff[0] > r.Diff[1] || !slices.Contains([]string{"drill", "context", "any"}, r.Style) || r.Source == "" || r.Strand == "" {
+		if r.Grade < 1 || r.Grade > 6 || r.Diff[0] < 1 || r.Diff[1] > 5 || r.Diff[0] > r.Diff[1] || !slices.Contains([]string{"drill", "context", "any"}, r.Style) || r.Source == "" || r.Strand == "" {
 			t.Errorf("bad row %+v", r)
 		}
 		if r.Style == "drill" && r.Grade > 2 {

@@ -209,6 +209,10 @@ func (f *Files) Validate(g *engine.Graph) []content.Issue {
 				is.Field = qf.Name + ":" + is.Field
 				out = append(out, is)
 			}
+			for _, is := range env.GradeRamp(qf.World, qf.Questions, f.Quests) {
+				is.Field = qf.Name + ":" + is.Field
+				out = append(out, is)
+			}
 		}
 	}
 	out = append(out, env.ValidateSet(all)...)
