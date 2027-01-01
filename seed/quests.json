@@ -2375,6 +2375,904 @@
       "grade_min": 3,
       "grade_max": 4,
       "target_count": 6
+    },
+    {
+      "id": "medecine.flacons",
+      "world": "medecine",
+      "ord": 1,
+      "skill": "MES-E03",
+      "name": {
+        "fr": "Les flacons de la clinique",
+        "en": "Clinic bottles"
+      },
+      "goal": {
+        "fr": "Passer des litres aux mL et comparer des volumes",
+        "en": "Go from litres to mL and compare volumes"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "medecine.mesures",
+      "world": "medecine",
+      "ord": 2,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Les mesures au centième",
+        "en": "Measures to the hundredth"
+      },
+      "goal": {
+        "fr": "Additionner et soustraire des décimaux (L, kg, cm)",
+        "en": "Add and subtract decimals (L, kg, cm)"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "medecine.parts",
+      "world": "medecine",
+      "ord": 3,
+      "skill": "ARI-SEN-B10",
+      "name": {
+        "fr": "Les parts de sirop",
+        "en": "Parts of syrup"
+      },
+      "goal": {
+        "fr": "Comparer et ranger des fractions de même dénominateur",
+        "en": "Compare and order fractions with the same denominator"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "medecine.rythme",
+      "world": "medecine",
+      "ord": 4,
+      "skill": "MES-G02",
+      "name": {
+        "fr": "Le rythme des soins",
+        "en": "The care schedule"
+      },
+      "goal": {
+        "fr": "Horaires, durées et prises régulières",
+        "en": "Schedules, durations and regular doses"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "medecine.dosage",
+      "world": "medecine",
+      "ord": 1,
+      "skill": "ARI-OPE-A08",
+      "name": {
+        "fr": "Les doses en proportion",
+        "en": "Doses in proportion"
+      },
+      "goal": {
+        "fr": "Rapports et parts égales : trouver le terme manquant",
+        "en": "Ratios and equal parts: find the missing term"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "medecine.balance",
+      "world": "medecine",
+      "ord": 2,
+      "skill": "MES-F03",
+      "name": {
+        "fr": "La grande balance",
+        "en": "The big scale"
+      },
+      "goal": {
+        "fr": "Passer des g aux kg et comparer des masses",
+        "en": "Go from g to kg and compare masses"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "medecine.fievre",
+      "world": "medecine",
+      "ord": 3,
+      "skill": "STA-03b",
+      "name": {
+        "fr": "Les courbes de température",
+        "en": "Temperature graphs"
+      },
+      "goal": {
+        "fr": "Lire une courbe, une hausse, une moyenne",
+        "en": "Read a graph, a rise, an average"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "medecine.chances",
+      "world": "medecine",
+      "ord": 4,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "Les chances du docteur",
+        "en": "The doctor’s chances"
+      },
+      "goal": {
+        "fr": "Dénombrer les résultats possibles",
+        "en": "Count the possible results"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "espace.planetes",
+      "world": "espace",
+      "ord": 1,
+      "skill": "ARI-SEN-C08",
+      "name": {
+        "fr": "Les planètes en décimaux",
+        "en": "Planets in decimals"
+      },
+      "goal": {
+        "fr": "Comparer et ranger des nombres décimaux sur les fiches des planètes",
+        "en": "Compare and order decimals on the planet cards"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "espace.ravitaillement",
+      "world": "espace",
+      "ord": 2,
+      "skill": "ARI-SEN-B03",
+      "name": {
+        "fr": "Le ravitaillement en fractions",
+        "en": "Supplies in fractions"
+      },
+      "goal": {
+        "fr": "Trouver une fraction d’un groupe et un pourcentage simple",
+        "en": "Find a fraction of a group and a simple percent"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "espace.sondes",
+      "world": "espace",
+      "ord": 3,
+      "skill": "ARI-OPE-C02a",
+      "name": {
+        "fr": "Les sondes et les décimaux",
+        "en": "Probes and decimals"
+      },
+      "goal": {
+        "fr": "Additionner et soustraire des décimaux avec les sondes",
+        "en": "Add and subtract decimals with the probes"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "espace.champsolaire",
+      "world": "espace",
+      "ord": 4,
+      "skill": "MES-B01b",
+      "name": {
+        "fr": "Le champ solaire",
+        "en": "The solar field"
+      },
+      "goal": {
+        "fr": "Calculer des aires et des volumes sur la base",
+        "en": "Work out areas and volumes on the base"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "espace.galaxie",
+      "world": "espace",
+      "ord": 1,
+      "skill": "ARI-SEN-A10",
+      "name": {
+        "fr": "La carte de la galaxie",
+        "en": "The galaxy map"
+      },
+      "goal": {
+        "fr": "Situer de grands nombres et des nombres négatifs sur une droite",
+        "en": "Place big numbers and negative numbers on a line"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "espace.vitesse",
+      "world": "espace",
+      "ord": 2,
+      "skill": "ARI-SOP-A03a",
+      "name": {
+        "fr": "Vitesse et proportions",
+        "en": "Speed and proportions"
+      },
+      "goal": {
+        "fr": "Utiliser un rapport, une vitesse ou un pourcentage",
+        "en": "Use a ratio, a speed or a percent"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "espace.probabilite",
+      "world": "espace",
+      "ord": 3,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "La salle de jeux",
+        "en": "The game room"
+      },
+      "goal": {
+        "fr": "Dénombrer les résultats possibles d’une expérience",
+        "en": "Count the possible results of an experiment"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "espace.graphiques",
+      "world": "espace",
+      "ord": 4,
+      "skill": "STA-03b",
+      "name": {
+        "fr": "Les tableaux de mission",
+        "en": "The mission tables"
+      },
+      "goal": {
+        "fr": "Lire des graphiques et des tableaux de mission",
+        "en": "Read mission graphs and tables"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "francais.participe",
+      "world": "francais",
+      "ord": 1,
+      "skill": "ARI-SEN-B07",
+      "name": {
+        "fr": "Les participes passés",
+        "en": "The past participles"
+      },
+      "goal": {
+        "fr": "Accorder le participe passé avec être et avoir",
+        "en": "Agree the past participle with être and avoir"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "francais.temps",
+      "world": "francais",
+      "ord": 2,
+      "skill": "ARI-SEN-B10",
+      "name": {
+        "fr": "Le voyage des temps",
+        "en": "The journey of tenses"
+      },
+      "goal": {
+        "fr": "Reconnaître l’imparfait, le passé composé, le futur et le conditionnel",
+        "en": "Recognize the imparfait, passé composé, future and conditional"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "francais.participe"
+    },
+    {
+      "id": "francais.sens",
+      "world": "francais",
+      "ord": 3,
+      "skill": "ARI-OPE-C02a",
+      "name": {
+        "fr": "L’atelier du sens",
+        "en": "The meaning workshop"
+      },
+      "goal": {
+        "fr": "Préfixes, suffixes, homophones et sens figuré",
+        "en": "Prefixes, suffixes, homophones and figurative meaning"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "francais.temps"
+    },
+    {
+      "id": "francais.lecture",
+      "world": "francais",
+      "ord": 4,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Le carnet de lecture",
+        "en": "The reading notebook"
+      },
+      "goal": {
+        "fr": "Comprendre un texte : indices et idée principale",
+        "en": "Understand a text: clues and main idea"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "francais.sens"
+    },
+    {
+      "id": "francais.grammaire",
+      "world": "francais",
+      "ord": 1,
+      "skill": "ARI-SEN-C04",
+      "name": {
+        "fr": "La phrase en pièces",
+        "en": "The sentence in pieces"
+      },
+      "goal": {
+        "fr": "Trouver les compléments, les propositions et la nature des mots",
+        "en": "Find complements, clauses and word classes"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "francais.conjugaison",
+      "world": "francais",
+      "ord": 2,
+      "skill": "ARI-SEN-B05",
+      "name": {
+        "fr": "Le laboratoire des verbes",
+        "en": "The verb laboratory"
+      },
+      "goal": {
+        "fr": "Impératif, plus-que-parfait, subjonctif, passé simple et conditionnel",
+        "en": "Imperative, plus-que-parfait, subjunctive, passé simple and conditional"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "francais.grammaire"
+    },
+    {
+      "id": "francais.lexique",
+      "world": "francais",
+      "ord": 3,
+      "skill": "ARI-SEN-B06",
+      "name": {
+        "fr": "Le grand lexique",
+        "en": "The great lexicon"
+      },
+      "goal": {
+        "fr": "Familles de mots, synonymes, expressions et paronymes",
+        "en": "Word families, synonyms, expressions and paronyms"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "francais.conjugaison"
+    },
+    {
+      "id": "francais.inference",
+      "world": "francais",
+      "ord": 4,
+      "skill": "ARI-SEN-A13",
+      "name": {
+        "fr": "Le détective des textes",
+        "en": "The text detective"
+      },
+      "goal": {
+        "fr": "Lire entre les lignes, résumer et accorder avec soin",
+        "en": "Read between the lines, summarize and agree with care"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "francais.lexique"
+    },
+    {
+      "id": "english.past5",
+      "world": "english",
+      "ord": 1,
+      "skill": "ARI-SEN-A08",
+      "name": {
+        "fr": "Le passé en anglais",
+        "en": "The past in English"
+      },
+      "goal": {
+        "fr": "Ranger les mots des phrases au passé",
+        "en": "Order the words of past sentences"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "english.words5",
+      "world": "english",
+      "ord": 2,
+      "skill": "ARI-SEN-A03",
+      "name": {
+        "fr": "Verbes du passé",
+        "en": "Past verbs"
+      },
+      "goal": {
+        "fr": "Choisir le bon verbe au passé",
+        "en": "Choose the right past verb"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "english.past5"
+    },
+    {
+      "id": "english.text5",
+      "world": "english",
+      "ord": 3,
+      "skill": "ARI-SEN-A02c",
+      "name": {
+        "fr": "Lire et compter",
+        "en": "Read and count"
+      },
+      "goal": {
+        "fr": "Lire un petit texte et compter les détails",
+        "en": "Read a short text and count the details"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.words5"
+    },
+    {
+      "id": "english.compare5",
+      "world": "english",
+      "ord": 4,
+      "skill": "ARI-SEN-A07",
+      "name": {
+        "fr": "Comparer",
+        "en": "Compare"
+      },
+      "goal": {
+        "fr": "Comparer avec more, than et the most",
+        "en": "Compare with more, than and the most"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.text5"
+    },
+    {
+      "id": "english.present6",
+      "world": "english",
+      "ord": 1,
+      "skill": "ARI-SEN-A08",
+      "name": {
+        "fr": "Maintenant ou toujours",
+        "en": "Now or always"
+      },
+      "goal": {
+        "fr": "Choisir entre présent simple et continu",
+        "en": "Choose between simple and continuous present"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "english.words6",
+      "world": "english",
+      "ord": 2,
+      "skill": "ARI-SEN-A03",
+      "name": {
+        "fr": "Les petits mots utiles",
+        "en": "Helpful small words"
+      },
+      "goal": {
+        "fr": "Choisir can, must, might et should",
+        "en": "Choose can, must, might and should"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.present6"
+    },
+    {
+      "id": "english.text6",
+      "world": "english",
+      "ord": 3,
+      "skill": "ARI-SEN-A02c",
+      "name": {
+        "fr": "Lire de près",
+        "en": "Close reading"
+      },
+      "goal": {
+        "fr": "Lire un texte et calculer les détails",
+        "en": "Read a text and work out the details"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.words6"
+    },
+    {
+      "id": "english.compare6",
+      "world": "english",
+      "ord": 4,
+      "skill": "ARI-SEN-A07",
+      "name": {
+        "fr": "Mieux comparer",
+        "en": "Compare better"
+      },
+      "goal": {
+        "fr": "Comparer avec as, than et the most",
+        "en": "Compare with as, than and the most"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "english.text6"
+    },
+    {
+      "id": "histoires.kente",
+      "world": "histoires",
+      "ord": 1,
+      "skill": "MES-A05a",
+      "name": {
+        "fr": "Le kenté du Ghana",
+        "en": "Ghana kente cloth"
+      },
+      "goal": {
+        "fr": "Passer d’une unité de longueur à une autre",
+        "en": "Change between units of length"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "histoires.sacs",
+      "world": "histoires",
+      "ord": 2,
+      "skill": "ARI-OPE-A07a",
+      "name": {
+        "fr": "Les sacs de mil",
+        "en": "The millet bags"
+      },
+      "goal": {
+        "fr": "Multiplier et diviser de plus grands nombres",
+        "en": "Multiply and divide bigger numbers"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ],
+      "requires": "histoires.kente"
+    },
+    {
+      "id": "histoires.calebasses",
+      "world": "histoires",
+      "ord": 3,
+      "skill": "ARI-SEN-B07",
+      "name": {
+        "fr": "Les calebasses partagées",
+        "en": "The shared gourds"
+      },
+      "goal": {
+        "fr": "Comparer une fraction à 0, à 1/2 et à 1",
+        "en": "Compare a fraction to 0, 1/2 and 1"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "histoires.sacs"
+    },
+    {
+      "id": "histoires.balances",
+      "world": "histoires",
+      "ord": 4,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Les balances du marché",
+        "en": "The market scales"
+      },
+      "goal": {
+        "fr": "Additionner et soustraire des nombres décimaux",
+        "en": "Add and subtract decimal numbers"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.calebasses"
+    },
+    {
+      "id": "histoires.champs",
+      "world": "histoires",
+      "ord": 1,
+      "skill": "MES-B01b",
+      "name": {
+        "fr": "Les champs du village",
+        "en": "The village fields"
+      },
+      "goal": {
+        "fr": "Calculer l’aire de rectangles et de figures en L",
+        "en": "Find the area of rectangles and L shapes"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "histoires.paniers",
+      "world": "histoires",
+      "ord": 2,
+      "skill": "ARI-OPE-A08",
+      "name": {
+        "fr": "Les paniers de perles",
+        "en": "The bead baskets"
+      },
+      "goal": {
+        "fr": "Trouver le terme manquant d’une multiplication",
+        "en": "Find the missing number in a multiplication"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        5
+      ],
+      "requires": "histoires.champs"
+    },
+    {
+      "id": "histoires.groupes",
+      "world": "histoires",
+      "ord": 3,
+      "skill": "ARI-SEN-B03",
+      "name": {
+        "fr": "Les groupes de danseurs",
+        "en": "The dance groups"
+      },
+      "goal": {
+        "fr": "Trouver la fraction d’un groupe",
+        "en": "Find the fraction of a group"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.paniers"
+    },
+    {
+      "id": "histoires.combinaisons",
+      "world": "histoires",
+      "ord": 4,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "Les tenues de fête",
+        "en": "The party outfits"
+      },
+      "goal": {
+        "fr": "Compter tous les résultats possibles",
+        "en": "Count all the possible results"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "histoires.groupes"
     }
   ]
 }

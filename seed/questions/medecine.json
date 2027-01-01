@@ -22873,6 +22873,7465 @@
      "en": "A 2 by 6 mat is 2 rows of 6 tiles. Do the same for the others."
     }
    }
+  },
+  {
+   "id": "medecine.flacons.001",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 1,
+   "story": {
+    "fr": "Dr Léa prépare des flacons de jus de vitamines pour la clinique des peluches.",
+    "en": "Dr Lea fills bottles of vitamin juice for the teddy clinic."
+   },
+   "prompt": {
+    "fr": "Un flacon contient 3 L de jus. Combien de mL cela fait-il ?",
+    "en": "A bottle holds 3 L of juice. How many mL is that?"
+   },
+   "hint": {
+    "fr": "1 L, c’est 1000 mL. Compte les litres.",
+    "en": "1 L is 1000 mL. Count the litres."
+   },
+   "explain": {
+    "fr": "1 L = 1000 mL, donc 3 L = 3 × 1000 = 3000 mL.",
+    "en": "1 L = 1000 mL, so 3 L = 3 × 1000 = 3000 mL."
+   },
+   "tags": [
+    "capacity",
+    "litre",
+    "conversion"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-juice",
+      "object": "litre-bottle",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 3,
+     "step": 1
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 3000,
+    "calc": "3*1000"
+   },
+   "common_errors": [
+    {
+     "value": 300,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Il y a 1000 mL dans 1 L, pas 100.",
+      "en": "There are 1000 mL in 1 L, not 100."
+     }
+    },
+    {
+     "value": 6,
+     "misconception": "mis_unit_confusion",
+     "feedback": {
+      "fr": "Tu as changé d’unité sans multiplier. 1 L vaut 1000 mL.",
+      "en": "You changed unit without multiplying. 1 L is 1000 mL."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Trois litres, c’est 3 fois 1000 mL : 3000 mL.",
+     "en": "Three litres is 3 times 1000 mL: 3000 mL."
+    },
+    "wrong": {
+     "fr": "Un litre contient 1000 mL. Combien de litres a le flacon ?",
+     "en": "One litre holds 1000 mL. How many litres does the bottle have?"
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.002",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Quatre flacons sont alignés sur l’étagère de la clinique.",
+    "en": "Four bottles stand in a row on the clinic shelf."
+   },
+   "prompt": {
+    "fr": "Quel flacon contient le plus de jus ?",
+    "en": "Which bottle holds the most juice?"
+   },
+   "hint": {
+    "fr": "Écris tout en mL pour comparer.",
+    "en": "Write everything in mL to compare."
+   },
+   "explain": {
+    "fr": "1 L = 1000 mL. Les volumes sont 1000, 900, 1100 et 950 mL : le plus grand est 1100 mL.",
+    "en": "1 L = 1000 mL. The volumes are 1000, 900, 1100 and 950 mL: the biggest is 1100 mL."
+   },
+   "tags": [
+    "capacity",
+    "compare",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-juice",
+      "object": "four-bottles",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "A",
+        "en": "A"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "B",
+        "en": "B"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "C",
+        "en": "C"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "D",
+        "en": "D"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Flacon A : 1 L",
+      "en": "Bottle A: 1 L"
+     },
+     "misconception": "mis_unit_confusion"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Flacon B : 900 mL",
+      "en": "Bottle B: 900 mL"
+     },
+     "misconception": "mis_compare_by_length"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Flacon C : 1100 mL",
+      "en": "Bottle C: 1100 mL"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Flacon D : 950 mL",
+      "en": "Bottle D: 950 mL"
+     },
+     "misconception": "mis_compare_by_length"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Tout en mL : 1000, 900, 1100, 950. Le flacon C est le plus plein.",
+     "en": "All in mL: 1000, 900, 1100, 950. Bottle C is the fullest."
+    },
+    "wrong": {
+     "fr": "Mets les volumes dans la même unité avant de comparer.",
+     "en": "Put the volumes in the same unit before comparing."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.003",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "La clinique sert du jus aux peluches dans de petits verres.",
+    "en": "The clinic serves juice to the plush patients in small cups."
+   },
+   "prompt": {
+    "fr": "Un pichet de 2 L est versé dans des verres de 250 mL. Combien de verres peut-on remplir ?",
+    "en": "A jug of 2 L is poured into cups of 250 mL. How many cups can be filled?"
+   },
+   "hint": {
+    "fr": "Transforme d’abord les litres en mL.",
+    "en": "First turn the litres into mL."
+   },
+   "explain": {
+    "fr": "2 L = 2000 mL. On partage : 2000 ÷ 250 = 8 verres.",
+    "en": "2 L = 2000 mL. We share: 2000 ÷ 250 = 8 cups."
+   },
+   "tags": [
+    "capacity",
+    "division",
+    "cups"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "juice-cups",
+      "object": "jug-and-cups",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 8,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 6,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 7,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 8,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 8,
+    "calc": "2000/250"
+   },
+   "common_errors": [
+    {
+     "value": 500,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Tu as multiplié les nombres sans changer les L en mL.",
+      "en": "You multiplied the numbers without turning L into mL."
+     }
+    },
+    {
+     "value": 1750,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Il faut trouver combien de fois 250 entre dans le total.",
+      "en": "Find how many times 250 fits into the total."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "2000 mL partagés en verres de 250 mL : 8 verres.",
+     "en": "2000 mL shared into 250 mL cups: 8 cups."
+    },
+    "wrong": {
+     "fr": "Mets le pichet en mL, puis cherche combien de fois 250 y entre.",
+     "en": "Put the jug in mL, then see how many times 250 fits."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.004",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Tim lit l’étiquette d’une bouteille de sirop de jeu.",
+    "en": "Tim reads the label of a toy syrup bottle."
+   },
+   "prompt": {
+    "fr": "Tim dit que 1500 mL font 15 L. Vrai ou faux ?",
+    "en": "Tim says that 1500 mL make 15 L. True or false?"
+   },
+   "hint": {
+    "fr": "Combien de fois 1000 mL entre dans 1500 mL ?",
+    "en": "How many times does 1000 mL fit in 1500 mL?"
+   },
+   "explain": {
+    "fr": "1500 mL = 1 L et 500 mL, soit 1,5 L. Ce n’est pas 15 L.",
+    "en": "1500 mL = 1 L and 500 mL, which is 1.5 L. It is not 15 L."
+   },
+   "tags": [
+    "capacity",
+    "true-false",
+    "decimal"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bottle-label",
+      "object": "syrup-label",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 2,
+     "step": 1
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_place_value"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Faux : 1500 mL, c’est 1,5 L.",
+     "en": "False: 1500 mL is 1.5 L."
+    },
+    "wrong": {
+     "fr": "Cherche combien de litres entiers il y a dans 1500 mL.",
+     "en": "Find how many whole litres are in 1500 mL."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.005",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "match",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Léa range les flacons selon leur étiquette.",
+    "en": "Lea sorts the bottles by their label."
+   },
+   "prompt": {
+    "fr": "Relie chaque volume en L à son volume en mL.",
+    "en": "Match each volume in L to its volume in mL."
+   },
+   "hint": {
+    "fr": "Multiplie chaque nombre de litres par 1000.",
+    "en": "Multiply each number of litres by 1000."
+   },
+   "explain": {
+    "fr": "1,5 × 1000 = 1500, 0,25 × 1000 = 250 et 2,05 × 1000 = 2050.",
+    "en": "1.5 × 1000 = 1500, 0.25 × 1000 = 250 and 2.05 × 1000 = 2050."
+   },
+   "tags": [
+    "capacity",
+    "decimal",
+    "match"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bottle-label",
+      "object": "three-labels",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "1,5 L",
+       "en": "1.5 L"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "0,25 L",
+       "en": "0.25 L"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "2,05 L",
+       "en": "2.05 L"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": {
+       "fr": "250 mL",
+       "en": "250 mL"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "2050 mL",
+       "en": "2050 mL"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "1500 mL",
+       "en": "1500 mL"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r3"
+     ],
+     [
+      "l2",
+      "r1"
+     ],
+     [
+      "l3",
+      "r2"
+     ]
+    ],
+    "misconception": "mis_match"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "1,5 L",
+        "en": "1.5 L"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "0,25 L",
+        "en": "0.25 L"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "2,05 L",
+        "en": "2.05 L"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Tes liens sont bons : 1500, 250 et 2050 mL.",
+     "en": "Your matches work: 1500, 250 and 2050 mL."
+    },
+    "wrong": {
+     "fr": "Un litre vaut 1000 mL : multiplie chaque nombre de litres par 1000.",
+     "en": "One litre is 1000 mL: multiply each number of litres by 1000."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.006",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Trois flacons de jus attendent les visites de la matinée.",
+    "en": "Three bottles of juice wait for the morning visits."
+   },
+   "prompt": {
+    "fr": "Chaque flacon contient 750 mL. Combien de litres de jus y a-t-il en tout ?",
+    "en": "Each bottle holds 750 mL. How many litres of juice are there in all?"
+   },
+   "hint": {
+    "fr": "Trouve les mL en tout, puis change d’unité.",
+    "en": "Find the total in mL, then change unit."
+   },
+   "explain": {
+    "fr": "3 × 750 = 2250 mL. 2250 mL = 2,25 L.",
+    "en": "3 × 750 = 2250 mL. 2250 mL = 2.25 L."
+   },
+   "tags": [
+    "capacity",
+    "decimal",
+    "multiplication"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-juice",
+      "object": "three-bottles",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "750 mL",
+        "en": "750 mL"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "750 mL",
+        "en": "750 mL"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "750 mL",
+        "en": "750 mL"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 2.25,
+    "calc": "3*750/1000"
+   },
+   "common_errors": [
+    {
+     "value": 2250,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Tu as trouvé les mL. La question demande des litres.",
+      "en": "You found the mL. The question asks for litres."
+     }
+    },
+    {
+     "value": 22.5,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Attention à la virgule quand tu passes des mL aux L.",
+      "en": "Mind the comma when you go from mL to L."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Trois flacons de 750 mL : 2,25 L de jus en tout.",
+     "en": "Three bottles of 750 mL: 2.25 L of juice in all."
+    },
+    "wrong": {
+     "fr": "Multiplie d’abord 3 par 750, puis passe des mL aux L.",
+     "en": "First multiply 3 by 750, then go from mL to L."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.001",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Dr Léa mélange deux sirops de fruits pour jouer.",
+    "en": "Dr Lea mixes two toy fruit syrups."
+   },
+   "prompt": {
+    "fr": "Le premier flacon contient 1,4 L et le second 2,3 L. Combien de litres en tout ?",
+    "en": "The first bottle holds 1.4 L and the second 2.3 L. How many litres in all?"
+   },
+   "hint": {
+    "fr": "Additionne les unités, puis les dixièmes.",
+    "en": "Add the ones, then the tenths."
+   },
+   "explain": {
+    "fr": "1,4 + 2,3 = 3,7. Il y a 3,7 L.",
+    "en": "1.4 + 2.3 = 3.7. There are 3.7 L."
+   },
+   "tags": [
+    "decimals",
+    "addition",
+    "litre"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-mix",
+      "object": "two-bottles",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Volume (L)",
+      "en": "Volume (L)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Flacon 1",
+        "en": "Bottle 1"
+       },
+       "value": 1.4
+      },
+      {
+       "label": {
+        "fr": "Flacon 2",
+        "en": "Bottle 2"
+       },
+       "value": 2.3
+      }
+     ],
+     "max": 3
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 3.7,
+    "calc": "1.4+2.3"
+   },
+   "common_errors": [
+    {
+     "value": 0.9,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as soustrait. On réunit les deux flacons.",
+      "en": "You subtracted. We put the two bottles together."
+     }
+    },
+    {
+     "value": 37,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Regarde la virgule : il y a des dixièmes.",
+      "en": "Look at the comma: there are tenths."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "1,4 + 2,3 = 3,7 : trois litres et sept dixièmes.",
+     "en": "1.4 + 2.3 = 3.7: three litres and seven tenths."
+    },
+    "wrong": {
+     "fr": "Aligne les virgules, puis additionne colonne par colonne.",
+     "en": "Line up the commas, then add column by column."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.002",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Un pansement géant se colle bout à bout avec un autre.",
+    "en": "A giant bandage is stuck end to end with another."
+   },
+   "prompt": {
+    "fr": "Un pansement mesure 12,5 cm et l’autre 8,75 cm. Quelle longueur font-ils ensemble ?",
+    "en": "One bandage is 12.5 cm and the other 8.75 cm. How long are they together?"
+   },
+   "hint": {
+    "fr": "Écris 12,5 comme 12,50 pour aligner les chiffres.",
+    "en": "Write 12.5 as 12.50 to line up the digits."
+   },
+   "explain": {
+    "fr": "12,50 + 8,75 = 21,25. Les deux pansements font 21,25 cm.",
+    "en": "12.50 + 8.75 = 21.25. The two bandages are 21.25 cm long."
+   },
+   "tags": [
+    "decimals",
+    "addition",
+    "length"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bandage-row",
+      "object": "two-bandages",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 25,
+     "step": 5
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 21.25,
+    "calc": "12.5+8.75"
+   },
+   "common_errors": [
+    {
+     "value": 20.25,
+     "misconception": "mis_forgot_carry",
+     "feedback": {
+      "fr": "Tu as oublié une retenue dans les centièmes ou les dixièmes.",
+      "en": "You forgot a carry in the hundredths or tenths."
+     }
+    },
+    {
+     "value": 13.375,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Les chiffres doivent être alignés selon la virgule.",
+      "en": "The digits must line up by the comma."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "12,50 + 8,75 = 21,25 cm.",
+     "en": "12.50 + 8.75 = 21.25 cm."
+    },
+    "wrong": {
+     "fr": "Ajoute un zéro à 12,5 pour avoir des centièmes, puis additionne.",
+     "en": "Add a zero to 12.5 to get hundredths, then add."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.003",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Un grand bidon d’eau sert à laver les gamelles.",
+    "en": "A big water can is used to wash the bowls."
+   },
+   "prompt": {
+    "fr": "Le bidon contient 5 L. On en verse 1,75 L. Combien de litres reste-t-il ?",
+    "en": "The can holds 5 L. We pour out 1.75 L. How many litres are left?"
+   },
+   "hint": {
+    "fr": "Écris 5 comme 5,00 avant de soustraire.",
+    "en": "Write 5 as 5.00 before subtracting."
+   },
+   "explain": {
+    "fr": "5,00 - 1,75 = 3,25. Il reste 3,25 L.",
+    "en": "5.00 - 1.75 = 3.25. There are 3.25 L left."
+   },
+   "tags": [
+    "decimals",
+    "subtraction",
+    "litre"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "water-can",
+      "object": "can-and-jug",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "4,25",
+      "en": "4.25"
+     },
+     "misconception": "mis_forgot_borrow"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "3,25",
+      "en": "3.25"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "3,75",
+      "en": "3.75"
+     },
+     "misconception": "mis_place_value"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "6,75",
+      "en": "6.75"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b",
+    "calc_choice": {
+     "b": "5-1.75"
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "5,00 - 1,75 = 3,25 L.",
+     "en": "5.00 - 1.75 = 3.25 L."
+    },
+    "wrong": {
+     "fr": "Écris 5,00 puis soustrais en emprunttant si besoin.",
+     "en": "Write 5.00 then subtract, borrowing if needed."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.004",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Léa pèse deux peluches sur la balance de la clinique.",
+    "en": "Lea weighs two plush patients on the clinic scale."
+   },
+   "prompt": {
+    "fr": "Léa dit que 0,6 kg + 0,45 kg = 1,05 kg. Vrai ou faux ?",
+    "en": "Lea says that 0.6 kg + 0.45 kg = 1.05 kg. True or false?"
+   },
+   "hint": {
+    "fr": "Écris 0,6 comme 0,60.",
+    "en": "Write 0.6 as 0.60."
+   },
+   "explain": {
+    "fr": "0,60 + 0,45 = 1,05. Léa a raison.",
+    "en": "0.60 + 0.45 = 1.05. Lea is right."
+   },
+   "tags": [
+    "decimals",
+    "true-false",
+    "mass"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "two-teddies-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (kg)",
+      "en": "Mass (kg)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Ours",
+        "en": "Bear"
+       },
+       "value": 0.6
+      },
+      {
+       "label": {
+        "fr": "Lapin",
+        "en": "Rabbit"
+       },
+       "value": 0.45
+      }
+     ],
+     "max": 1
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": true,
+    "misconception": "mis_place_value"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Vrai : 0,60 + 0,45 = 1,05 kg.",
+     "en": "True: 0.60 + 0.45 = 1.05 kg."
+    },
+    "wrong": {
+     "fr": "Écris les deux nombres avec deux chiffres après la virgule, puis additionne.",
+     "en": "Write both numbers with two digits after the comma, then add."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.005",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Trois peluches passent sur la grande balance avant leur examen.",
+    "en": "Three plush patients step on the big scale before their check-up."
+   },
+   "prompt": {
+    "fr": "Leurs masses sont 2,4 kg, 1,85 kg et 0,75 kg. Quelle est la masse totale en kg ?",
+    "en": "Their masses are 2.4 kg, 1.85 kg and 0.75 kg. What is the total mass in kg?"
+   },
+   "hint": {
+    "fr": "Additionne deux nombres à la fois en alignant la virgule.",
+    "en": "Add two numbers at a time, lining up the comma."
+   },
+   "explain": {
+    "fr": "2,40 + 1,85 = 4,25. Puis 4,25 + 0,75 = 5,00.",
+    "en": "2.40 + 1.85 = 4.25. Then 4.25 + 0.75 = 5.00."
+   },
+   "tags": [
+    "decimals",
+    "addition",
+    "mass"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "three-teddies-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (kg)",
+      "en": "Mass (kg)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Ours",
+        "en": "Bear"
+       },
+       "value": 2.4
+      },
+      {
+       "label": {
+        "fr": "Lapin",
+        "en": "Rabbit"
+       },
+       "value": 1.85
+      },
+      {
+       "label": {
+        "fr": "Chat",
+        "en": "Cat"
+       },
+       "value": 0.75
+      }
+     ],
+     "max": 3
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 5,
+    "calc": "2.4+1.85+0.75"
+   },
+   "common_errors": [
+    {
+     "value": 4,
+     "misconception": "mis_forgot_carry",
+     "feedback": {
+      "fr": "Une retenue a disparu dans les centièmes.",
+      "en": "A carry went missing in the hundredths."
+     }
+    },
+    {
+     "value": 50,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Regarde la virgule : le total est petit.",
+      "en": "Look at the comma: the total is small."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "2,40 + 1,85 + 0,75 = 5,00 kg.",
+     "en": "2.40 + 1.85 + 0.75 = 5.00 kg."
+    },
+    "wrong": {
+     "fr": "Commence par les deux premières masses, puis ajoute la troisième.",
+     "en": "Start with the first two masses, then add the third."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.006",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Quatre gamelles portent chacune un volume d’eau en litres.",
+    "en": "Four bowls each show a volume of water in litres."
+   },
+   "prompt": {
+    "fr": "Range ces volumes du plus petit au plus grand.",
+    "en": "Put these volumes from the smallest to the biggest."
+   },
+   "hint": {
+    "fr": "Compare d’abord les dixièmes, puis les centièmes.",
+    "en": "Compare the tenths first, then the hundredths."
+   },
+   "explain": {
+    "fr": "0,09 < 0,9 < 0,95 < 1,05.",
+    "en": "0.09 < 0.9 < 0.95 < 1.05."
+   },
+   "tags": [
+    "decimals",
+    "order",
+    "compare"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "water-bowls",
+      "object": "four-bowls-row",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "0,9 L",
+      "en": "0.9 L"
+     },
+     "key": "0.9"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "0,09 L",
+      "en": "0.09 L"
+     },
+     "key": "0.09"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "1,05 L",
+      "en": "1.05 L"
+     },
+     "key": "1.05"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "0,95 L",
+      "en": "0.95 L"
+     },
+     "key": "0.95"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "b",
+     "a",
+     "d",
+     "c"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "0,9 L",
+        "en": "0.9 L"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "0,09 L",
+        "en": "0.09 L"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "1,05 L",
+        "en": "1.05 L"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "0,95 L",
+        "en": "0.95 L"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Le bon ordre : 0,09 puis 0,9 puis 0,95 puis 1,05.",
+     "en": "The right order: 0.09, 0.9, 0.95, 1.05."
+    },
+    "wrong": {
+     "fr": "Un nombre avec plus de chiffres n’est pas toujours plus grand. Compare colonne par colonne.",
+     "en": "A number with more digits is not always bigger. Compare column by column."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.001",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre verres de sirop de jeu sont remplis en huitièmes.",
+    "en": "Four glasses of toy syrup are filled in eighths."
+   },
+   "prompt": {
+    "fr": "Range ces parts remplies du plus petit au plus grand.",
+    "en": "Put these filled parts from the smallest to the biggest."
+   },
+   "hint": {
+    "fr": "Les parts ont la même taille : compare les numérateurs.",
+    "en": "The parts are the same size: compare the numerators."
+   },
+   "explain": {
+    "fr": "Avec le même dénominateur, plus le numérateur est grand, plus la part est grande : 1/8, 3/8, 5/8, 7/8.",
+    "en": "With the same denominator, the bigger the numerator, the bigger the part: 1/8, 3/8, 5/8, 7/8."
+   },
+   "tags": [
+    "fractions",
+    "order",
+    "same-denominator"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "four-glasses-eighths",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "3/8",
+      "en": "3/8"
+     },
+     "key": "3/8"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "7/8",
+      "en": "7/8"
+     },
+     "key": "7/8"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "1/8",
+      "en": "1/8"
+     },
+     "key": "1/8"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "5/8",
+      "en": "5/8"
+     },
+     "key": "5/8"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "c",
+     "a",
+     "d",
+     "b"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "3/8",
+        "en": "3/8"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "7/8",
+        "en": "7/8"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "1/8",
+        "en": "1/8"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "5/8",
+        "en": "5/8"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Même dénominateur : on range par numérateur, 1, 3, 5, 7.",
+     "en": "Same denominator: we order by numerator, 1, 3, 5, 7."
+    },
+    "wrong": {
+     "fr": "Tous les verres sont coupés en 8 parts égales. Compte les parts remplies.",
+     "en": "Every glass is cut into 8 equal parts. Count the filled parts."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.002",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre peluches ont bu une part du même flacon, coupé en neuvièmes.",
+    "en": "Four plush patients drank a part of the same bottle, cut into ninths."
+   },
+   "prompt": {
+    "fr": "Quelle peluche a bu la plus grande part du flacon ?",
+    "en": "Which plush patient drank the biggest part of the bottle?"
+   },
+   "hint": {
+    "fr": "Les neuvièmes ont tous la même taille.",
+    "en": "All the ninths are the same size."
+   },
+   "explain": {
+    "fr": "Les parts sont en neuvièmes. 7 neuvièmes, c’est plus que 4, 5 ou 2 neuvièmes.",
+    "en": "The parts are in ninths. 7 ninths is more than 4, 5 or 2 ninths."
+   },
+   "tags": [
+    "fractions",
+    "compare",
+    "same-denominator"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "four-patients-bottle",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "Bibi",
+        "en": "Bibi"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "Kiki",
+        "en": "Kiki"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "Mimi",
+        "en": "Mimi"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "Toto",
+        "en": "Toto"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Bibi : 4/9",
+      "en": "Bibi: 4/9"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Kiki : 7/9",
+      "en": "Kiki: 7/9"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Mimi : 5/9",
+      "en": "Mimi: 5/9"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Toto : 2/9",
+      "en": "Toto: 2/9"
+     },
+     "misconception": "mis_fraction_denominator"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Kiki a bu 7 neuvièmes : c’est le plus grand numérateur.",
+     "en": "Kiki drank 7 ninths: the biggest numerator."
+    },
+    "wrong": {
+     "fr": "Compare les numérateurs, puisque les neuvièmes sont égaux.",
+     "en": "Compare the numerators, since the ninths are equal."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.003",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Deux pots de pommade de jeu sont pleins en onzièmes.",
+    "en": "Two jars of toy ointment are filled in elevenths."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : 9/11 est plus petit que 6/11.",
+    "en": "True or false: 9/11 is smaller than 6/11."
+   },
+   "hint": {
+    "fr": "Compare 9 parts et 6 parts de la même taille.",
+    "en": "Compare 9 parts and 6 parts of the same size."
+   },
+   "explain": {
+    "fr": "Les parts sont égales. 9 parts, c’est plus que 6 parts, donc 9/11 est plus grand.",
+    "en": "The parts are equal. 9 parts is more than 6 parts, so 9/11 is bigger."
+   },
+   "tags": [
+    "fractions",
+    "true-false",
+    "compare"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "ointment-jars",
+      "object": "two-jars-elevenths",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 2,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "9/11",
+        "en": "9/11"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "6/11",
+        "en": "6/11"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_fraction_denominator"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Faux : 9/11 est plus grand que 6/11.",
+     "en": "False: 9/11 is bigger than 6/11."
+    },
+    "wrong": {
+     "fr": "Même dénominateur : le plus grand numérateur gagne.",
+     "en": "Same denominator: the bigger numerator wins."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.004",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "visual",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Quatre peluches ont bu une part du même grand flacon, coupé en douzièmes.",
+    "en": "Four plush patients drank a part of the same big bottle, cut into twelfths."
+   },
+   "prompt": {
+    "fr": "Lequel de ces nombres de douzièmes est plus petit que 5/12 mais plus grand que 2/12 ?",
+    "en": "Which of these numbers of twelfths is smaller than 5/12 but bigger than 2/12?"
+   },
+   "hint": {
+    "fr": "Cherche un numérateur entre 2 et 5.",
+    "en": "Look for a numerator between 2 and 5."
+   },
+   "explain": {
+    "fr": "Entre 2/12 et 5/12, il y a 3/12 et 4/12. Seul 3/12 est proposé.",
+    "en": "Between 2/12 and 5/12 there are 3/12 and 4/12. Only 3/12 is offered."
+   },
+   "tags": [
+    "fractions",
+    "between",
+    "same-denominator"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "twelfths-ladder",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "A",
+        "en": "A"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "B",
+        "en": "B"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "C",
+        "en": "C"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "D",
+        "en": "D"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "1/12",
+      "en": "1/12"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "3/12",
+      "en": "3/12"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "7/12",
+      "en": "7/12"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "9/12",
+      "en": "9/12"
+     },
+     "misconception": "mis_fraction_denominator"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   },
+   "reaction": {
+    "right": {
+     "fr": "3/12 est entre 2/12 et 5/12.",
+     "en": "3/12 is between 2/12 and 5/12."
+    },
+    "wrong": {
+     "fr": "Le numérateur doit être plus grand que 2 et plus petit que 5.",
+     "en": "The numerator must be bigger than 2 and smaller than 5."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.005",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "match",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Trois peluches ont bu une part d’un flacon coupé en neuvièmes.",
+    "en": "Three plush patients drank a part of a bottle cut into ninths."
+   },
+   "prompt": {
+    "fr": "Relie chaque fraction à sa place dans la file.",
+    "en": "Match each fraction to its place in the line."
+   },
+   "hint": {
+    "fr": "Compare les numérateurs des trois fractions.",
+    "en": "Compare the numerators of the three fractions."
+   },
+   "explain": {
+    "fr": "2, 5 et 8 neuvièmes : petit, milieu, grand.",
+    "en": "2, 5 and 8 ninths: small, middle, big."
+   },
+   "tags": [
+    "fractions",
+    "match",
+    "order"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "three-patients-ninths",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "2/9",
+       "en": "2/9"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "5/9",
+       "en": "5/9"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "8/9",
+       "en": "8/9"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": {
+       "fr": "la plus petite part",
+       "en": "the smallest part"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "la part du milieu",
+       "en": "the middle part"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "la plus grande part",
+       "en": "the biggest part"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r1"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r3"
+     ]
+    ],
+    "misconception": "mis_match"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "2/9",
+        "en": "2/9"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "5/9",
+        "en": "5/9"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "8/9",
+        "en": "8/9"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "2/9 est la plus petite part, 5/9 celle du milieu, 8/9 la plus grande.",
+     "en": "2/9 is the smallest part, 5/9 the middle, 8/9 the biggest."
+    },
+    "wrong": {
+     "fr": "Les neuvièmes sont égaux : classe les numérateurs 2, 5 et 8.",
+     "en": "The ninths are equal: rank the numerators 2, 5 and 8."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.006",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Des peluches se partagent un flacon de sirop de jeu coupé en douzièmes.",
+    "en": "Some plush patients share a toy syrup bottle cut into twelfths."
+   },
+   "prompt": {
+    "fr": "Trois ont bu 2/12, 5/12 et 1/12. Tout le flacon est bu. Combien de douzièmes a bu la quatrième ?",
+    "en": "Three drank 2/12, 5/12 and 1/12. The whole bottle is drunk. How many twelfths did the fourth one drink?"
+   },
+   "hint": {
+    "fr": "Le flacon entier vaut 12 douzièmes.",
+    "en": "The whole bottle is 12 twelfths."
+   },
+   "explain": {
+    "fr": "Les trois premières ont bu 2 + 5 + 1 = 8 douzièmes. Il reste 12 - 8 = 4 douzièmes.",
+    "en": "The first three drank 2 + 5 + 1 = 8 twelfths. 12 - 8 = 4 twelfths are left."
+   },
+   "tags": [
+    "fractions",
+    "missing-part",
+    "whole"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "four-patients-one-bottle",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "fraction",
+    "data": {
+     "parts": 12,
+     "filled": 8
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "12-2-5-1"
+   },
+   "common_errors": [
+    {
+     "value": 8,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "8 douzièmes, c’est ce que les trois premières ont bu. Cherche ce qui reste.",
+      "en": "8 twelfths is what the first three drank. Find what is left."
+     }
+    },
+    {
+     "value": 5,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as oublié de retirer une des parts déjà bues.",
+      "en": "You forgot to take away one of the parts already drunk."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "12 - 8 = 4 : la quatrième a bu 4 douzièmes.",
+     "en": "12 - 8 = 4: the fourth drank 4 twelfths."
+    },
+    "wrong": {
+     "fr": "Le tout est 12/12. Retire les trois parts déjà bues.",
+     "en": "The whole is 12/12. Take away the three parts already drunk."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.001",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Une visite à la clinique des peluches dure 2 h 45 min.",
+    "en": "A visit to the teddy clinic lasts 2 h 45 min."
+   },
+   "prompt": {
+    "fr": "Combien de minutes dure cette visite ?",
+    "en": "How many minutes does this visit last?"
+   },
+   "hint": {
+    "fr": "Une heure vaut 60 minutes.",
+    "en": "One hour is 60 minutes."
+   },
+   "explain": {
+    "fr": "Donc : 2 h = 120 min. 120 + 45 = 165 min.",
+    "en": "2 h = 120 min. 120 + 45 = 165 min."
+   },
+   "tags": [
+    "time",
+    "conversion",
+    "minutes"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "visit-schedule",
+      "object": "appointment-clock",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 2,
+     "minute": 45
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 165,
+    "calc": "2*60+45"
+   },
+   "common_errors": [
+    {
+     "value": 245,
+     "misconception": "mis_time_base",
+     "feedback": {
+      "fr": "Une heure vaut 60 minutes, pas 100.",
+      "en": "One hour is 60 minutes, not 100."
+     }
+    },
+    {
+     "value": 105,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as trouvé 60 + 45. Il y a 2 heures.",
+      "en": "You found 60 + 45. There are 2 hours."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "2 × 60 = 120, puis 120 + 45 = 165 minutes.",
+     "en": "2 × 60 = 120, then 120 + 45 = 165 minutes."
+    },
+    "wrong": {
+     "fr": "Change les heures en minutes, puis ajoute les minutes.",
+     "en": "Turn the hours into minutes, then add the minutes."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.002",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Une peluche entre à la clinique à 9 h 40 et ressort à 11 h 15.",
+    "en": "A plush patient comes into the clinic at 9:40 and leaves at 11:15."
+   },
+   "prompt": {
+    "fr": "Combien de minutes est-elle restée ?",
+    "en": "How many minutes did it stay?"
+   },
+   "hint": {
+    "fr": "Va de 9 h 40 jusqu’à 10 h, puis jusqu’à 11 h 15.",
+    "en": "Go from 9:40 to 10:00, then to 11:15."
+   },
+   "explain": {
+    "fr": "De 9 h 40 à 10 h : 20 min. De 10 h à 11 h 15 : 75 min. 20 + 75 = 95 min.",
+    "en": "From 9:40 to 10:00: 20 min. From 10:00 to 11:15: 75 min. 20 + 75 = 95 min."
+   },
+   "tags": [
+    "time",
+    "elapsed",
+    "schedule"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "visit-schedule",
+      "object": "two-clocks",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 9,
+     "minute": 40
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "75",
+      "en": "75"
+     },
+     "misconception": "mis_time_base"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "95",
+      "en": "95"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "115",
+      "en": "115"
+     },
+     "misconception": "mis_time_base"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "135",
+      "en": "135"
+     },
+     "misconception": "mis_off_by_one"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b",
+    "calc_choice": {
+     "b": "(11*60+15)-(9*60+40)"
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Ça donne : 20 + 75 = 95 minutes.",
+     "en": "20 + 75 = 95 minutes."
+    },
+    "wrong": {
+     "fr": "Compte par étapes : jusqu’à la prochaine heure pleine, puis le reste.",
+     "en": "Count in steps: to the next full hour, then the rest."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.003",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Des gouttes de vitamines de jeu sont données aux peluches toutes les 4 heures, à partir de 6 h.",
+    "en": "Toy vitamin drops are given to plush patients every 4 hours, starting at 6:00."
+   },
+   "prompt": {
+    "fr": "Combien de fois en donne-t-on de 6 h à 22 h, 6 h et 22 h comprises ?",
+    "en": "How many times are they given from 6:00 to 22:00, both 6:00 and 22:00 included?"
+   },
+   "hint": {
+    "fr": "Écris les heures une à une : 6 h, puis 4 heures plus tard.",
+    "en": "Write the times one by one: 6:00, then 4 hours later."
+   },
+   "explain": {
+    "fr": "6 h, 10 h, 14 h, 18 h et 22 h : cela fait 5 prises.",
+    "en": "6:00, 10:00, 14:00, 18:00 and 22:00: that makes 5 times."
+   },
+   "tags": [
+    "time",
+    "schedule",
+    "fence-post"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-schedule",
+      "object": "dose-timeline",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 6,
+     "max": 22,
+     "step": 4
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 5,
+    "calc": "(22-6)/4+1"
+   },
+   "common_errors": [
+    {
+     "value": 4,
+     "misconception": "mis_fence_post",
+     "feedback": {
+      "fr": "Tu as oublié de compter la première prise, à 6 h.",
+      "en": "You forgot to count the first time, at 6:00."
+     }
+    },
+    {
+     "value": 16,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as trouvé le nombre d’heures. Il faut compter les prises.",
+      "en": "You found the number of hours. Count the times."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "6, 10, 14, 18, 22 : 5 prises.",
+     "en": "6, 10, 14, 18, 22: 5 times."
+    },
+    "wrong": {
+     "fr": "Liste chaque heure, en comptant la première et la dernière.",
+     "en": "List every time, counting the first and the last."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.004",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Quatre visites de peluches ont duré des temps différents.",
+    "en": "Four plush visits took different lengths of time."
+   },
+   "prompt": {
+    "fr": "Range ces durées de la plus courte à la plus longue.",
+    "en": "Put these durations from the shortest to the longest."
+   },
+   "hint": {
+    "fr": "Écris chaque durée en minutes.",
+    "en": "Write each duration in minutes."
+   },
+   "explain": {
+    "fr": "Donc : 3/4 h = 45 min, 50 min, 1 h 5 min = 65 min, 1 h 10 min = 70 min.",
+    "en": "3/4 h = 45 min, 50 min, 1 h 5 min = 65 min, 1 h 10 min = 70 min."
+   },
+   "tags": [
+    "time",
+    "order",
+    "conversion"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "visit-schedule",
+      "object": "four-duration-cards",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "1 h 10 min",
+      "en": "1 h 10 min"
+     },
+     "key": "70"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "50 min",
+      "en": "50 min"
+     },
+     "key": "50"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "1 h 5 min",
+      "en": "1 h 5 min"
+     },
+     "key": "65"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "3/4 h",
+      "en": "3/4 h"
+     },
+     "key": "45"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "d",
+     "b",
+     "c",
+     "a"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "1 h 10 min",
+        "en": "1 h 10 min"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "50 min",
+        "en": "50 min"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "1 h 5 min",
+        "en": "1 h 5 min"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "3/4 h",
+        "en": "3/4 h"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "En minutes : 45, 50, 65, 70.",
+     "en": "In minutes: 45, 50, 65, 70."
+    },
+    "wrong": {
+     "fr": "Mets toutes les durées en minutes avant de les ranger.",
+     "en": "Put all the durations in minutes before ordering them."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.005",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le cabinet des peluches ouvre à 8 h 30 et ferme à 16 h 15, avec une pause de 45 minutes.",
+    "en": "The teddy office opens at 8:30 and closes at 16:15, with a 45 minute break."
+   },
+   "prompt": {
+    "fr": "Combien de minutes le cabinet est-il ouvert aux visites, pause exclue ?",
+    "en": "How many minutes is the office open for visits, break not included?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord le temps entre l’ouverture et la fermeture.",
+    "en": "First find the time between opening and closing."
+   },
+   "explain": {
+    "fr": "De 8 h 30 à 16 h 15 : 7 h 45 min = 465 min. 465 - 45 = 420 min.",
+    "en": "From 8:30 to 16:15: 7 h 45 min = 465 min. 465 - 45 = 420 min."
+   },
+   "tags": [
+    "time",
+    "elapsed",
+    "break"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "visit-schedule",
+      "object": "opening-hours-board",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 4,
+     "minute": 15
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 420,
+    "calc": "(16*60+15)-(8*60+30)-45"
+   },
+   "common_errors": [
+    {
+     "value": 465,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as oublié de retirer la pause.",
+      "en": "You forgot to take away the break."
+     }
+    },
+    {
+     "value": 510,
+     "misconception": "mis_time_base",
+     "feedback": {
+      "fr": "Attention : une heure vaut 60 minutes.",
+      "en": "Careful: one hour is 60 minutes."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Ça donne : 465 - 45 = 420 minutes.",
+     "en": "465 - 45 = 420 minutes."
+    },
+    "wrong": {
+     "fr": "Calcule l’heure d’ouverture à la fermeture, puis retire la pause.",
+     "en": "Work out opening to closing, then take away the break."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.006",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "truefalse",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un sirop de jeu est donné toutes les 8 heures pendant 3 jours.",
+    "en": "A toy syrup is given every 8 hours for 3 days."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : il y a 9 prises en tout, en comptant 3 prises par jour.",
+    "en": "True or false: there are 9 doses in all, counting 3 doses a day."
+   },
+   "hint": {
+    "fr": "Combien de fois 8 heures entre-t-il dans une journée ?",
+    "en": "How many times does 8 hours fit in a day?"
+   },
+   "explain": {
+    "fr": "Une journée a 24 h et 24 ÷ 8 = 3. Puis 3 × 3 = 9 prises.",
+    "en": "A day has 24 h and 24 ÷ 8 = 3. Then 3 × 3 = 9 doses."
+   },
+   "tags": [
+    "time",
+    "true-false",
+    "day"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-schedule",
+      "object": "three-day-board",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 24,
+     "step": 8
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": true,
+    "misconception": "mis_time_base"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Vrai : 3 prises par jour, 3 jours, 9 prises.",
+     "en": "True: 3 doses a day, 3 days, 9 doses."
+    },
+    "wrong": {
+     "fr": "Une journée dure 24 h. Partage-la en morceaux de 8 h.",
+     "en": "A day lasts 24 h. Split it into 8 h pieces."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.001",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 2,
+   "story": {
+    "fr": "Dr Léa donne des gouttes de vitamines de jeu à 7 peluches, toutes pareilles.",
+    "en": "Dr Lea gives toy vitamin drops to 7 identical plush patients."
+   },
+   "prompt": {
+    "fr": "Il a utilisé 28 gouttes en tout. Combien de gouttes reçoit chaque peluche ?",
+    "en": "He used 28 drops in all. How many drops does each plush patient get?"
+   },
+   "math_text": "? × 7 = 28",
+   "hint": {
+    "fr": "Cherche le nombre qui, multiplié par 7, donne 28.",
+    "en": "Find the number that times 7 gives 28."
+   },
+   "explain": {
+    "fr": "? × 7 = 28, donc 28 ÷ 7 = 4 gouttes.",
+    "en": "? × 7 = 28, so 28 ÷ 7 = 4 drops."
+   },
+   "tags": [
+    "ratio",
+    "missing-factor",
+    "drops"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-drops",
+      "object": "seven-plush-row",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 7,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 6,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      },
+      {
+       "x": 7,
+       "y": 1,
+       "label": {
+        "fr": "peluche",
+        "en": "plush"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "28/7"
+   },
+   "common_errors": [
+    {
+     "value": 35,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Tu as additionné. Il faut partager 28 en 7 groupes égaux.",
+      "en": "You added. Share 28 into 7 equal groups."
+     }
+    },
+    {
+     "value": 21,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as soustrait. Cherche le nombre qui, multiplié par 7, donne 28.",
+      "en": "You subtracted. Find the number that times 7 gives 28."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "4 × 7 = 28 : 4 gouttes par peluche.",
+     "en": "4 × 7 = 28: 4 drops for each."
+    },
+    "wrong": {
+     "fr": "Partage les 28 gouttes en 7 groupes égaux.",
+     "en": "Share the 28 drops into 7 equal groups."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.002",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "La recette du sirop de fraise de jeu utilise 3 mL d’eau pour 1 mL de sirop.",
+    "en": "The toy strawberry syrup recipe uses 3 mL of water for 1 mL of syrup."
+   },
+   "prompt": {
+    "fr": "Léa met 5 mL de sirop. Combien de mL d’eau faut-il ?",
+    "en": "Lea uses 5 mL of syrup. How many mL of water are needed?"
+   },
+   "hint": {
+    "fr": "Pour chaque mL de sirop, prends 3 mL d’eau.",
+    "en": "For each mL of syrup, take 3 mL of water."
+   },
+   "explain": {
+    "fr": "5 × 3 = 15 mL d’eau.",
+    "en": "5 × 3 = 15 mL of water."
+   },
+   "tags": [
+    "ratio",
+    "recipe",
+    "multiplication"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-mix",
+      "object": "syrup-and-water-jugs",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 5,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "1 mL sirop + 3 mL eau",
+        "en": "1 mL syrup + 3 mL water"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "1 mL sirop + 3 mL eau",
+        "en": "1 mL syrup + 3 mL water"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "1 mL sirop + 3 mL eau",
+        "en": "1 mL syrup + 3 mL water"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "1 mL sirop + 3 mL eau",
+        "en": "1 mL syrup + 3 mL water"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "1 mL sirop + 3 mL eau",
+        "en": "1 mL syrup + 3 mL water"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 15,
+    "calc": "5*3"
+   },
+   "common_errors": [
+    {
+     "value": 8,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Pour chaque mL de sirop, il y a 3 mL d’eau : on multiplie.",
+      "en": "For each mL of syrup there are 3 mL of water: we multiply."
+     }
+    },
+    {
+     "value": 2,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as soustrait. Le rapport est 3 pour 1.",
+      "en": "You subtracted. The ratio is 3 to 1."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "5 fois 3 mL : 15 mL d’eau.",
+     "en": "5 times 3 mL: 15 mL of water."
+    },
+    "wrong": {
+     "fr": "Répète 3 mL d’eau pour chaque mL de sirop.",
+     "en": "Repeat 3 mL of water for each mL of syrup."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.003",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Dr Léa range 48 pansements de jeu dans 6 boîtes identiques.",
+    "en": "Dr Lea puts 48 toy bandages into 6 identical boxes."
+   },
+   "prompt": {
+    "fr": "Combien de pansements y a-t-il dans chaque boîte ?",
+    "en": "How many bandages are in each box?"
+   },
+   "hint": {
+    "fr": "Cherche ? tel que 6 × ? = 48.",
+    "en": "Find ? such that 6 × ? = 48."
+   },
+   "explain": {
+    "fr": "6 × 8 = 48, donc chaque boîte contient 8 pansements.",
+    "en": "6 × 8 = 48, so each box holds 8 bandages."
+   },
+   "tags": [
+    "ratio",
+    "division",
+    "bandages"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bandage-boxes",
+      "object": "six-boxes",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 6,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      },
+      {
+       "x": 6,
+       "y": 1,
+       "label": {
+        "fr": "boîte",
+        "en": "box"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "8",
+      "en": "8"
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "42",
+      "en": "42"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "54",
+      "en": "54"
+     },
+     "misconception": "mis_add_instead_of_multiply"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "288",
+      "en": "288"
+     },
+     "misconception": "mis_multiply_instead_of_add"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a",
+    "calc_choice": {
+     "a": "48/6"
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "48 ÷ 6 = 8 pansements par boîte.",
+     "en": "48 ÷ 6 = 8 bandages per box."
+    },
+    "wrong": {
+     "fr": "Partage 48 en 6 groupes égaux.",
+     "en": "Share 48 into 6 equal groups."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.004",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "match",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Dr Léa distribue des gouttes par groupes égaux.",
+    "en": "Dr Lea hands out drops in equal groups."
+   },
+   "prompt": {
+    "fr": "Relie chaque total au nombre de groupes.",
+    "en": "Match each total to its number of groups."
+   },
+   "hint": {
+    "fr": "Divise chaque total par la taille d’un groupe.",
+    "en": "Divide each total by the size of one group."
+   },
+   "explain": {
+    "fr": "45 ÷ 5 = 9, 36 ÷ 6 = 6 et 32 ÷ 8 = 4.",
+    "en": "45 ÷ 5 = 9, 36 ÷ 6 = 6 and 32 ÷ 8 = 4."
+   },
+   "tags": [
+    "ratio",
+    "match",
+    "division"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-drops",
+      "object": "three-drop-trays",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": {
+    "left": [
+     {
+      "id": "l1",
+      "text": {
+       "fr": "45 gouttes en groupes de 5",
+       "en": "45 drops in groups of 5"
+      }
+     },
+     {
+      "id": "l2",
+      "text": {
+       "fr": "36 gouttes en groupes de 6",
+       "en": "36 drops in groups of 6"
+      }
+     },
+     {
+      "id": "l3",
+      "text": {
+       "fr": "32 gouttes en groupes de 8",
+       "en": "32 drops in groups of 8"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": {
+       "fr": "4 groupes",
+       "en": "4 groups"
+      }
+     },
+     {
+      "id": "r2",
+      "text": {
+       "fr": "6 groupes",
+       "en": "6 groups"
+      }
+     },
+     {
+      "id": "r3",
+      "text": {
+       "fr": "9 groupes",
+       "en": "9 groups"
+      }
+     }
+    ]
+   },
+   "answer": {
+    "kind": "match",
+    "pairs": [
+     [
+      "l1",
+      "r3"
+     ],
+     [
+      "l2",
+      "r2"
+     ],
+     [
+      "l3",
+      "r1"
+     ]
+    ],
+    "misconception": "mis_match"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "45",
+        "en": "45"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "36",
+        "en": "36"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "32",
+        "en": "32"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Ça donne : 45 ÷ 5 = 9, 36 ÷ 6 = 6, 32 ÷ 8 = 4.",
+     "en": "45 ÷ 5 = 9, 36 ÷ 6 = 6, 32 ÷ 8 = 4."
+    },
+    "wrong": {
+     "fr": "Cherche combien de fois la taille du groupe entre dans chaque total.",
+     "en": "See how many times the group size fits in each total."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.005",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Pour les peluches géantes, Léa donne 2 gouttes de vitamines de jeu pour chaque 3 kg de masse.",
+    "en": "For giant plush patients, Lea gives 2 toy vitamin drops for every 3 kg of mass."
+   },
+   "prompt": {
+    "fr": "Une peluche géante pèse 18 kg. Combien de gouttes reçoit-elle ?",
+    "en": "A giant plush patient weighs 18 kg. How many drops does it get?"
+   },
+   "hint": {
+    "fr": "Combien de groupes de 3 kg dans 18 kg ?",
+    "en": "How many groups of 3 kg in 18 kg?"
+   },
+   "explain": {
+    "fr": "18 ÷ 3 = 6 groupes. 6 × 2 = 12 gouttes.",
+    "en": "18 ÷ 3 = 6 groups. 6 × 2 = 12 drops."
+   },
+   "tags": [
+    "ratio",
+    "proportion",
+    "drops"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-drops",
+      "object": "giant-plush-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 18,
+     "step": 3
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 12,
+    "calc": "18/3*2"
+   },
+   "common_errors": [
+    {
+     "value": 6,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as trouvé le nombre de groupes de 3 kg. Chaque groupe donne 2 gouttes.",
+      "en": "You found the number of 3 kg groups. Each group gives 2 drops."
+     }
+    },
+    {
+     "value": 54,
+     "misconception": "mis_multiply_instead_of_add",
+     "feedback": {
+      "fr": "Tu as multiplié 18 par 3. Cherche combien de groupes de 3 kg il y a.",
+      "en": "You multiplied 18 by 3. Find how many 3 kg groups there are."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "6 groupes de 3 kg, 2 gouttes chacun : 12 gouttes.",
+     "en": "6 groups of 3 kg, 2 drops each: 12 drops."
+    },
+    "wrong": {
+     "fr": "Trouve d’abord combien de groupes de 3 kg la peluche contient.",
+     "en": "First find how many 3 kg groups the plush patient has."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.006",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Léa dilue un sirop de jeu : 1 mL de sirop pour 4 mL d’eau.",
+    "en": "Lea dilutes a toy syrup: 1 mL of syrup for 4 mL of water."
+   },
+   "prompt": {
+    "fr": "Il veut préparer 60 mL de mélange en tout. Combien de mL de sirop faut-il ?",
+    "en": "He wants 60 mL of mixture in all. How many mL of syrup are needed?"
+   },
+   "hint": {
+    "fr": "Compte les parts de sirop et d’eau ensemble.",
+    "en": "Count the parts of syrup and water together."
+   },
+   "explain": {
+    "fr": "1 + 4 = 5 parts. Une part vaut 60 ÷ 5 = 12 mL, donc 12 mL de sirop.",
+    "en": "1 + 4 = 5 parts. One part is 60 ÷ 5 = 12 mL, so 12 mL of syrup."
+   },
+   "tags": [
+    "ratio",
+    "mixture",
+    "parts"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-mix",
+      "object": "measuring-jug-parts",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 5,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "sirop",
+        "en": "syrup"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "eau",
+        "en": "water"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "eau",
+        "en": "water"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "eau",
+        "en": "water"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "eau",
+        "en": "water"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 12,
+    "calc": "60/(1+4)"
+   },
+   "common_errors": [
+    {
+     "value": 15,
+     "misconception": "mis_fraction_denominator",
+     "feedback": {
+      "fr": "Le mélange a 1 part de sirop et 4 parts d’eau : cela fait 5 parts en tout.",
+      "en": "The mixture has 1 part syrup and 4 parts water: that makes 5 parts in all."
+     }
+    },
+    {
+     "value": 240,
+     "misconception": "mis_multiply_instead_of_add",
+     "feedback": {
+      "fr": "Tu as multiplié. Partage 60 mL en parts égales.",
+      "en": "You multiplied. Share 60 mL into equal parts."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "5 parts en tout, une part de 12 mL : 12 mL de sirop.",
+     "en": "5 parts in all, one part of 12 mL: 12 mL of syrup."
+    },
+    "wrong": {
+     "fr": "Additionne les parts, puis partage 60 mL entre elles.",
+     "en": "Add the parts, then share 60 mL among them."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.001",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Un lapin en peluche est posé sur la balance de la clinique.",
+    "en": "A plush rabbit sits on the clinic scale."
+   },
+   "prompt": {
+    "fr": "Il pèse 2 kg 350 g. Combien de grammes cela fait-il ?",
+    "en": "It weighs 2 kg 350 g. How many grams is that?"
+   },
+   "hint": {
+    "fr": "1 kg, c’est 1000 g.",
+    "en": "1 kg is 1000 g."
+   },
+   "explain": {
+    "fr": "Donc : 2 kg = 2000 g. 2000 + 350 = 2350 g.",
+    "en": "2 kg = 2000 g. 2000 + 350 = 2350 g."
+   },
+   "tags": [
+    "mass",
+    "conversion",
+    "grams"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "rabbit-on-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (kg)",
+      "en": "Mass (kg)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Lapin",
+        "en": "Rabbit"
+       },
+       "value": 2.35
+      }
+     ],
+     "max": 3
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 2350,
+    "calc": "2*1000+350"
+   },
+   "common_errors": [
+    {
+     "value": 350,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as oublié les 2 kg.",
+      "en": "You forgot the 2 kg."
+     }
+    },
+    {
+     "value": 2035,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Un kilogramme vaut 1000 g.",
+      "en": "One kilogram is 1000 g."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Ça donne : 2000 g + 350 g = 2350 g.",
+     "en": "2000 g + 350 g = 2350 g."
+    },
+    "wrong": {
+     "fr": "Change les kg en g, puis ajoute les grammes.",
+     "en": "Turn the kg into g, then add the grams."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.002",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "La balance de la clinique affiche la masse d’une peluche ourson.",
+    "en": "The clinic scale shows the mass of a teddy bear."
+   },
+   "prompt": {
+    "fr": "Elle affiche 3250 g. Combien de kilogrammes cela fait-il ?",
+    "en": "It shows 3250 g. How many kilograms is that?"
+   },
+   "hint": {
+    "fr": "Sépare les kilogrammes entiers des grammes qui restent.",
+    "en": "Split the whole kilograms from the grams left over."
+   },
+   "explain": {
+    "fr": "3250 g = 3 kg et 250 g. 250 g = 0,25 kg, donc 3,25 kg.",
+    "en": "3250 g = 3 kg and 250 g. 250 g = 0.25 kg, so 3.25 kg."
+   },
+   "tags": [
+    "mass",
+    "conversion",
+    "decimal"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "bear-on-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (g)",
+      "en": "Mass (g)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Ourson",
+        "en": "Bear"
+       },
+       "value": 3250
+      }
+     ],
+     "max": 4000
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 3.25,
+    "calc": "3250/1000"
+   },
+   "common_errors": [
+    {
+     "value": 325,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Pour passer des g aux kg, on divise par 1000.",
+      "en": "To go from g to kg, divide by 1000."
+     }
+    },
+    {
+     "value": 3.025,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "250 g, c’est un quart de kg : 0,25 kg.",
+      "en": "250 g is a quarter of a kg: 0.25 kg."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "3250 ÷ 1000 = 3,25 kg.",
+     "en": "3250 ÷ 1000 = 3.25 kg."
+    },
+    "wrong": {
+     "fr": "Divise par 1000 pour passer des g aux kg.",
+     "en": "Divide by 1000 to go from g to kg."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.003",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre peluches passent sur la balance de la clinique.",
+    "en": "Four plush patients step on the clinic scale."
+   },
+   "prompt": {
+    "fr": "Laquelle est la plus lourde ?",
+    "en": "Which one is the heaviest?"
+   },
+   "hint": {
+    "fr": "Écris toutes les masses dans la même unité.",
+    "en": "Write every mass in the same unit."
+   },
+   "explain": {
+    "fr": "En g : 2500, 2400, 2450 et 2550. Le chien est le plus lourd.",
+    "en": "In g: 2500, 2400, 2450 and 2550. The dog is the heaviest."
+   },
+   "tags": [
+    "mass",
+    "compare",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "four-pets-scales",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "Ours",
+        "en": "Bear"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "Lapin",
+        "en": "Rabbit"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "Chat",
+        "en": "Cat"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "Chien",
+        "en": "Dog"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Ours : 2,5 kg",
+      "en": "Bear: 2.5 kg"
+     },
+     "misconception": "mis_unit_confusion"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Lapin : 2400 g",
+      "en": "Rabbit: 2400 g"
+     },
+     "misconception": "mis_unit_confusion"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Chat : 2 kg 450 g",
+      "en": "Cat: 2 kg 450 g"
+     },
+     "misconception": "mis_unit_confusion"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Chien : 2550 g",
+      "en": "Dog: 2550 g"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
+   },
+   "reaction": {
+    "right": {
+     "fr": "En grammes : 2500, 2400, 2450, 2550. Le chien gagne.",
+     "en": "In grams: 2500, 2400, 2450, 2550. The dog wins."
+    },
+    "wrong": {
+     "fr": "Mets tout en grammes avant de comparer.",
+     "en": "Put everything in grams before comparing."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.004",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Quatre peluches lapins identiques sont sur le même plateau de la balance.",
+    "en": "Four identical plush rabbits sit on the same scale tray."
+   },
+   "prompt": {
+    "fr": "Chaque lapin pèse 850 g. Vrai ou faux : ensemble ils pèsent 3 kg 400 g.",
+    "en": "Each rabbit weighs 850 g. True or false: together they weigh 3 kg 400 g."
+   },
+   "hint": {
+    "fr": "Multiplie 850 g par 4, puis change en kg.",
+    "en": "Multiply 850 g by 4, then change to kg."
+   },
+   "explain": {
+    "fr": "4 × 850 = 3400 g. 3400 g = 3 kg 400 g. C’est vrai.",
+    "en": "4 × 850 = 3400 g. 3400 g = 3 kg 400 g. It is true."
+   },
+   "tags": [
+    "mass",
+    "true-false",
+    "multiplication"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "four-rabbits-tray",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (g)",
+      "en": "Mass (g)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Lapin 1",
+        "en": "Rabbit 1"
+       },
+       "value": 850
+      },
+      {
+       "label": {
+        "fr": "Lapin 2",
+        "en": "Rabbit 2"
+       },
+       "value": 850
+      },
+      {
+       "label": {
+        "fr": "Lapin 3",
+        "en": "Rabbit 3"
+       },
+       "value": 850
+      },
+      {
+       "label": {
+        "fr": "Lapin 4",
+        "en": "Rabbit 4"
+       },
+       "value": 850
+      }
+     ],
+     "max": 1000
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": true,
+    "misconception": "mis_unit_confusion"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Vrai : 4 × 850 = 3400 g, soit 3 kg 400 g.",
+     "en": "True: 4 × 850 = 3400 g, which is 3 kg 400 g."
+    },
+    "wrong": {
+     "fr": "Multiplie d’abord, puis change les grammes en kilogrammes.",
+     "en": "Multiply first, then change the grams into kilograms."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.005",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un grand sac de croquettes de jeu est partagé en sachets pour les peluches.",
+    "en": "A big bag of toy kibble is shared into small pouches for the plush patients."
+   },
+   "prompt": {
+    "fr": "Le sac pèse 7,2 kg. Chaque sachet pèse 900 g. Combien de sachets peut-on faire ?",
+    "en": "The bag weighs 7.2 kg. Each pouch weighs 900 g. How many pouches can be made?"
+   },
+   "hint": {
+    "fr": "Passe 7,2 kg en grammes.",
+    "en": "Turn 7.2 kg into grams."
+   },
+   "explain": {
+    "fr": "7,2 kg = 7200 g. 7200 ÷ 900 = 8 sachets.",
+    "en": "7.2 kg = 7200 g. 7200 ÷ 900 = 8 pouches."
+   },
+   "tags": [
+    "mass",
+    "division",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "kibble-pouches",
+      "object": "bag-and-pouches",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 8,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 6,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 7,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      },
+      {
+       "x": 8,
+       "y": 1,
+       "label": {
+        "fr": "900 g",
+        "en": "900 g"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 8,
+    "calc": "7200/900"
+   },
+   "common_errors": [
+    {
+     "value": 0.008,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Les unités ne sont pas les mêmes : mets tout en grammes.",
+      "en": "The units differ: put everything in grams."
+     }
+    },
+    {
+     "value": 6.3,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as soustrait. Cherche combien de fois 900 g entre dans le sac.",
+      "en": "You subtracted. See how many times 900 g fits in the bag."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "7200 g ÷ 900 g = 8 sachets.",
+     "en": "7200 g ÷ 900 g = 8 pouches."
+    },
+    "wrong": {
+     "fr": "Mets le sac et les sachets dans la même unité, puis divise.",
+     "en": "Put the bag and the pouches in the same unit, then divide."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.006",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un sac de 4,2 kg de croquettes de jeu est prêt. Léa en retire 1350 g pour le goûter.",
+    "en": "A 4.2 kg bag of toy kibble is ready. Lea takes out 1350 g for snack time."
+   },
+   "prompt": {
+    "fr": "Il met ce qui reste dans des sachets de 150 g. Combien de sachets remplit-il ?",
+    "en": "He puts what is left into 150 g pouches. How many pouches does he fill?"
+   },
+   "hint": {
+    "fr": "Écris tout en grammes, retire, puis partage.",
+    "en": "Write everything in grams, take away, then share."
+   },
+   "explain": {
+    "fr": "4,2 kg = 4200 g. 4200 - 1350 = 2850 g. 2850 ÷ 150 = 19 sachets.",
+    "en": "4.2 kg = 4200 g. 4200 - 1350 = 2850 g. 2850 ÷ 150 = 19 pouches."
+   },
+   "tags": [
+    "mass",
+    "two-steps",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "kibble-pouches",
+      "object": "bag-minus-snack",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (kg)",
+      "en": "Mass (kg)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Sac",
+        "en": "Bag"
+       },
+       "value": 4.2
+      },
+      {
+       "label": {
+        "fr": "Goûter",
+        "en": "Snack"
+       },
+       "value": 1.35
+      }
+     ],
+     "max": 5
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 19,
+    "calc": "(4200-1350)/150"
+   },
+   "common_errors": [
+    {
+     "value": 28,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as oublié de retirer les 1350 g du goûter.",
+      "en": "You forgot to take away the 1350 g for snack time."
+     }
+    },
+    {
+     "value": 37,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Tu as ajouté les 1350 g. Il faut les retirer.",
+      "en": "You added the 1350 g. They must be taken away."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "4200 - 1350 = 2850 g, puis 2850 ÷ 150 = 19 sachets.",
+     "en": "4200 - 1350 = 2850 g, then 2850 ÷ 150 = 19 pouches."
+    },
+    "wrong": {
+     "fr": "Retire d’abord les grammes du goûter, puis partage le reste.",
+     "en": "First take away the snack grams, then share the rest."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.001",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Le thermomètre de la salle d’attente est noté chaque heure.",
+    "en": "The waiting room thermometer is noted every hour."
+   },
+   "prompt": {
+    "fr": "Quelle est la plus grande hausse de température entre deux relevés consécutifs ?",
+    "en": "What is the biggest rise in temperature between two consecutive readings?"
+   },
+   "hint": {
+    "fr": "Calcule la hausse de chaque paire de barres voisines.",
+    "en": "Work out the rise for each pair of neighbouring bars."
+   },
+   "explain": {
+    "fr": "Les hausses sont 2, 3 et 3 (de 23 à 26) ; la baisse entre 10 h et 11 h ne compte pas. La plus grande est 3 degrés.",
+    "en": "The rises are 2, 3 and 3 (from 23 to 26); the drop between 10:00 and 11:00 does not count. The biggest is 3 degrees."
+   },
+   "tags": [
+    "graph",
+    "temperature",
+    "difference"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "wall-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "8 h",
+        "en": "8:00"
+       },
+       "value": 19
+      },
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 21
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 24
+      },
+      {
+       "label": {
+        "fr": "11 h",
+        "en": "11:00"
+       },
+       "value": 23
+      },
+      {
+       "label": {
+        "fr": "12 h",
+        "en": "12:00"
+       },
+       "value": 26
+      }
+     ],
+     "max": 30
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 3,
+    "calc": "24-21"
+   },
+   "common_errors": [
+    {
+     "value": 7,
+     "misconception": "mis_read_scale",
+     "feedback": {
+      "fr": "7 est la hausse totale de 8 h à 12 h. Compare seulement deux relevés voisins.",
+      "en": "7 is the total rise from 8:00 to 12:00. Compare only two neighbouring readings."
+     }
+    },
+    {
+     "value": 2,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Regarde chaque paire de barres voisines et garde la plus grande hausse.",
+      "en": "Look at each pair of neighbouring bars and keep the biggest rise."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "La plus grande hausse est de 3 degrés.",
+     "en": "The biggest rise is 3 degrees."
+    },
+    "wrong": {
+     "fr": "Soustrais chaque relevé du suivant et garde la plus grande hausse.",
+     "en": "Subtract each reading from the next and keep the biggest rise."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.002",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le thermomètre de la salle d’attente est noté chaque heure.",
+    "en": "The waiting room thermometer is noted every hour."
+   },
+   "prompt": {
+    "fr": "Quelle est la température la plus haute relevée entre 8 h et 11 h ?",
+    "en": "What is the highest temperature noted between 8:00 and 11:00?"
+   },
+   "hint": {
+    "fr": "Cherche la barre la plus haute parmi les quatre premières.",
+    "en": "Look for the tallest bar among the first four."
+   },
+   "explain": {
+    "fr": "Entre 8 h et 11 h, la barre de 10 h monte jusqu’à 24 degrés : c’est la plus haute.",
+    "en": "Between 8:00 and 11:00 the 10:00 bar reaches 24 degrees: it is the tallest."
+   },
+   "tags": [
+    "graph",
+    "temperature",
+    "maximum"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "wall-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "8 h",
+        "en": "8:00"
+       },
+       "value": 19
+      },
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 21
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 24
+      },
+      {
+       "label": {
+        "fr": "11 h",
+        "en": "11:00"
+       },
+       "value": 23
+      },
+      {
+       "label": {
+        "fr": "12 h",
+        "en": "12:00"
+       },
+       "value": 26
+      }
+     ],
+     "max": 30
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "19",
+      "en": "19"
+     },
+     "misconception": "mis_read_wrong_bar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "21",
+      "en": "21"
+     },
+     "misconception": "mis_read_wrong_bar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "23",
+      "en": "23"
+     },
+     "misconception": "mis_read_wrong_bar"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "24",
+      "en": "24"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
+   },
+   "reaction": {
+    "right": {
+     "fr": "La barre de 10 h est la plus haute : 24 degrés.",
+     "en": "The 10:00 bar is the tallest: 24 degrees."
+    },
+    "wrong": {
+     "fr": "Compare les hauteurs des barres, pas les heures.",
+     "en": "Compare the bar heights, not the times."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.003",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Quatre relevés de température de l’eau du bain des peluches sont notés.",
+    "en": "Four water temperature readings for the plush bath are noted."
+   },
+   "prompt": {
+    "fr": "Quelle est la température moyenne de ces quatre relevés, en degrés ?",
+    "en": "What is the average temperature of these four readings, in degrees?"
+   },
+   "hint": {
+    "fr": "Additionne les quatre relevés, puis partage en 4.",
+    "en": "Add the four readings, then share by 4."
+   },
+   "explain": {
+    "fr": "18 + 22 + 20 + 24 = 84. 84 ÷ 4 = 21 degrés.",
+    "en": "18 + 22 + 20 + 24 = 84. 84 ÷ 4 = 21 degrees."
+   },
+   "tags": [
+    "graph",
+    "average",
+    "temperature"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bath-thermometer",
+      "object": "four-bath-readings",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Eau du bain (°C)",
+      "en": "Bath water (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Lundi",
+        "en": "Mon"
+       },
+       "value": 18
+      },
+      {
+       "label": {
+        "fr": "Mardi",
+        "en": "Tue"
+       },
+       "value": 22
+      },
+      {
+       "label": {
+        "fr": "Mercredi",
+        "en": "Wed"
+       },
+       "value": 20
+      },
+      {
+       "label": {
+        "fr": "Jeudi",
+        "en": "Thu"
+       },
+       "value": 24
+      }
+     ],
+     "max": 30
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 21,
+    "calc": "(18+22+20+24)/4"
+   },
+   "common_errors": [
+    {
+     "value": 84,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as seulement additionné. Partage ensuite en 4.",
+      "en": "You only added. Then share by 4."
+     }
+    },
+    {
+     "value": 22,
+     "misconception": "mis_estimate_rounding",
+     "feedback": {
+      "fr": "Calcule la moyenne exacte : additionne puis divise par 4.",
+      "en": "Work out the exact average: add, then divide by 4."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "84 ÷ 4 = 21 degrés.",
+     "en": "84 ÷ 4 = 21 degrees."
+    },
+    "wrong": {
+     "fr": "La moyenne, c’est le total partagé également entre les relevés.",
+     "en": "The average is the total shared equally among the readings."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.004",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La salle d’attente a eu 19, 21, 24, 23 et 26 degrés, de 8 h à 12 h.",
+    "en": "The waiting room was 19, 21, 24, 23 and 26 degrees, from 8:00 to 12:00."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : la température a baissé de plus de 2 degrés entre 10 h et 11 h.",
+    "en": "True or false: the temperature dropped by more than 2 degrees between 10:00 and 11:00."
+   },
+   "hint": {
+    "fr": "Compare la hauteur des barres de 10 h et de 11 h.",
+    "en": "Compare the height of the 10:00 and 11:00 bars."
+   },
+   "explain": {
+    "fr": "De 24 à 23, la baisse est de 1 degré seulement. C’est faux.",
+    "en": "From 24 to 23 the drop is only 1 degree. It is false."
+   },
+   "tags": [
+    "graph",
+    "true-false",
+    "difference"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "wall-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "8 h",
+        "en": "8:00"
+       },
+       "value": 19
+      },
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 21
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 24
+      },
+      {
+       "label": {
+        "fr": "11 h",
+        "en": "11:00"
+       },
+       "value": 23
+      },
+      {
+       "label": {
+        "fr": "12 h",
+        "en": "12:00"
+       },
+       "value": 26
+      }
+     ],
+     "max": 30
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_read_scale"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Faux : la baisse est de 1 degré.",
+     "en": "False: the drop is 1 degree."
+    },
+    "wrong": {
+     "fr": "Soustrais les deux hauteurs pour voir la baisse.",
+     "en": "Subtract the two heights to see the drop."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.005",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "estimate",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Le thermomètre de la salle indique 21 degrés à 9 h et 24 degrés à 10 h.",
+    "en": "The room thermometer shows 21 degrees at 9:00 and 24 degrees at 10:00."
+   },
+   "prompt": {
+    "fr": "À 9 h 30, la température est environ au milieu de ces deux relevés. Environ combien de degrés ?",
+    "en": "At 9:30 the temperature is about halfway between these two readings. About how many degrees?"
+   },
+   "hint": {
+    "fr": "Cherche le milieu entre la hauteur de 9 h et celle de 10 h.",
+    "en": "Look for the middle between the 9:00 height and the 10:00 height."
+   },
+   "explain": {
+    "fr": "Entre 21 et 24, le milieu est 22,5. Environ 22 à 24 degrés.",
+    "en": "Between 21 and 24 the middle is 22.5. About 22 to 24 degrees."
+   },
+   "tags": [
+    "graph",
+    "estimate",
+    "middle"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "wall-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "answer": {
+    "kind": "range",
+    "min": 22,
+    "max": 24,
+    "exact_for_check": 22.5,
+    "calc": "(21+24)/2"
+   },
+   "common_errors": [
+    {
+     "value": 45,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as additionné les deux relevés. Le milieu se trouve entre eux.",
+      "en": "You added the two readings. The middle lies between them."
+     }
+    }
+   ],
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 21
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 24
+      }
+     ],
+     "max": 30
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "Le milieu entre 21 et 24 est à égale distance des deux relevés.",
+     "en": "The middle between 21 and 24 is the same distance from both readings."
+    },
+    "wrong": {
+     "fr": "Le milieu est à égale distance des deux hauteurs.",
+     "en": "The middle is at the same distance from both heights."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.006",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "La température de la salle monte du même pas chaque heure. Elle vaut 17, 19 et 21 degrés à 9 h, 10 h et 11 h.",
+    "en": "The room temperature rises by the same step each hour. It is 17, 19 and 21 degrees at 9:00, 10:00 and 11:00."
+   },
+   "prompt": {
+    "fr": "Si la courbe continue ainsi, quelle température à 14 h, en degrés ?",
+    "en": "If the graph goes on like this, what is the temperature at 14:00, in degrees?"
+   },
+   "hint": {
+    "fr": "Trouve de combien monte la température chaque heure.",
+    "en": "Find how much the temperature rises each hour."
+   },
+   "explain": {
+    "fr": "La hausse est de 2 degrés par heure. De 9 h à 14 h : 5 hausses. 17 + 10 = 27 degrés.",
+    "en": "The rise is 2 degrees an hour. From 9:00 to 14:00: 5 rises. 17 + 10 = 27 degrees."
+   },
+   "tags": [
+    "graph",
+    "pattern",
+    "temperature"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "wall-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 17
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 19
+      },
+      {
+       "label": {
+        "fr": "11 h",
+        "en": "11:00"
+       },
+       "value": 21
+      }
+     ],
+     "max": 30
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 27,
+    "calc": "17+2*5"
+   },
+   "common_errors": [
+    {
+     "value": 25,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Tu t’es arrêté une heure trop tôt. Compte jusqu’à 14 h.",
+      "en": "You stopped one hour too early. Count up to 14:00."
+     }
+    },
+    {
+     "value": 29,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "Tu as compté une heure de trop. De 9 h à 14 h, il y a 5 hausses.",
+      "en": "You counted one hour too many. From 9:00 to 14:00 there are 5 rises."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "5 hausses de 2 degrés : 17 + 10 = 27.",
+     "en": "5 rises of 2 degrees: 17 + 10 = 27."
+    },
+    "wrong": {
+     "fr": "Compte les heures entre 9 h et 14 h, puis multiplie par la hausse.",
+     "en": "Count the hours between 9:00 and 14:00, then multiply by the rise."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.001",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Léa choisit un pansement de jeu pour une peluche.",
+    "en": "Lea picks a toy bandage for a plush patient."
+   },
+   "prompt": {
+    "fr": "Il y a 3 couleurs et 4 dessins. Combien de pansements différents peut-il choisir ?",
+    "en": "There are 3 colours and 4 pictures. How many different bandages can he choose?"
+   },
+   "hint": {
+    "fr": "Fais un tableau : une ligne par couleur.",
+    "en": "Make a table: one row per colour."
+   },
+   "explain": {
+    "fr": "3 couleurs et 4 dessins : 3 × 4 = 12 pansements différents.",
+    "en": "3 colours and 4 pictures: 3 × 4 = 12 different bandages."
+   },
+   "tags": [
+    "outcomes",
+    "counting",
+    "table"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bandage-choices",
+      "object": "colour-picture-grid",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 3,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 1,
+       "y": 2,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 2,
+       "y": 2,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 3,
+       "y": 2,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 4,
+       "y": 2,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 1,
+       "y": 3,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 2,
+       "y": 3,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 3,
+       "y": 3,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      },
+      {
+       "x": 4,
+       "y": 3,
+       "label": {
+        "fr": "dessin",
+        "en": "picture"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 12,
+    "calc": "3*4"
+   },
+   "common_errors": [
+    {
+     "value": 7,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque couleur va avec chaque dessin : on multiplie.",
+      "en": "Each colour goes with each picture: we multiply."
+     }
+    },
+    {
+     "value": 4,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Compte une ligne pour chaque couleur.",
+      "en": "Count one row for each colour."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "3 lignes de 4 : 12 choix.",
+     "en": "3 rows of 4: 12 choices."
+    },
+    "wrong": {
+     "fr": "Chaque couleur se combine avec tous les dessins.",
+     "en": "Each colour pairs with every picture."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.002",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Léa lance deux pièces de jeu pour décider qui passe en premier.",
+    "en": "Lea tosses two toy coins to decide who goes first."
+   },
+   "prompt": {
+    "fr": "Chaque pièce tombe sur pile ou sur face. Combien de résultats possibles y a-t-il avec deux pièces ?",
+    "en": "Each coin lands heads or tails. How many possible results are there with two coins?"
+   },
+   "hint": {
+    "fr": "Écris tous les couples : pile-pile, pile-face...",
+    "en": "Write all the pairs: heads-heads, heads-tails..."
+   },
+   "explain": {
+    "fr": "Pile-pile, pile-face, face-pile, face-face : 4 résultats.",
+    "en": "Heads-heads, heads-tails, tails-heads, tails-tails: 4 results."
+   },
+   "tags": [
+    "outcomes",
+    "coins",
+    "counting"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "coin-toss",
+      "object": "two-coins",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 2,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "pièce 1",
+        "en": "coin 1"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "pièce 2",
+        "en": "coin 2"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "2*2"
+   },
+   "common_errors": [
+    {
+     "value": 2,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Il y a 2 résultats pour une pièce. Combine-les avec l’autre pièce.",
+      "en": "There are 2 results for one coin. Combine them with the other coin."
+     }
+    },
+    {
+     "value": 3,
+     "misconception": "mis_chance_equal",
+     "feedback": {
+      "fr": "Pile-face et face-pile sont deux résultats différents.",
+      "en": "Heads-tails and tails-heads are two different results."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Pile-pile, pile-face, face-pile, face-face : 4 résultats.",
+     "en": "Heads-heads, heads-tails, tails-heads, tails-tails: 4 results."
+    },
+    "wrong": {
+     "fr": "L’ordre compte : écris tous les couples de résultats.",
+     "en": "Order matters: write all the pairs of results."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.003",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un sac de jeu contient 10 boules : 2 rouges, 3 bleues et 5 jaunes.",
+    "en": "A toy bag holds 10 balls: 2 red, 3 blue and 5 yellow."
+   },
+   "prompt": {
+    "fr": "Léa tire une boule sans regarder. Quelle fraction des résultats donne une boule jaune ?",
+    "en": "Lea draws a ball without looking. What fraction of the results gives a yellow ball?"
+   },
+   "hint": {
+    "fr": "Compte toutes les boules, puis les jaunes.",
+    "en": "Count all the balls, then the yellow ones."
+   },
+   "explain": {
+    "fr": "5 boules jaunes sur 10 : 5/10, c’est 1/2.",
+    "en": "5 yellow balls out of 10: 5/10, which is 1/2."
+   },
+   "tags": [
+    "outcomes",
+    "probability",
+    "fraction"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "ball-bag",
+      "object": "colour-bag",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 5,
+     "rows": 2,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "rouge",
+        "en": "red"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "rouge",
+        "en": "red"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "bleue",
+        "en": "blue"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "bleue",
+        "en": "blue"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "bleue",
+        "en": "blue"
+       }
+      },
+      {
+       "x": 1,
+       "y": 2,
+       "label": {
+        "fr": "jaune",
+        "en": "yellow"
+       }
+      },
+      {
+       "x": 2,
+       "y": 2,
+       "label": {
+        "fr": "jaune",
+        "en": "yellow"
+       }
+      },
+      {
+       "x": 3,
+       "y": 2,
+       "label": {
+        "fr": "jaune",
+        "en": "yellow"
+       }
+      },
+      {
+       "x": 4,
+       "y": 2,
+       "label": {
+        "fr": "jaune",
+        "en": "yellow"
+       }
+      },
+      {
+       "x": 5,
+       "y": 2,
+       "label": {
+        "fr": "jaune",
+        "en": "yellow"
+       }
+      }
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "1/3",
+      "en": "1/3"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "1/2",
+      "en": "1/2"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "5/3",
+      "en": "5/3"
+     },
+     "misconception": "mis_fraction_denominator"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "3/10",
+      "en": "3/10"
+     },
+     "misconception": "mis_partial_result"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   },
+   "reaction": {
+    "right": {
+     "fr": "5 boules sur 10 : la moitié des résultats.",
+     "en": "5 balls out of 10: half of the results."
+    },
+    "wrong": {
+     "fr": "Le total est en bas de la fraction, les boules jaunes en haut.",
+     "en": "The total goes at the bottom of the fraction, the yellow balls on top."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.004",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "truefalse",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Léa lance un dé de jeu à 6 faces et une pièce en même temps.",
+    "en": "Lea rolls a 6 sided toy die and tosses a coin at the same time."
+   },
+   "prompt": {
+    "fr": "Vrai ou faux : il y a 8 résultats possibles en tout.",
+    "en": "True or false: there are 8 possible results in all."
+   },
+   "hint": {
+    "fr": "Chaque face du dé peut aller avec pile ou avec face.",
+    "en": "Each face of the die can go with heads or with tails."
+   },
+   "explain": {
+    "fr": "6 faces et 2 côtés de pièce : 6 × 2 = 12 résultats. 6 + 2 = 8 est une erreur.",
+    "en": "6 faces and 2 coin sides: 6 × 2 = 12 results. 6 + 2 = 8 is a mistake."
+   },
+   "tags": [
+    "outcomes",
+    "true-false",
+    "die-and-coin"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "dice-coin",
+      "object": "die-and-coin",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "dice",
+    "data": {
+     "dice": [
+      6
+     ]
+    }
+   },
+   "answer": {
+    "kind": "truefalse",
+    "value": false,
+    "misconception": "mis_add_instead_of_multiply"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Faux : on multiplie, 6 × 2 = 12.",
+     "en": "False: we multiply, 6 × 2 = 12."
+    },
+    "wrong": {
+     "fr": "Chaque résultat du dé se combine avec les deux résultats de la pièce.",
+     "en": "Each die result pairs with both coin results."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.005",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Le menu du goûter des peluches propose des choix à composer.",
+    "en": "The plush snack menu offers choices to put together."
+   },
+   "prompt": {
+    "fr": "Il y a 3 soupes, 2 plats et 4 desserts de jeu. Combien de repas différents peut-on composer ?",
+    "en": "There are 3 toy soups, 2 dishes and 4 desserts. How many different meals can be put together?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord soupe et plat, puis ajoute les desserts.",
+    "en": "First find soup and dish, then add the desserts."
+   },
+   "explain": {
+    "fr": "3 × 2 = 6 paires soupe-plat. 6 × 4 = 24 repas.",
+    "en": "3 × 2 = 6 soup-dish pairs. 6 × 4 = 24 meals."
+   },
+   "tags": [
+    "outcomes",
+    "menu",
+    "multiplication"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "snack-menu",
+      "object": "menu-board",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "3 soupes",
+        "en": "3 soups"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "2 plats",
+        "en": "2 dishes"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "4 desserts",
+        "en": "4 desserts"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 24,
+    "calc": "3*2*4"
+   },
+   "common_errors": [
+    {
+     "value": 9,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque choix se combine avec les autres : on multiplie.",
+      "en": "Each choice combines with the others: we multiply."
+     }
+    },
+    {
+     "value": 6,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as oublié les desserts.",
+      "en": "You forgot the desserts."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "3 × 2 × 4 = 24 repas.",
+     "en": "3 × 2 × 4 = 24 meals."
+    },
+    "wrong": {
+     "fr": "Multiplie le nombre de choix de chaque étape.",
+     "en": "Multiply the number of choices at each step."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.006",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "order",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Quatre jeux de hasard de la clinique ont un nombre de résultats différent.",
+    "en": "Four clinic chance games have a different number of results."
+   },
+   "prompt": {
+    "fr": "Range ces jeux du moins de résultats possibles au plus de résultats possibles.",
+    "en": "Put these games from the fewest possible results to the most possible results."
+   },
+   "hint": {
+    "fr": "Compte les résultats de chaque jeu.",
+    "en": "Count the results of each game."
+   },
+   "explain": {
+    "fr": "Une pièce : 2. Deux pièces : 4. Un dé : 6. Un dé et une pièce : 12.",
+    "en": "One coin: 2. Two coins: 4. One die: 6. A die and a coin: 12."
+   },
+   "tags": [
+    "outcomes",
+    "order",
+    "compare"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "dice-coin",
+      "object": "four-game-cards",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "un dé",
+      "en": "one die"
+     },
+     "key": "6"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "une pièce",
+      "en": "one coin"
+     },
+     "key": "2"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "un dé et une pièce",
+      "en": "a die and a coin"
+     },
+     "key": "12"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "deux pièces",
+      "en": "two coins"
+     },
+     "key": "4"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "b",
+     "d",
+     "a",
+     "c"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "dé",
+        "en": "die"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "pièce",
+        "en": "coin"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "dé et pièce",
+        "en": "die and coin"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "deux pièces",
+        "en": "two coins"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "2, 4, 6 puis 12 résultats.",
+     "en": "2, 4, 6 then 12 results."
+    },
+    "wrong": {
+     "fr": "Un jeu avec deux éléments multiplie les résultats de chacun.",
+     "en": "A game with two parts multiplies the results of each."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.007",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 1,
+   "story": {
+    "fr": "Quatre flacons de jus attendent sur la table de la clinique des peluches.",
+    "en": "Four juice bottles wait on the teddy clinic table."
+   },
+   "prompt": {
+    "fr": "Range ces volumes du plus petit au plus grand.",
+    "en": "Put these volumes from the smallest to the biggest."
+   },
+   "hint": {
+    "fr": "Écris chaque volume en mL.",
+    "en": "Write each volume in mL."
+   },
+   "explain": {
+    "fr": "En mL : 250, 500, 1000 et 2000.",
+    "en": "In mL: 250, 500, 1000 and 2000."
+   },
+   "tags": [
+    "capacity",
+    "order",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-juice",
+      "object": "four-bottles-table",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "1 L",
+      "en": "1 L"
+     },
+     "key": "1000"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "250 mL",
+      "en": "250 mL"
+     },
+     "key": "250"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "2 L",
+      "en": "2 L"
+     },
+     "key": "2000"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "500 mL",
+      "en": "500 mL"
+     },
+     "key": "500"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "b",
+     "d",
+     "a",
+     "c"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 4,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "1 L",
+        "en": "1 L"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "250 mL",
+        "en": "250 mL"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "2 L",
+        "en": "2 L"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "500 mL",
+        "en": "500 mL"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "250 mL, 500 mL, 1 L puis 2 L : le bon ordre.",
+     "en": "250 mL, 500 mL, 1 L then 2 L: the right order."
+    },
+    "wrong": {
+     "fr": "Un litre vaut 1000 mL : change d’abord les litres en mL.",
+     "en": "One litre is 1000 mL: first change the litres into mL."
+    }
+   }
+  },
+  {
+   "id": "medecine.flacons.008",
+   "quest": "medecine.flacons",
+   "skill": "MES-E03",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Un grand flacon de jus de vitamines doit remplir de petits verres de jeu.",
+    "en": "A big bottle of vitamin juice must fill small toy cups."
+   },
+   "prompt": {
+    "fr": "Le flacon contient 1,5 L. Chaque verre contient 150 mL. Combien de verres peut-on remplir ?",
+    "en": "The bottle holds 1.5 L. Each cup holds 150 mL. How many cups can be filled?"
+   },
+   "hint": {
+    "fr": "Passe 1,5 L en mL.",
+    "en": "Turn 1.5 L into mL."
+   },
+   "explain": {
+    "fr": "1,5 L = 1500 mL. 1500 ÷ 150 = 10 verres.",
+    "en": "1.5 L = 1500 mL. 1500 ÷ 150 = 10 cups."
+   },
+   "tags": [
+    "capacity",
+    "division",
+    "cups"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "juice-cups",
+      "object": "bottle-and-ten-cups",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 1500,
+     "step": 150
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 10,
+    "calc": "1500/150"
+   },
+   "common_errors": [
+    {
+     "value": 100,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "1,5 L font 1500 mL, pas 150 000 mL.",
+      "en": "1.5 L is 1500 mL, not 150 000 mL."
+     }
+    },
+    {
+     "value": 1350,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Il faut trouver combien de fois 150 entre dans le total.",
+      "en": "Find how many times 150 fits into the total."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "1500 mL ÷ 150 mL = 10 verres.",
+     "en": "1500 mL ÷ 150 mL = 10 cups."
+    },
+    "wrong": {
+     "fr": "Mets le flacon en mL, puis cherche combien de fois 150 y entre.",
+     "en": "Put the bottle in mL, then see how many times 150 fits."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.007",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 2,
+   "story": {
+    "fr": "Un long ruban de gaze de jeu sert à faire des bandages pour les peluches.",
+    "en": "A long toy gauze ribbon is used to make bandages for the plush patients."
+   },
+   "prompt": {
+    "fr": "Le ruban mesure 3,6 m. Léa en coupe 1,4 m. Combien de mètres reste-t-il ?",
+    "en": "The ribbon is 3.6 m long. Lea cuts off 1.4 m. How many metres are left?"
+   },
+   "hint": {
+    "fr": "Soustrais les dixièmes, puis les unités.",
+    "en": "Subtract the tenths, then the ones."
+   },
+   "explain": {
+    "fr": "3,6 - 1,4 = 2,2. Il reste 2,2 m.",
+    "en": "3.6 - 1.4 = 2.2. There are 2.2 m left."
+   },
+   "tags": [
+    "decimals",
+    "subtraction",
+    "length"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "gauze-ribbon",
+      "object": "ribbon-and-scissors",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 4,
+     "step": 1
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 2.2,
+    "calc": "3.6-1.4"
+   },
+   "common_errors": [
+    {
+     "value": 5,
+     "misconception": "mis_subtract_instead_of_add",
+     "feedback": {
+      "fr": "Tu as additionné. Léa coupe un morceau, il en reste moins.",
+      "en": "You added. Lea cuts a piece off, so less is left."
+     }
+    },
+    {
+     "value": 2.8,
+     "misconception": "mis_forgot_borrow",
+     "feedback": {
+      "fr": "Regarde les dixièmes : 6 moins 4.",
+      "en": "Look at the tenths: 6 minus 4."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "3,6 - 1,4 = 2,2 m.",
+     "en": "3.6 - 1.4 = 2.2 m."
+    },
+    "wrong": {
+     "fr": "Aligne les virgules puis soustrais colonne par colonne.",
+     "en": "Line up the commas then subtract column by column."
+    }
+   }
+  },
+  {
+   "id": "medecine.mesures.008",
+   "quest": "medecine.mesures",
+   "skill": "ARI-OPE-C03a",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 3,
+   "story": {
+    "fr": "Léa verse trois tasses de sirop de jeu dans le pichet.",
+    "en": "Lea pours three cups of toy syrup into the jug."
+   },
+   "prompt": {
+    "fr": "Les tasses contiennent 0,35 L, 0,4 L et 0,3 L. Combien de litres dans le pichet ?",
+    "en": "The cups hold 0.35 L, 0.4 L and 0.3 L. How many litres are in the jug?"
+   },
+   "hint": {
+    "fr": "Écris 0,4 comme 0,40.",
+    "en": "Write 0.4 as 0.40."
+   },
+   "explain": {
+    "fr": "0,35 + 0,40 = 0,75. Puis 0,75 + 0,30 = 1,05 L.",
+    "en": "0.35 + 0.40 = 0.75. Then 0.75 + 0.30 = 1.05 L."
+   },
+   "tags": [
+    "decimals",
+    "addition",
+    "litre"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-mix",
+      "object": "three-cups-jug",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Volume (L)",
+      "en": "Volume (L)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Tasse A",
+        "en": "Cup A"
+       },
+       "value": 0.35
+      },
+      {
+       "label": {
+        "fr": "Tasse B",
+        "en": "Cup B"
+       },
+       "value": 0.4
+      },
+      {
+       "label": {
+        "fr": "Tasse C",
+        "en": "Cup C"
+       },
+       "value": 0.3
+      }
+     ],
+     "max": 1
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 1.05,
+    "calc": "0.35+0.4+0.3"
+   },
+   "common_errors": [
+    {
+     "value": 0.95,
+     "misconception": "mis_forgot_carry",
+     "feedback": {
+      "fr": "Une retenue s’est perdue dans les centièmes.",
+      "en": "A carry got lost in the hundredths."
+     }
+    },
+    {
+     "value": 10.5,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "Regarde la virgule : le total est proche de 1.",
+      "en": "Look at the comma: the total is close to 1."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "0,35 + 0,40 + 0,30 = 1,05 L.",
+     "en": "0.35 + 0.40 + 0.30 = 1.05 L."
+    },
+    "wrong": {
+     "fr": "Additionne les tasses deux par deux en alignant les virgules.",
+     "en": "Add the cups two at a time, lining up the commas."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.007",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "word",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Un flacon de sirop de jeu est coupé en dixièmes. Il est rempli de 3/10.",
+    "en": "A toy syrup bottle is cut into tenths. It is filled to 3/10."
+   },
+   "prompt": {
+    "fr": "Combien de dixièmes faut-il encore verser pour remplir tout le flacon ?",
+    "en": "How many more tenths must be poured to fill the whole bottle?"
+   },
+   "hint": {
+    "fr": "Le flacon plein vaut 10 dixièmes.",
+    "en": "The full bottle is 10 tenths."
+   },
+   "explain": {
+    "fr": "10 - 3 = 7 : il manque 7 dixièmes.",
+    "en": "10 - 3 = 7: 7 tenths are missing."
+   },
+   "tags": [
+    "fractions",
+    "whole",
+    "missing-part"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "tenths-bottle",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "fraction",
+    "data": {
+     "parts": 10,
+     "filled": 3
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 7,
+    "calc": "10-3"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "3 dixièmes, c’est ce qui est déjà dedans.",
+      "en": "3 tenths is what is already inside."
+     }
+    },
+    {
+     "value": 13,
+     "misconception": "mis_wrong_operation",
+     "feedback": {
+      "fr": "Le flacon plein vaut 10 dixièmes. Retire ce qui est déjà dedans.",
+      "en": "The full bottle is 10 tenths. Take away what is already inside."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "10 - 3 = 7 dixièmes.",
+     "en": "10 - 3 = 7 tenths."
+    },
+    "wrong": {
+     "fr": "Retire de 10 dixièmes ce qui est déjà dans le flacon.",
+     "en": "Take from 10 tenths what is already in the bottle."
+    }
+   }
+  },
+  {
+   "id": "medecine.parts.008",
+   "quest": "medecine.parts",
+   "skill": "ARI-SEN-B10",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Cinq verres de sirop de jeu sont remplis en douzièmes.",
+    "en": "Five glasses of toy syrup are filled in twelfths."
+   },
+   "prompt": {
+    "fr": "Range ces parts remplies du plus petit au plus grand.",
+    "en": "Put these filled parts from the smallest to the biggest."
+   },
+   "hint": {
+    "fr": "Tous les verres sont coupés en 12 parts égales.",
+    "en": "All the glasses are cut into 12 equal parts."
+   },
+   "explain": {
+    "fr": "Même dénominateur : on range les numérateurs 2, 5, 7, 8 et 11.",
+    "en": "Same denominator: we order the numerators 2, 5, 7, 8 and 11."
+   },
+   "tags": [
+    "fractions",
+    "order",
+    "same-denominator"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-glasses",
+      "object": "five-glasses-twelfths",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "items": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "5/12",
+      "en": "5/12"
+     },
+     "key": "5/12"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "11/12",
+      "en": "11/12"
+     },
+     "key": "11/12"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "2/12",
+      "en": "2/12"
+     },
+     "key": "1/6"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "8/12",
+      "en": "8/12"
+     },
+     "key": "2/3"
+    },
+    {
+     "id": "e",
+     "text": {
+      "fr": "7/12",
+      "en": "7/12"
+     },
+     "key": "7/12"
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "c",
+     "a",
+     "e",
+     "d",
+     "b"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   },
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 5,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "5/12",
+        "en": "5/12"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "11/12",
+        "en": "11/12"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "2/12",
+        "en": "2/12"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "8/12",
+        "en": "8/12"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "7/12",
+        "en": "7/12"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "2/12, 5/12, 7/12, 8/12 puis 11/12.",
+     "en": "2/12, 5/12, 7/12, 8/12 then 11/12."
+    },
+    "wrong": {
+     "fr": "Compare seulement les numérateurs, les parts ont la même taille.",
+     "en": "Compare only the numerators, the parts are the same size."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.007",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "story": {
+    "fr": "Une visite à la clinique des peluches commence à 10 h 30.",
+    "en": "A visit to the teddy clinic starts at 10:30."
+   },
+   "prompt": {
+    "fr": "Elle dure 1 h 50 min. À quelle heure finit-elle ?",
+    "en": "It lasts 1 h 50 min. At what time does it end?"
+   },
+   "hint": {
+    "fr": "Ajoute d’abord 1 h, puis 50 minutes.",
+    "en": "Add 1 h first, then 50 minutes."
+   },
+   "explain": {
+    "fr": "10 h 30 + 1 h = 11 h 30. Puis + 50 min : 11 h 30 + 30 min = 12 h, + 20 min = 12 h 20.",
+    "en": "10:30 + 1 h = 11:30. Then + 50 min: 11:30 + 30 min = 12:00, + 20 min = 12:20."
+   },
+   "tags": [
+    "time",
+    "end-time",
+    "schedule"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "visit-schedule",
+      "object": "start-end-clocks",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "clock",
+    "data": {
+     "hour": 10,
+     "minute": 30
+    }
+   },
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "11 h 80",
+      "en": "11:80"
+     },
+     "misconception": "mis_time_base"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "12 h 20",
+      "en": "12:20"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "12 h 30",
+      "en": "12:30"
+     },
+     "misconception": "mis_off_by_one"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "11 h 20",
+      "en": "11:20"
+     },
+     "misconception": "mis_partial_result"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   },
+   "reaction": {
+    "right": {
+     "fr": "Elle finit à 12 h 20.",
+     "en": "It ends at 12:20."
+    },
+    "wrong": {
+     "fr": "Quand les minutes dépassent une heure entière, passe à l’heure suivante.",
+     "en": "When the minutes go past a full hour, move on to the next hour."
+    }
+   }
+  },
+  {
+   "id": "medecine.rythme.008",
+   "quest": "medecine.rythme",
+   "skill": "MES-G02",
+   "type": "numeric",
+   "grade": 5,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un sirop de vitamines de jeu est donné 3 fois par jour pendant 2 semaines.",
+    "en": "A toy vitamin syrup is given 3 times a day for 2 weeks."
+   },
+   "prompt": {
+    "fr": "Combien de prises cela fait-il en tout ?",
+    "en": "How many doses is that in all?"
+   },
+   "hint": {
+    "fr": "Une semaine a 7 jours.",
+    "en": "A week has 7 days."
+   },
+   "explain": {
+    "fr": "2 semaines = 14 jours. 14 × 3 = 42 prises.",
+    "en": "2 weeks = 14 days. 14 × 3 = 42 doses."
+   },
+   "tags": [
+    "time",
+    "schedule",
+    "multiplication"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-schedule",
+      "object": "two-week-calendar",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "numberline",
+    "data": {
+     "min": 0,
+     "max": 14,
+     "step": 1
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 42,
+    "calc": "3*2*7"
+   },
+   "common_errors": [
+    {
+     "value": 21,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté une seule semaine. Il y en a 2.",
+      "en": "You counted one week. There are 2."
+     }
+    },
+    {
+     "value": 17,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Tu as additionné. Chaque jour a 3 prises : on multiplie.",
+      "en": "You added. Each day has 3 doses: we multiply."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "14 jours, 3 prises par jour : 42 prises.",
+     "en": "14 days, 3 doses a day: 42 doses."
+    },
+    "wrong": {
+     "fr": "Trouve les jours, puis multiplie par le nombre de prises par jour.",
+     "en": "Find the days, then multiply by the doses per day."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.007",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 3,
+   "story": {
+    "fr": "Chaque peluche reçoit 6 gouttes de vitamines de jeu, pas une de plus.",
+    "en": "Each plush patient gets 6 toy vitamin drops, not one more."
+   },
+   "prompt": {
+    "fr": "Dr Léa a 54 gouttes. Combien de peluches peut-il soigner ?",
+    "en": "Dr Lea has 54 drops. How many plush patients can he treat?"
+   },
+   "math_text": "6 × ? = 54",
+   "hint": {
+    "fr": "Cherche ? tel que 6 × ? = 54.",
+    "en": "Find ? such that 6 × ? = 54."
+   },
+   "explain": {
+    "fr": "6 × 9 = 54, donc 9 peluches.",
+    "en": "6 × 9 = 54, so 9 plush patients."
+   },
+   "tags": [
+    "ratio",
+    "missing-factor",
+    "drops"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "vitamin-drops",
+      "object": "drops-per-patient",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 9,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 6,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 7,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 8,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      },
+      {
+       "x": 9,
+       "y": 1,
+       "label": {
+        "fr": "6 gouttes",
+        "en": "6 drops"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 9,
+    "calc": "54/6"
+   },
+   "common_errors": [
+    {
+     "value": 48,
+     "misconception": "mis_subtract_instead_of_add",
+     "feedback": {
+      "fr": "Tu as soustrait. Cherche combien de fois 6 entre dans 54.",
+      "en": "You subtracted. See how many times 6 fits in 54."
+     }
+    },
+    {
+     "value": 324,
+     "misconception": "mis_multiply_instead_of_add",
+     "feedback": {
+      "fr": "Tu as multiplié. Il faut partager 54 en groupes de 6.",
+      "en": "You multiplied. Share 54 into groups of 6."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "54 ÷ 6 = 9 peluches.",
+     "en": "54 ÷ 6 = 9 plush patients."
+    },
+    "wrong": {
+     "fr": "Partage 54 gouttes en groupes de 6.",
+     "en": "Share 54 drops into groups of 6."
+    }
+   }
+  },
+  {
+   "id": "medecine.dosage.008",
+   "quest": "medecine.dosage",
+   "skill": "ARI-OPE-A08",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La recette de sirop de jeu : 5 mL de sirop pour 20 mL d’eau.",
+    "en": "The toy syrup recipe: 5 mL of syrup for 20 mL of water."
+   },
+   "prompt": {
+    "fr": "Léa veut utiliser 8 mL de sirop. Combien de mL d’eau faut-il ?",
+    "en": "Lea wants to use 8 mL of syrup. How many mL of water are needed?"
+   },
+   "hint": {
+    "fr": "Trouve d’abord combien de mL d’eau pour 1 mL de sirop.",
+    "en": "First find how many mL of water for 1 mL of syrup."
+   },
+   "explain": {
+    "fr": "20 ÷ 5 = 4 mL d’eau pour 1 mL de sirop. 8 × 4 = 32 mL d’eau.",
+    "en": "20 ÷ 5 = 4 mL of water for 1 mL of syrup. 8 × 4 = 32 mL of water."
+   },
+   "tags": [
+    "ratio",
+    "proportion",
+    "recipe"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "syrup-mix",
+      "object": "recipe-jugs",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 2,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "5 mL sirop",
+        "en": "5 mL syrup"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "20 mL eau",
+        "en": "20 mL water"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 32,
+    "calc": "8*20/5"
+   },
+   "common_errors": [
+    {
+     "value": 23,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Tu as ajouté 15 à 8. Le rapport reste le même : multiplie.",
+      "en": "You added 15 to 8. The ratio stays the same: multiply."
+     }
+    },
+    {
+     "value": 160,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as multiplié 8 par 20. Divise ensuite par 5.",
+      "en": "You multiplied 8 by 20. Then divide by 5."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "4 mL d’eau par mL de sirop : 8 × 4 = 32 mL.",
+     "en": "4 mL of water per mL of syrup: 8 × 4 = 32 mL."
+    },
+    "wrong": {
+     "fr": "Cherche la quantité d’eau pour 1 mL de sirop.",
+     "en": "Look for the amount of water for 1 mL of syrup."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.007",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Deux peluches passent sur la balance de la clinique l’une après l’autre.",
+    "en": "Two plush patients step on the clinic scale one after the other."
+   },
+   "prompt": {
+    "fr": "La première pèse 1,35 kg, la seconde 850 g. Quelle est leur masse totale en g ?",
+    "en": "The first weighs 1.35 kg, the second 850 g. What is their total mass in g?"
+   },
+   "hint": {
+    "fr": "Passe 1,35 kg en grammes.",
+    "en": "Turn 1.35 kg into grams."
+   },
+   "explain": {
+    "fr": "1,35 kg = 1350 g. 1350 + 850 = 2200 g.",
+    "en": "1.35 kg = 1350 g. 1350 + 850 = 2200 g."
+   },
+   "tags": [
+    "mass",
+    "addition",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "teddy-scale",
+      "object": "two-pets-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Masse (kg)",
+      "en": "Mass (kg)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Première",
+        "en": "First"
+       },
+       "value": 1.35
+      },
+      {
+       "label": {
+        "fr": "Seconde",
+        "en": "Second"
+       },
+       "value": 0.85
+      }
+     ],
+     "max": 2
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 2200,
+    "calc": "1350+850"
+   },
+   "common_errors": [
+    {
+     "value": 851.35,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Tu as additionné des kg et des g. Mets tout en grammes.",
+      "en": "You added kg and g. Put everything in grams."
+     }
+    },
+    {
+     "value": 1385,
+     "misconception": "mis_place_value",
+     "feedback": {
+      "fr": "1,35 kg font 1350 g. Ajoute ensuite 850 g.",
+      "en": "1.35 kg is 1350 g. Then add 850 g."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "Ça donne : 1350 g + 850 g = 2200 g.",
+     "en": "1350 g + 850 g = 2200 g."
+    },
+    "wrong": {
+     "fr": "Mets les deux masses dans la même unité avant d’additionner.",
+     "en": "Put both masses in the same unit before adding."
+    }
+   }
+  },
+  {
+   "id": "medecine.balance.008",
+   "quest": "medecine.balance",
+   "skill": "MES-F03",
+   "type": "estimate",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "La clinique prépare des sachets de croquettes de jeu pour la semaine.",
+    "en": "The clinic prepares toy kibble pouches for the week."
+   },
+   "prompt": {
+    "fr": "Il y a 19 sachets de 205 g. Environ combien de kg de croquettes en tout ?",
+    "en": "There are 19 pouches of 205 g. About how many kg of kibble in all?"
+   },
+   "hint": {
+    "fr": "Arrondis 19 à 20 et 205 à 200.",
+    "en": "Round 19 to 20 and 205 to 200."
+   },
+   "explain": {
+    "fr": "20 × 200 = 4000 g, soit environ 4 kg.",
+    "en": "20 × 200 = 4000 g, which is about 4 kg."
+   },
+   "tags": [
+    "mass",
+    "estimate",
+    "units"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "kibble-pouches",
+      "object": "pouch-pile-scale",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "answer": {
+    "kind": "range",
+    "min": 3.6,
+    "max": 4.2,
+    "exact_for_check": 3.895,
+    "calc": "19*205/1000"
+   },
+   "common_errors": [
+    {
+     "value": 3895,
+     "misconception": "mis_unit_ignored",
+     "feedback": {
+      "fr": "Ce nombre est en grammes. La question demande des kg.",
+      "en": "That number is in grams. The question asks for kg."
+     }
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 5,
+     "rows": 1,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "205 g",
+        "en": "205 g"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "205 g",
+        "en": "205 g"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "205 g",
+        "en": "205 g"
+       }
+      },
+      {
+       "x": 4,
+       "y": 1,
+       "label": {
+        "fr": "205 g",
+        "en": "205 g"
+       }
+      },
+      {
+       "x": 5,
+       "y": 1,
+       "label": {
+        "fr": "205 g",
+        "en": "205 g"
+       }
+      }
+     ]
+    }
+   },
+   "reaction": {
+    "right": {
+     "fr": "20 × 200 g = 4000 g : environ 4 kg.",
+     "en": "20 × 200 g = 4000 g: about 4 kg."
+    },
+    "wrong": {
+     "fr": "Arrondis les deux nombres, multiplie, puis passe en kg.",
+     "en": "Round both numbers, multiply, then go to kg."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.007",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "word",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Un bain de peluche refroidit du même pas chaque heure. Il est à 40, 36 et 32 degrés à 8 h, 9 h et 10 h.",
+    "en": "A plush bath cools by the same step each hour. It is at 40, 36 and 32 degrees at 8:00, 9:00 and 10:00."
+   },
+   "prompt": {
+    "fr": "Après combien d’heures, à partir de 8 h, l’eau atteint-elle 24 degrés ?",
+    "en": "After how many hours from 8:00 does the water reach 24 degrees?"
+   },
+   "hint": {
+    "fr": "Trouve de combien baisse la température en une heure.",
+    "en": "Find how much the temperature drops in one hour."
+   },
+   "explain": {
+    "fr": "La baisse est de 4 degrés par heure. De 40 à 24 : 16 degrés, donc 16 ÷ 4 = 4 heures.",
+    "en": "The drop is 4 degrees an hour. From 40 to 24: 16 degrees, so 16 ÷ 4 = 4 hours."
+   },
+   "tags": [
+    "graph",
+    "pattern",
+    "temperature"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "bath-thermometer",
+      "object": "cooling-bath",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Eau du bain (°C)",
+      "en": "Bath water (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "8 h",
+        "en": "8:00"
+       },
+       "value": 40
+      },
+      {
+       "label": {
+        "fr": "9 h",
+        "en": "9:00"
+       },
+       "value": 36
+      },
+      {
+       "label": {
+        "fr": "10 h",
+        "en": "10:00"
+       },
+       "value": 32
+      }
+     ],
+     "max": 45
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 4,
+    "calc": "(40-24)/4"
+   },
+   "common_errors": [
+    {
+     "value": 3,
+     "misconception": "mis_off_by_one",
+     "feedback": {
+      "fr": "À 3 heures, l’eau est encore à 28 degrés.",
+      "en": "After 3 hours the water is still at 28 degrees."
+     }
+    },
+    {
+     "value": 16,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "16 est la baisse totale. Divise-la par la baisse d’une heure.",
+      "en": "16 is the total drop. Divide it by the drop in one hour."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "16 degrés de baisse, 4 par heure : 4 heures.",
+     "en": "16 degrees of drop, 4 per hour: 4 hours."
+    },
+    "wrong": {
+     "fr": "Divise la baisse totale par la baisse d’une heure.",
+     "en": "Divide the total drop by the drop in one hour."
+    }
+   }
+  },
+  {
+   "id": "medecine.fievre.008",
+   "quest": "medecine.fievre",
+   "skill": "STA-03b",
+   "type": "visual",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Cinq relevés de température de la salle des peluches sont notés dans la semaine.",
+    "en": "Five temperature readings of the plush room are noted during the week."
+   },
+   "prompt": {
+    "fr": "Quelle est la température moyenne de ces cinq relevés, en degrés ?",
+    "en": "What is the average temperature of these five readings, in degrees?"
+   },
+   "hint": {
+    "fr": "Additionne les cinq relevés, puis partage en 5.",
+    "en": "Add the five readings, then share by 5."
+   },
+   "explain": {
+    "fr": "18 + 24 + 25 + 23 + 20 = 110. 110 ÷ 5 = 22 degrés.",
+    "en": "18 + 24 + 25 + 23 + 20 = 110. 110 ÷ 5 = 22 degrees."
+   },
+   "tags": [
+    "graph",
+    "average",
+    "temperature"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "room-thermometer",
+      "object": "five-day-thermometers",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "bars",
+    "data": {
+     "title": {
+      "fr": "Température de la salle (°C)",
+      "en": "Room temperature (°C)"
+     },
+     "bars": [
+      {
+       "label": {
+        "fr": "Lundi",
+        "en": "Mon"
+       },
+       "value": 18
+      },
+      {
+       "label": {
+        "fr": "Mardi",
+        "en": "Tue"
+       },
+       "value": 24
+      },
+      {
+       "label": {
+        "fr": "Mercredi",
+        "en": "Wed"
+       },
+       "value": 25
+      },
+      {
+       "label": {
+        "fr": "Jeudi",
+        "en": "Thu"
+       },
+       "value": 23
+      },
+      {
+       "label": {
+        "fr": "Vendredi",
+        "en": "Fri"
+       },
+       "value": 20
+      }
+     ],
+     "max": 30
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 22,
+    "calc": "(18+24+25+23+20)/5"
+   },
+   "common_errors": [
+    {
+     "value": 110,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as additionné sans partager en 5.",
+      "en": "You added without sharing by 5."
+     }
+    },
+    {
+     "value": 25,
+     "misconception": "mis_read_scale",
+     "feedback": {
+      "fr": "25 est le relevé le plus haut, pas la moyenne.",
+      "en": "25 is the highest reading, not the average."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "110 ÷ 5 = 22 degrés.",
+     "en": "110 ÷ 5 = 22 degrees."
+    },
+    "wrong": {
+     "fr": "La moyenne, c’est le total partagé également en 5.",
+     "en": "The average is the total shared equally into 5."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.007",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 4,
+   "story": {
+    "fr": "Léa habille une peluche avec un chapeau et une écharpe de jeu.",
+    "en": "Lea dresses a plush patient with a toy hat and a scarf."
+   },
+   "prompt": {
+    "fr": "Il a 5 chapeaux et 3 écharpes. Combien d’ensembles différents peut-il faire ?",
+    "en": "He has 5 hats and 3 scarves. How many different outfits can he make?"
+   },
+   "hint": {
+    "fr": "Fais un tableau : une ligne par chapeau.",
+    "en": "Make a table: one row per hat."
+   },
+   "explain": {
+    "fr": "5 chapeaux, 3 écharpes : 5 × 3 = 15 ensembles.",
+    "en": "5 hats, 3 scarves: 5 × 3 = 15 outfits."
+   },
+   "tags": [
+    "outcomes",
+    "counting",
+    "table"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "dress-up",
+      "object": "hat-scarf-grid",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "grid",
+    "data": {
+     "cols": 3,
+     "rows": 5,
+     "cells": [
+      {
+       "x": 1,
+       "y": 1,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 2,
+       "y": 1,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 3,
+       "y": 1,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 1,
+       "y": 2,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 2,
+       "y": 2,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 3,
+       "y": 2,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 1,
+       "y": 3,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 2,
+       "y": 3,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 3,
+       "y": 3,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 1,
+       "y": 4,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 2,
+       "y": 4,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 3,
+       "y": 4,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 1,
+       "y": 5,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 2,
+       "y": 5,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      },
+      {
+       "x": 3,
+       "y": 5,
+       "label": {
+        "fr": "écharpe",
+        "en": "scarf"
+       }
+      }
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 15,
+    "calc": "5*3"
+   },
+   "common_errors": [
+    {
+     "value": 8,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque chapeau va avec chaque écharpe : on multiplie.",
+      "en": "Each hat goes with each scarf: we multiply."
+     }
+    },
+    {
+     "value": 5,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté les chapeaux. Ajoute les écharpes avec chacun.",
+      "en": "You counted the hats. Pair the scarves with each."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "5 lignes de 3 : 15 ensembles.",
+     "en": "5 rows of 3: 15 outfits."
+    },
+    "wrong": {
+     "fr": "Chaque chapeau se combine avec toutes les écharpes.",
+     "en": "Each hat pairs with every scarf."
+    }
+   }
+  },
+  {
+   "id": "medecine.chances.008",
+   "quest": "medecine.chances",
+   "skill": "PRO-08a",
+   "type": "numeric",
+   "grade": 6,
+   "difficulty": 5,
+   "story": {
+    "fr": "Léa lance un dé de jeu à 6 faces deux fois de suite.",
+    "en": "Lea rolls a 6 sided toy die twice in a row."
+   },
+   "prompt": {
+    "fr": "On note les deux résultats dans l’ordre. Combien de couples de résultats sont possibles ?",
+    "en": "The two results are noted in order. How many pairs of results are possible?"
+   },
+   "hint": {
+    "fr": "Combien de résultats au second lancer pour chaque premier résultat ?",
+    "en": "How many results on the second roll for each first result?"
+   },
+   "explain": {
+    "fr": "6 résultats au premier lancer, 6 au second : 6 × 6 = 36 couples.",
+    "en": "6 results on the first roll, 6 on the second: 6 × 6 = 36 pairs."
+   },
+   "tags": [
+    "outcomes",
+    "dice",
+    "counting"
+   ],
+   "media": [
+    {
+     "role": "scene",
+     "criteria": {
+      "world": "medecine",
+      "topic": "dice-coin",
+      "object": "two-dice-grid",
+      "mood": "warm",
+      "kind": "illustration",
+      "setting": "clinic"
+     }
+    }
+   ],
+   "status": "published",
+   "author": "numerix-content-medecine",
+   "version": 1,
+   "visual": {
+    "kind": "dice",
+    "data": {
+     "dice": [
+      6,
+      6
+     ]
+    }
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 36,
+    "calc": "6*6"
+   },
+   "common_errors": [
+    {
+     "value": 12,
+     "misconception": "mis_add_instead_of_multiply",
+     "feedback": {
+      "fr": "Chaque résultat du premier lancer va avec les 6 du second : on multiplie.",
+      "en": "Each first result goes with all 6 of the second: we multiply."
+     }
+    },
+    {
+     "value": 6,
+     "misconception": "mis_partial_result",
+     "feedback": {
+      "fr": "Tu as compté un seul lancer.",
+      "en": "You counted one roll only."
+     }
+    }
+   ],
+   "reaction": {
+    "right": {
+     "fr": "6 × 6 = 36 couples de résultats.",
+     "en": "6 × 6 = 36 pairs of results."
+    },
+    "wrong": {
+     "fr": "Chaque premier résultat se combine avec les 6 du second lancer.",
+     "en": "Each first result pairs with the 6 of the second roll."
+    }
+   }
   }
  ]
 }
