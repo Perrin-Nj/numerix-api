@@ -274,6 +274,182 @@
       "target_count": 10
     },
     {
+      "id": "espace.planetes",
+      "world": "espace",
+      "ord": 1,
+      "skill": "ARI-SEN-C08",
+      "name": {
+        "fr": "Les planètes en décimaux",
+        "en": "Planets in decimals"
+      },
+      "goal": {
+        "fr": "Comparer et ranger des nombres décimaux sur les fiches des planètes",
+        "en": "Compare and order decimals on the planet cards"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "espace.ravitaillement",
+      "world": "espace",
+      "ord": 2,
+      "skill": "ARI-SEN-B03",
+      "name": {
+        "fr": "Le ravitaillement en fractions",
+        "en": "Supplies in fractions"
+      },
+      "goal": {
+        "fr": "Trouver une fraction d’un groupe et un pourcentage simple",
+        "en": "Find a fraction of a group and a simple percent"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "espace.sondes",
+      "world": "espace",
+      "ord": 3,
+      "skill": "ARI-OPE-C02a",
+      "name": {
+        "fr": "Les sondes et les décimaux",
+        "en": "Probes and decimals"
+      },
+      "goal": {
+        "fr": "Additionner et soustraire des décimaux avec les sondes",
+        "en": "Add and subtract decimals with the probes"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "espace.champsolaire",
+      "world": "espace",
+      "ord": 4,
+      "skill": "MES-B01b",
+      "name": {
+        "fr": "Le champ solaire",
+        "en": "The solar field"
+      },
+      "goal": {
+        "fr": "Calculer des aires et des volumes sur la base",
+        "en": "Work out areas and volumes on the base"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "espace.galaxie",
+      "world": "espace",
+      "ord": 1,
+      "skill": "ARI-SEN-A10",
+      "name": {
+        "fr": "La carte de la galaxie",
+        "en": "The galaxy map"
+      },
+      "goal": {
+        "fr": "Situer de grands nombres et des nombres négatifs sur une droite",
+        "en": "Place big numbers and negative numbers on a line"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "espace.vitesse",
+      "world": "espace",
+      "ord": 2,
+      "skill": "ARI-SOP-A03a",
+      "name": {
+        "fr": "Vitesse et proportions",
+        "en": "Speed and proportions"
+      },
+      "goal": {
+        "fr": "Utiliser un rapport, une vitesse ou un pourcentage",
+        "en": "Use a ratio, a speed or a percent"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "espace.probabilite",
+      "world": "espace",
+      "ord": 3,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "La salle de jeux",
+        "en": "The game room"
+      },
+      "goal": {
+        "fr": "Dénombrer les résultats possibles d’une expérience",
+        "en": "Count the possible results of an experiment"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "espace.graphiques",
+      "world": "espace",
+      "ord": 4,
+      "skill": "STA-03b",
+      "name": {
+        "fr": "Les tableaux de mission",
+        "en": "The mission tables"
+      },
+      "goal": {
+        "fr": "Lire des graphiques et des tableaux de mission",
+        "en": "Read mission graphs and tables"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ]
+    },
+    {
       "id": "cuisine.fournee",
       "world": "cuisine",
       "ord": 1,

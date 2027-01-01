@@ -1199,6 +1199,94 @@
       ],
       "style": "any",
       "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-C08",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C02a",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 5,
+      "strand": "mesure",
+      "skill": "MES-B01b",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A10",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SOP-A03a",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 6,
+      "strand": "probabilite",
+      "skill": "PRO-08a",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
+    },
+    {
+      "grade": 6,
+      "strand": "statistique",
+      "skill": "STA-03b",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "espace world grades 5 and 6"
     }
   ],
   "schema": 1
