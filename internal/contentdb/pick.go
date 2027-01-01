@@ -121,16 +121,25 @@ func pct(childID, label string, n int) int {
 // [same type as the last beat, grade below the child's, distance to the target difficulty, stable hash].
 // pickNo is the number of questions this child was served before (any stable counter works).
 func RankGrade(cands []Candidate, childID, avoidType string, target, childGrade, pickNo int) (Candidate, bool) {
-	return rankGrade(cands, childID, avoidType, target, childGrade, pickNo, false)
+	return rankGrade(cands, childID, avoidType, target, childGrade, pickNo, false, 0)
+}
+
+// RankGradeFloor is RankGrade that never serves a question below school year floor (floor 0 = no floor, the same as
+// RankGrade). Used for grade 5 and 6 children, who must not fall back to much lower years.
+func RankGradeFloor(cands []Candidate, childID, avoidType string, target, childGrade, pickNo, floor int) (Candidate, bool) {
+	return rankGrade(cands, childID, avoidType, target, childGrade, pickNo, false, floor)
 }
 
 // RankGradeStrict is RankGrade without the last resort: from grade 3 on, when only drills are left (and the drill
 // share does not apply) it finds nothing, so the caller can look in lower years or re-serve a question instead.
 func RankGradeStrict(cands []Candidate, childID, avoidType string, target, childGrade, pickNo int) (Candidate, bool) {
-	return rankGrade(cands, childID, avoidType, target, childGrade, pickNo, true)
+	return rankGrade(cands, childID, avoidType, target, childGrade, pickNo, true, 0)
 }
 
-func rankGrade(cands []Candidate, childID, avoidType string, target, childGrade, pickNo int, strict bool) (Candidate, bool) {
+func rankGrade(cands []Candidate, childID, avoidType string, target, childGrade, pickNo int, strict bool, floor int) (Candidate, bool) {
+	if floor > 0 {
+		cands = slices.DeleteFunc(slices.Clone(cands), func(c Candidate) bool { return c.Grade < floor })
+	}
 	if above := slices.DeleteFunc(slices.Clone(cands), func(c Candidate) bool { return c.Grade > childGrade }); len(above) > 0 {
 		cands = above // never serve a harder school year than the child's (the SQL window already holds this)
 	}

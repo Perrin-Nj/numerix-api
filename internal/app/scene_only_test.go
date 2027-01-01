@@ -126,32 +126,8 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 	}
 }
 
-// A listed world with no approved question keeps playing as before (a world outside the three released ones has none).
-func TestSceneOnlyListedWorldWithoutApprovedPlaysAsBefore(t *testing.T) {
-	if testing.Short() {
-		t.Skip("simulation")
-	}
-	f := sceneFixture(t, func(p *appconfig.Platform) {
-		p.ScenesEnabled = true
-		p.ScenesOnlyWorlds = []string{"nature"}
-		p.ReadyWorlds = []string{"echecs", "medecine", "espace", "nature"}
-		p.DefaultWorlds = []string{"echecs", "medecine", "espace", "nature"}
-	})
-	for grade := 1; grade <= 4; grade++ {
-		r := playScenes(t, f, grade, "nature", 40)
-		if r.beats < 40 || len(r.problems) > 0 {
-			t.Fatalf("nature grade %d: %d beats %v", grade, r.beats, r.problems)
-		}
-		if r.plain == 0 {
-			t.Fatalf("nature grade %d served only scene questions: it has no approved scene, the rule must not apply", grade)
-		}
-	}
-	for id := range approvedScenes {
-		if strings.HasPrefix(id, "nature.") {
-			t.Fatalf("nature id %s is approved", id)
-		}
-	}
-}
+// A listed world with no approved question is locked, never played with plain questions: see
+// TestSceneOnlyWorldWithoutApprovedNeverServesPlain (serve_grade56_test.go).
 
 // The approved medecine pool per grade (the 18 shipped 3D scenes): 8, 9, none at grade 3 and 1.
 func TestApprovedMedecinePoolPerGrade(t *testing.T) {

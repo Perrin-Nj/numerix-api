@@ -69,3 +69,16 @@ func TestRankGradeSharesAndDrills(t *testing.T) {
 		t.Error("a drill must stay as the last resort")
 	}
 }
+
+func TestRankGradeFloorNeverServesBelowFloor(t *testing.T) {
+	cands := []Candidate{{ID: "a", Grade: 1, Difficulty: 3}, {ID: "b", Grade: 2, Difficulty: 3}}
+	if _, ok := RankGradeFloor(cands, "kid", "", 3, 6, 0, 5); ok {
+		t.Fatal("floor 5 must leave nothing of years 1 and 2")
+	}
+	if got, ok := RankGradeFloor(cands, "kid", "", 3, 6, 0, 2); !ok || got.ID != "b" {
+		t.Fatalf("floor 2 = %v %v, want b", got, ok)
+	}
+	if _, ok := RankGradeFloor(cands, "kid", "", 3, 6, 0, 0); !ok {
+		t.Fatal("floor 0 is RankGrade")
+	}
+}
