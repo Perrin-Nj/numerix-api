@@ -1202,6 +1202,72 @@
     },
     {
       "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-A14",
+      "difficulty_range": [
+        2,
+        3
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 5 (board games)"
+    },
+    {
+      "grade": 5,
+      "strand": "geometrie",
+      "skill": "GEO-D03a",
+      "difficulty_range": [
+        2,
+        4
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 5 (board games)"
+    },
+    {
+      "grade": 5,
+      "strand": "geometrie",
+      "skill": "GEO-A02",
+      "difficulty_range": [
+        3,
+        4
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 5 (board games)"
+    },
+    {
+      "grade": 5,
+      "strand": "probabilite",
+      "skill": "PRO-08a",
+      "difficulty_range": [
+        4,
+        5
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 5 (board games)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B10",
+      "difficulty_range": [
+        3,
+        4
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 6 (board games)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C03a",
+      "difficulty_range": [
+        5,
+        5
+      ],
+      "style": "context",
+      "source_ref": "echecs world grade 6 (board games)"
+    },
+    {
+      "grade": 5,
       "strand": "mesure",
       "skill": "MES-E03",
       "difficulty_range": [
@@ -1503,7 +1569,7 @@
       "skill": "MES-B01b",
       "difficulty_range": [
         2,
-        4
+        5
       ],
       "style": "context",
       "source_ref": "grades 5 and 6 extension, histoires"

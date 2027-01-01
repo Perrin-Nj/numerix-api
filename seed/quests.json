@@ -988,6 +988,188 @@
       "target_count": 6
     },
     {
+      "id": "echecs.suites",
+      "world": "echecs",
+      "ord": 1,
+      "skill": "ARI-OPE-A14",
+      "name": {
+        "fr": "Les suites du plateau",
+        "en": "Board sequences"
+      },
+      "goal": {
+        "fr": "Trouver la règle et continuer une suite",
+        "en": "Find the rule and continue a sequence"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "echecs.miroir",
+      "world": "echecs",
+      "ord": 2,
+      "skill": "GEO-D03a",
+      "name": {
+        "fr": "Le miroir du plateau",
+        "en": "The board mirror"
+      },
+      "goal": {
+        "fr": "Reconnaître et construire des reflets",
+        "en": "Spot and build reflections"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ],
+      "requires": "echecs.suites"
+    },
+    {
+      "id": "echecs.coordonnees",
+      "world": "echecs",
+      "ord": 3,
+      "skill": "GEO-A02",
+      "name": {
+        "fr": "Les coordonnées du cavalier",
+        "en": "The knight’s coordinates"
+      },
+      "goal": {
+        "fr": "Se repérer avec des lettres et des nombres",
+        "en": "Find squares with letters and numbers"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "echecs.miroir"
+    },
+    {
+      "id": "echecs.hasard",
+      "world": "echecs",
+      "ord": 4,
+      "skill": "PRO-08a",
+      "name": {
+        "fr": "Les choix du club",
+        "en": "The club’s choices"
+      },
+      "goal": {
+        "fr": "Compter toutes les possibilités",
+        "en": "Count all the possibilities"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "echecs.coordonnees"
+    },
+    {
+      "id": "echecs.fractions",
+      "world": "echecs",
+      "ord": 1,
+      "skill": "ARI-SEN-B10",
+      "name": {
+        "fr": "Les parts du plateau",
+        "en": "Shares of the board"
+      },
+      "goal": {
+        "fr": "Comparer et calculer avec des fractions",
+        "en": "Compare and calculate with fractions"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "echecs.classement",
+      "world": "echecs",
+      "ord": 2,
+      "skill": "STA-03b",
+      "name": {
+        "fr": "Le classement",
+        "en": "The rankings"
+      },
+      "goal": {
+        "fr": "Lire des tableaux et des diagrammes du tournoi",
+        "en": "Read tournament tables and charts"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "echecs.fractions"
+    },
+    {
+      "id": "echecs.surfaces",
+      "world": "echecs",
+      "ord": 3,
+      "skill": "MES-B01b",
+      "name": {
+        "fr": "Les grands tapis",
+        "en": "The big mats"
+      },
+      "goal": {
+        "fr": "Calculer des aires et des tours de figures",
+        "en": "Find areas and distances around shapes"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "echecs.classement"
+    },
+    {
+      "id": "echecs.points",
+      "world": "echecs",
+      "ord": 4,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Les points du tournoi",
+        "en": "Tournament points"
+      },
+      "goal": {
+        "fr": "Calculer avec des nombres décimaux",
+        "en": "Calculate with decimals"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "echecs.surfaces"
+    },
+    {
       "id": "ocean.recif",
       "world": "ocean",
       "ord": 1,

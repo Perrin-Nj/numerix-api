@@ -18774,6 +18774,6746 @@
           "en": "Count the pairs of friends. Then think about the games for each pair."
         }
       }
+    },
+    {
+      "id": "echecs.suites.001",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Zoé empile des pièces. La pile 1 a 3 pièces et la pile 2 en a 6. La pile 3 en a 9 et la pile 4 en a 12.",
+        "en": "Zoe stacks pieces. Stack 1 has 3 pieces and stack 2 has 6. Stack 3 has 9 and stack 4 has 12."
+      },
+      "prompt": {
+        "fr": "Combien de pièces y aura-t-il dans la pile 6 ?",
+        "en": "How many pieces will stack 6 have?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les piles",
+            "en": "The stacks"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "pile 1",
+                "en": "stack 1"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "pile 2",
+                "en": "stack 2"
+              },
+              "value": 6
+            },
+            {
+              "label": {
+                "fr": "pile 3",
+                "en": "stack 3"
+              },
+              "value": 9
+            },
+            {
+              "label": {
+                "fr": "pile 4",
+                "en": "stack 4"
+              },
+              "value": 12
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 18,
+        "calc": "3*6"
+      },
+      "common_errors": [
+        {
+          "value": 15,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu t’es arrêté une pile trop tôt.",
+            "en": "You stopped one stack too early."
+          }
+        },
+        {
+          "value": 16,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "La pile ne grandit pas de 2 à chaque fois.",
+            "en": "The stack does not grow by 2 each time."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Regarde de combien la pile grandit à chaque fois.",
+        "en": "Look at how much the stack grows each time."
+      },
+      "explain": {
+        "fr": "On ajoute 3 à chaque pile. 12 + 3 = 15 pour la pile 5, puis 15 + 3 = 18 pour la pile 6.",
+        "en": "We add 3 to each stack. 12 + 3 = 15 for stack 5, then 15 + 3 = 18 for stack 6."
+      },
+      "tags": [
+        "sequence",
+        "rule",
+        "stacks"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.002",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Léa pose des grains sur les cases d’une rangée. Elle met 1 grain sur la case 1 et 2 sur la case 2. Elle met 4 sur la case 3 et 8 sur la case 4. Elle double à chaque case.",
+        "en": "Lea puts grains on the squares of a row. She puts 1 grain on square 1 and 2 on square 2. She puts 4 on square 3 and 8 on square 4. She doubles each time."
+      },
+      "prompt": {
+        "fr": "Combien de grains sur la case 6 ?",
+        "en": "How many grains on square 6?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 6,
+          "rows": 1,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "1",
+                "en": "1"
+              }
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": {
+                "fr": "2",
+                "en": "2"
+              }
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "label": {
+                "fr": "4",
+                "en": "4"
+              }
+            },
+            {
+              "x": 4,
+              "y": 1,
+              "label": {
+                "fr": "8",
+                "en": "8"
+              }
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 32,
+        "calc": "2*2*2*2*2"
+      },
+      "common_errors": [
+        {
+          "value": 12,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as multiplié le numéro de la case par 2. Ici on double le nombre de grains.",
+            "en": "You doubled the square number. Here we double the grains."
+          }
+        },
+        {
+          "value": 16,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as compté la case d’avant.",
+            "en": "You counted the square before."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Chaque case a deux fois plus que la case d’avant.",
+        "en": "Each square has twice as many as the square before."
+      },
+      "explain": {
+        "fr": "Après 8 on a 16 sur la case 5, puis 16 × 2 = 32 sur la case 6.",
+        "en": "After 8 comes 16 on square 5, then 16 × 2 = 32 on square 6."
+      },
+      "tags": [
+        "sequence",
+        "doubling",
+        "grains"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.003",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Noah compte de 7 en 7 : 7, 14, 21, 28 et il continue.",
+        "en": "Noah counts by 7s: 7, 14, 21, 28 and he keeps going."
+      },
+      "prompt": {
+        "fr": "Le 7e nombre de cette suite est-il 49 ?",
+        "en": "Is the 7th number of this sequence 49?"
+      },
+      "visual": {
+        "kind": "numberline",
+        "data": {
+          "min": 0,
+          "max": 56,
+          "step": 7,
+          "labels": [
+            0,
+            7
+          ]
+        }
+      },
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_pattern_last_step"
+      },
+      "hint": {
+        "fr": "Continue la suite nombre après nombre jusqu’au 7e.",
+        "en": "Keep going number after number up to the 7th."
+      },
+      "explain": {
+        "fr": "7 × 7 = 49. Le 7e nombre de la suite est bien 49.",
+        "en": "7 × 7 = 49. The 7th number of the sequence is 49."
+      },
+      "tags": [
+        "sequence",
+        "multiples",
+        "truefalse"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.004",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "visual",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Noah retire des pièces d’un sac. Il en reste 50, puis 44, puis 38, puis 32.",
+        "en": "Noah takes pieces out of a bag. There are 50, then 44, then 38, then 32 left."
+      },
+      "prompt": {
+        "fr": "S’il continue, combien en restera-t-il après deux retraits de plus ?",
+        "en": "If he keeps going, how many will be left after two more withdrawals?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les pièces dans le sac",
+            "en": "Pieces in the bag"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "retrait 1",
+                "en": "take 1"
+              },
+              "value": 50
+            },
+            {
+              "label": {
+                "fr": "retrait 2",
+                "en": "take 2"
+              },
+              "value": 44
+            },
+            {
+              "label": {
+                "fr": "retrait 3",
+                "en": "take 3"
+              },
+              "value": 38
+            },
+            {
+              "label": {
+                "fr": "retrait 4",
+                "en": "take 4"
+              },
+              "value": 32
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 20,
+        "calc": "32-6-6"
+      },
+      "common_errors": [
+        {
+          "value": 26,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il faut encore un retrait.",
+            "en": "There is one more withdrawal to do."
+          }
+        },
+        {
+          "value": 14,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as fait un retrait de trop.",
+            "en": "You made one withdrawal too many."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Cherche de combien la suite baisse à chaque fois.",
+        "en": "Find how much the sequence drops each time."
+      },
+      "explain": {
+        "fr": "On retire 6 à chaque fois. 32 - 6 = 26, puis 26 - 6 = 20.",
+        "en": "We take away 6 each time. 32 - 6 = 26, then 26 - 6 = 20."
+      },
+      "tags": [
+        "sequence",
+        "decreasing",
+        "bag"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.005",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Hugo fait des carrés de cases. Le carré de côté 1 a 1 case et celui de côté 2 a 4 cases. Celui de côté 3 a 9 cases et celui de côté 4 a 16 cases.",
+        "en": "Hugo makes squares of cells. The square with side 1 has 1 cell and side 2 has 4 cells. Side 3 has 9 cells and side 4 has 16 cells."
+      },
+      "prompt": {
+        "fr": "Combien de cases y a-t-il dans un carré de côté 7 ?",
+        "en": "How many cells are in a square with side 7?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 4,
+          "rows": 4,
+          "board": true,
+          "cells": [],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 49,
+        "calc": "7*7"
+      },
+      "common_errors": [
+        {
+          "value": 14,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as additionné 7 + 7. On multiplie le côté par lui-même.",
+            "en": "You added 7 + 7. Multiply the side by itself."
+          }
+        },
+        {
+          "value": 42,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Un carré a autant de rangées que de colonnes.",
+            "en": "A square has as many rows as columns."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compare le côté avec le nombre de cases : que remarques-tu ?",
+        "en": "Compare the side with the number of cells. What do you notice?"
+      },
+      "explain": {
+        "fr": "Le nombre de cases est le côté fois lui-même : 7 × 7 = 49.",
+        "en": "The number of cells is the side times itself: 7 × 7 = 49."
+      },
+      "tags": [
+        "sequence",
+        "square-numbers",
+        "area"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.006",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Mia écrit une suite : 2, 5, 11, 23. Chaque nombre vient du nombre d’avant.",
+        "en": "Mia writes a sequence: 2, 5, 11, 23. Each number comes from the number before."
+      },
+      "prompt": {
+        "fr": "Quelle règle utilise-t-elle ?",
+        "en": "Which rule does she use?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "La suite de Mia",
+            "en": "Mia’s sequence"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "étape 1",
+                "en": "step 1"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "étape 2",
+                "en": "step 2"
+              },
+              "value": 5
+            },
+            {
+              "label": {
+                "fr": "étape 3",
+                "en": "step 3"
+              },
+              "value": 11
+            },
+            {
+              "label": {
+                "fr": "étape 4",
+                "en": "step 4"
+              },
+              "value": 23
+            }
+          ]
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "ajouter 3 chaque fois",
+            "en": "add 3 each time"
+          },
+          "misconception": "mis_pattern_wrong_rule"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "doubler puis ajouter 1",
+            "en": "double, then add 1"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "doubler chaque fois",
+            "en": "double each time"
+          },
+          "misconception": "mis_pattern_wrong_rule"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "tripler puis retirer 1",
+            "en": "triple, then take away 1"
+          },
+          "misconception": "mis_pattern_wrong_rule"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      },
+      "hint": {
+        "fr": "Essaie chaque règle sur les deux premiers nombres.",
+        "en": "Try each rule on the first two numbers."
+      },
+      "explain": {
+        "fr": "2 × 2 + 1 = 5, 5 × 2 + 1 = 11 et 11 × 2 + 1 = 23. Elle double puis ajoute 1.",
+        "en": "2 × 2 + 1 = 5, 5 × 2 + 1 = 11 and 11 × 2 + 1 = 23. She doubles, then adds 1."
+      },
+      "tags": [
+        "sequence",
+        "rule",
+        "two-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.007",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Liam construit un escalier de pièces. Le 1er escalier a 1 pièce, le 2e en a 3, le 3e en a 6 et le 4e en a 10.",
+        "en": "Liam builds a staircase of pieces. Staircase 1 has 1 piece, staircase 2 has 3, staircase 3 has 6 and staircase 4 has 10."
+      },
+      "prompt": {
+        "fr": "Combien de pièces y aura-t-il au 6e escalier ?",
+        "en": "How many pieces will staircase 6 have?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 4,
+          "rows": 4,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 1,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 1,
+              "y": 4,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 21,
+        "calc": "1+2+3+4+5+6"
+      },
+      "common_errors": [
+        {
+          "value": 15,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu t’es arrêté au 5e escalier.",
+            "en": "You stopped at staircase 5."
+          }
+        },
+        {
+          "value": 18,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "Le pas ne reste pas le même : il grandit de 1 à chaque fois.",
+            "en": "The step does not stay the same: it grows by 1 each time."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Regarde de combien la suite grandit, puis comment ce pas change.",
+        "en": "Look at how much the sequence grows, then how that step changes."
+      },
+      "explain": {
+        "fr": "On ajoute 2, 3, 4, puis 5 et 6. 10 + 5 = 15, puis 15 + 6 = 21.",
+        "en": "We add 2, 3, 4, then 5 and 6. 10 + 5 = 15, then 15 + 6 = 21."
+      },
+      "tags": [
+        "sequence",
+        "growing-step",
+        "staircase"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.suites.008",
+      "quest": "echecs.suites",
+      "skill": "ARI-OPE-A14",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Léa remplit des cases avec des pions. La case 1 a 1 pion et la case 2 en a 3. La case 3 en a 5 et la case 4 en a 7.",
+        "en": "Lea fills squares with pawns. Square 1 has 1 pawn and square 2 has 3. Square 3 has 5 and square 4 has 7."
+      },
+      "prompt": {
+        "fr": "Combien de pions sur la case 8 ?",
+        "en": "How many pawns on square 8?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 1,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "1",
+                "en": "1"
+              }
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": {
+                "fr": "3",
+                "en": "3"
+              }
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "label": {
+                "fr": "5",
+                "en": "5"
+              }
+            },
+            {
+              "x": 4,
+              "y": 1,
+              "label": {
+                "fr": "7",
+                "en": "7"
+              }
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 15,
+        "calc": "2*8-1"
+      },
+      "common_errors": [
+        {
+          "value": 16,
+          "misconception": "mis_pattern_wrong_rule",
+          "feedback": {
+            "fr": "La suite double le numéro puis retire 1.",
+            "en": "The sequence doubles the number, then takes away 1."
+          }
+        },
+        {
+          "value": 13,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as compté une case de trop.",
+            "en": "You counted one square too many."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve le pas de la suite, puis pense au double du numéro.",
+        "en": "Find the step of the sequence, then think of double the number."
+      },
+      "explain": {
+        "fr": "Le pas est 2. Chaque case a 2 × son numéro - 1 pions. Pour la case 8, 2 × 8 - 1 = 15.",
+        "en": "The step is 2. Each square has 2 × its number - 1 pawns. For square 8, 2 × 8 - 1 = 15."
+      },
+      "tags": [
+        "sequence",
+        "odd-numbers",
+        "pawns"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "pattern",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.001",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Un pion est dans la colonne 2 d’un échiquier de 8 colonnes. Léa pose un miroir au milieu du plateau.",
+        "en": "A pawn is in column 2 of a board with 8 columns. Lea puts a mirror in the middle of the board."
+      },
+      "prompt": {
+        "fr": "Dans quelle colonne est le reflet du pion ?",
+        "en": "Which column is the pawn’s reflection in?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 2,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "numbers",
+          "after": {
+            "marks": [
+              {
+                "x": 7,
+                "y": 3,
+                "tone": "good"
+              }
+            ]
+          }
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 7,
+        "calc": "9-2"
+      },
+      "common_errors": [
+        {
+          "value": 6,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Le reflet est à la même distance du miroir, pas à côté.",
+            "en": "The reflection is the same distance from the mirror, not next to it."
+          }
+        },
+        {
+          "value": 10,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "Tu as additionné. Il faut retourner le plateau.",
+            "en": "You added. You need to flip the board."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Le reflet est aussi loin du miroir que le pion.",
+        "en": "The reflection is as far from the mirror as the pawn."
+      },
+      "explain": {
+        "fr": "La colonne 1 se reflète en 8, la 2 en 7. Donc 9 - 2 = 7.",
+        "en": "Column 1 reflects to 8, column 2 to 7. So 9 - 2 = 7."
+      },
+      "tags": [
+        "symmetry",
+        "mirror",
+        "columns"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.002",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Un plateau rectangulaire a 4 colonnes et 6 rangées. Ce n’est pas un carré.",
+        "en": "A rectangular board has 4 columns and 6 rows. It is not a square."
+      },
+      "prompt": {
+        "fr": "Ce plateau a-t-il exactement 2 axes de symétrie ?",
+        "en": "Does this board have exactly 2 lines of symmetry?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 4,
+          "rows": 6,
+          "board": true,
+          "cells": [],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_shape_orientation"
+      },
+      "hint": {
+        "fr": "Un axe plie la figure en deux parties qui se superposent. Essaie aussi la diagonale.",
+        "en": "A line folds the shape into two parts that fit exactly. Try the diagonal too."
+      },
+      "explain": {
+        "fr": "Un rectangle qui n’est pas un carré se plie en deux selon ses deux lignes du milieu. La diagonale ne marche pas.",
+        "en": "A rectangle that is not a square folds along its two middle lines. The diagonal does not work."
+      },
+      "tags": [
+        "symmetry",
+        "axes",
+        "rectangle"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.003",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Camille plie une feuille carrée qui a la forme d’un échiquier. Elle cherche toutes les façons de la plier en deux parties qui se superposent.",
+        "en": "Camille folds a square sheet shaped like a chessboard. She looks for every way to fold it into two parts that fit exactly."
+      },
+      "prompt": {
+        "fr": "Combien de plis différents marchent ?",
+        "en": "How many different folds work?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [],
+          "axes": "numbers"
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "1",
+            "en": "1"
+          },
+          "misconception": "mis_shape_orientation"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "2",
+            "en": "2"
+          },
+          "misconception": "mis_shape_orientation"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "4",
+            "en": "4"
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "8",
+            "en": "8"
+          },
+          "misconception": "mis_wrong_operation"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c",
+        "calc_choice": {
+          "c": "2+2"
+        }
+      },
+      "hint": {
+        "fr": "Pense aux lignes du milieu, mais aussi aux diagonales.",
+        "en": "Think of the middle lines, but also the diagonals."
+      },
+      "explain": {
+        "fr": "Il y a 2 plis par le milieu et 2 plis par les diagonales : 2 + 2 = 4.",
+        "en": "There are 2 folds through the middle and 2 along the diagonals: 2 + 2 = 4."
+      },
+      "tags": [
+        "symmetry",
+        "axes",
+        "square"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.004",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Emma pose 5 pions dans les 4 colonnes de gauche d’un échiquier de 8 colonnes. Un miroir est au milieu et chaque pion a un reflet.",
+        "en": "Emma puts 5 pawns in the 4 left columns of a board with 8 columns. A mirror is in the middle and each pawn has a reflection."
+      },
+      "prompt": {
+        "fr": "Combien de pions y a-t-il en tout, avec les reflets ?",
+        "en": "How many pawns are there in all, with the reflections?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 1,
+              "y": 6,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 10,
+        "calc": "5*2"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as oublié les reflets.",
+            "en": "You forgot the reflections."
+          }
+        },
+        {
+          "value": 13,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as ajouté le nombre de colonnes.",
+            "en": "You added the number of columns."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Chaque pion a un jumeau de l’autre côté.",
+        "en": "Each pawn has a twin on the other side."
+      },
+      "explain": {
+        "fr": "5 pions et 5 reflets. 5 + 5 = 10 pions.",
+        "en": "5 pawns and 5 reflections. 5 + 5 = 10 pawns."
+      },
+      "tags": [
+        "symmetry",
+        "mirror",
+        "doubling"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.005",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un cavalier est en colonne 3, rangée 3 d’un échiquier de 8 rangées. Un miroir est posé entre les rangées 4 et 5.",
+        "en": "A knight is in column 3, row 3 of a board with 8 rows. A mirror is placed between rows 4 and 5."
+      },
+      "prompt": {
+        "fr": "Dans quelle rangée est son reflet ?",
+        "en": "Which row is its reflection in?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 3,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-knight",
+                "en": "img:chess-knight"
+              }
+            }
+          ],
+          "axes": "numbers",
+          "after": {
+            "marks": [
+              {
+                "x": 3,
+                "y": 6,
+                "tone": "good"
+              }
+            ]
+          }
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 6,
+        "calc": "9-3"
+      },
+      "common_errors": [
+        {
+          "value": 7,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as compté une rangée de trop.",
+            "en": "You counted one row too many."
+          }
+        },
+        {
+          "value": 5,
+          "misconception": "mis_direction",
+          "feedback": {
+            "fr": "Le reflet est de l’autre côté du miroir.",
+            "en": "The reflection is on the other side of the mirror."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Le cavalier est à deux rangées du miroir.",
+        "en": "The knight is two rows from the mirror."
+      },
+      "explain": {
+        "fr": "Les rangées 4 et 5 se reflètent l’une l’autre. La rangée 3 devient la rangée 6, car 9 - 3 = 6.",
+        "en": "Rows 4 and 5 reflect each other. Row 3 becomes row 6, because 9 - 3 = 6."
+      },
+      "tags": [
+        "symmetry",
+        "mirror",
+        "rows"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.006",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Le pion est en colonne 2 et son reflet est en colonne 7, dans la même rangée.",
+        "en": "The pawn is in column 2 and its reflection is in column 7, in the same row."
+      },
+      "prompt": {
+        "fr": "Combien de cases vides y a-t-il entre les deux ?",
+        "en": "How many empty squares are between the two?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 3,
+          "board": true,
+          "cells": [
+            {
+              "x": 2,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 7,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "7-2-1"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_fence_post",
+          "feedback": {
+            "fr": "Tu as compté une case où est un pion.",
+            "en": "You counted a square where a pawn stands."
+          }
+        },
+        {
+          "value": 9,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as additionné les deux colonnes.",
+            "en": "You added the two columns."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Ne compte pas les cases où sont les pions.",
+        "en": "Do not count the squares where the pawns are."
+      },
+      "explain": {
+        "fr": "De la colonne 3 à la colonne 6, il y a 7 - 2 - 1 = 4 cases vides.",
+        "en": "From column 3 to column 6 there are 7 - 2 - 1 = 4 empty squares."
+      },
+      "tags": [
+        "symmetry",
+        "gap",
+        "fence-post"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.007",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "match",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Zoé joue avec un miroir posé entre les colonnes d et e d’un échiquier.",
+        "en": "Zoe plays with a mirror placed between columns d and e of a board."
+      },
+      "prompt": {
+        "fr": "Relie chaque case à son reflet.",
+        "en": "Match each square to its reflection."
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-rook",
+                "en": "img:chess-rook"
+              }
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-knight",
+                "en": "img:chess-knight"
+              }
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "a2",
+              "en": "a2"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "b3",
+              "en": "b3"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "c5",
+              "en": "c5"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": {
+              "fr": "f5",
+              "en": "f5"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "h2",
+              "en": "h2"
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "fr": "g3",
+              "en": "g3"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ],
+        "misconception": "mis_match"
+      },
+      "hint": {
+        "fr": "La colonne a est à l’opposé de la colonne h.",
+        "en": "Column a is opposite column h."
+      },
+      "explain": {
+        "fr": "a ↔ h, b ↔ g, c ↔ f, d ↔ e. La rangée ne change pas.",
+        "en": "a ↔ h, b ↔ g, c ↔ f, d ↔ e. The row does not change."
+      },
+      "tags": [
+        "symmetry",
+        "match",
+        "coordinates"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.miroir.008",
+      "quest": "echecs.miroir",
+      "skill": "GEO-D03a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Le plateau a 7 colonnes. Le miroir passe sur la colonne 4. Le motif a 11 pions et il est symétrique. 5 pions sont sur le miroir.",
+        "en": "The board has 7 columns. The mirror runs along column 4. The pattern has 11 pawns and it is symmetrical. 5 pawns are on the mirror."
+      },
+      "prompt": {
+        "fr": "Combien de pions y a-t-il à gauche du miroir ?",
+        "en": "How many pawns are to the left of the mirror?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 7,
+          "rows": 7,
+          "board": true,
+          "cells": [
+            {
+              "x": 4,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 4,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 6,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 4,
+              "y": 7,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 1,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 3,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 5,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 6,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 7,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "(11-5)/2"
+      },
+      "common_errors": [
+        {
+          "value": 6,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu n’as pas partagé en deux côtés.",
+            "en": "You did not share between two sides."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as retiré des pions qui ne sont pas sur le miroir.",
+            "en": "You took away pawns that are not on the mirror."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Enlève d’abord les pions sur le miroir, puis partage le reste.",
+        "en": "First remove the pawns on the mirror, then share the rest."
+      },
+      "explain": {
+        "fr": "11 - 5 = 6 pions hors du miroir. Ils sont répartis en deux côtés égaux : 6 ÷ 2 = 3.",
+        "en": "11 - 5 = 6 pawns off the mirror. They split into two equal sides: 6 ÷ 2 = 3."
+      },
+      "tags": [
+        "symmetry",
+        "two-steps",
+        "odd-board"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.001",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un cavalier est en c3. Il saute de 2 colonnes vers la droite et de 1 rangée vers le haut.",
+        "en": "A knight is on c3. It jumps 2 columns to the right and 1 row up."
+      },
+      "prompt": {
+        "fr": "Dans quelle colonne arrive-t-il ? (a = 1, b = 2, c = 3, ...)",
+        "en": "Which column does it land in? (a = 1, b = 2, c = 3, ...)"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 3,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-knight",
+                "en": "img:chess-knight"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "3+2"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as compté la colonne de départ comme un saut.",
+            "en": "You counted the starting column as a jump."
+          }
+        },
+        {
+          "value": 3,
+          "misconception": "mis_direction",
+          "feedback": {
+            "fr": "Le cavalier a bien changé de colonne.",
+            "en": "The knight did change column."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Pars de la colonne du cavalier et avance vers la droite.",
+        "en": "Start from the knight’s column and move to the right."
+      },
+      "explain": {
+        "fr": "La colonne c est la 3e. 3 + 2 = 5, c’est la colonne e.",
+        "en": "Column c is the 3rd. 3 + 2 = 5, that is column e."
+      },
+      "tags": [
+        "coordinates",
+        "knight",
+        "columns"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.002",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un pion blanc est sur la case f2. Il avance de 2 cases vers le haut.",
+        "en": "A white pawn is on square f2. It moves 2 squares up."
+      },
+      "prompt": {
+        "fr": "Sur quelle case arrive-t-il ?",
+        "en": "Which square does it land on?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 6,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "f4",
+            "en": "f4"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "b6",
+            "en": "b6"
+          },
+          "misconception": "mis_grid_axes"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "f3",
+            "en": "f3"
+          },
+          "misconception": "mis_off_by_one"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "f0",
+            "en": "f0"
+          },
+          "misconception": "mis_direction"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      },
+      "hint": {
+        "fr": "La lettre donne la colonne, le nombre donne la rangée.",
+        "en": "The letter gives the column, the number gives the row."
+      },
+      "explain": {
+        "fr": "Le pion reste dans la colonne f. Sa rangée passe de 2 à 4 : il arrive en f4.",
+        "en": "The pawn stays in column f. Its row goes from 2 to 4: it lands on f4."
+      },
+      "tags": [
+        "coordinates",
+        "pawn",
+        "rows"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.003",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Deux tours sont dans la même rangée, en a3 et en g3.",
+        "en": "Two rooks are in the same row, on a3 and g3."
+      },
+      "prompt": {
+        "fr": "Combien de cases vides y a-t-il entre les deux tours ?",
+        "en": "How many empty squares are between the two rooks?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-rook",
+                "en": "img:chess-rook"
+              }
+            },
+            {
+              "x": 7,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-rook",
+                "en": "img:chess-rook"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "7-1-1"
+      },
+      "common_errors": [
+        {
+          "value": 6,
+          "misconception": "mis_fence_post",
+          "feedback": {
+            "fr": "Tu as compté une des tours.",
+            "en": "You counted one of the rooks."
+          }
+        },
+        {
+          "value": 7,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Tu as compté la case d’une tour comme vide.",
+            "en": "You counted a rook square as empty."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les colonnes entre les deux, sans les tours.",
+        "en": "Count the columns between them, not the rooks."
+      },
+      "explain": {
+        "fr": "g est la 7e colonne et a la 1re. 7 - 1 - 1 = 5 cases vides.",
+        "en": "g is the 7th column and a the 1st. 7 - 1 - 1 = 5 empty squares."
+      },
+      "tags": [
+        "coordinates",
+        "rooks",
+        "gap"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.004",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "visual",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un fou est en a2 et un autre fou est en g2. Emma pose un pion exactement au milieu, dans la même rangée.",
+        "en": "A bishop is on a2 and another bishop is on g2. Emma puts a pawn exactly in the middle, in the same row."
+      },
+      "prompt": {
+        "fr": "Dans quelle colonne le pose-t-elle ? (a = 1, b = 2, ...)",
+        "en": "Which column does she put it in? (a = 1, b = 2, ...)"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            },
+            {
+              "x": 7,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "(1+7)/2"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Le milieu n’est pas à la même distance des deux fous.",
+            "en": "That is not the same distance from both bishops."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as additionné sans partager en deux.",
+            "en": "You added without sharing in two."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Le milieu est à la même distance des deux fous.",
+        "en": "The middle is the same distance from both bishops."
+      },
+      "explain": {
+        "fr": "Les colonnes vont de 1 à 7. Le milieu est (1 + 7) ÷ 2 = 4, la colonne d.",
+        "en": "The columns go from 1 to 7. The middle is (1 + 7) ÷ 2 = 4, column d."
+      },
+      "tags": [
+        "coordinates",
+        "middle",
+        "bishops"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.005",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa entoure des cases avec une corde. Les coins du rectangle sont b2, b5, f5 et f2.",
+        "en": "Lea ropes off squares. The corners of the rectangle are b2, b5, f5 and f2."
+      },
+      "prompt": {
+        "fr": "Combien de cases y a-t-il dans le rectangle, bord compris ?",
+        "en": "How many squares are in the rectangle, edge included?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 2,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 2,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 6,
+              "y": 5,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            },
+            {
+              "x": 6,
+              "y": 2,
+              "label": {
+                "fr": "img:chess-pawn-b",
+                "en": "img:chess-pawn-b"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 20,
+        "calc": "5*4"
+      },
+      "common_errors": [
+        {
+          "value": 12,
+          "misconception": "mis_fence_post",
+          "feedback": {
+            "fr": "Tu as retiré un de trop de chaque côté.",
+            "en": "You took one too many off each side."
+          }
+        },
+        {
+          "value": 18,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as calculé le tour du rectangle.",
+            "en": "You worked out the distance around the rectangle."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les colonnes de b à f et les rangées de 2 à 5.",
+        "en": "Count the columns from b to f and the rows from 2 to 5."
+      },
+      "explain": {
+        "fr": "De b à f il y a 5 colonnes et de 2 à 5 il y a 4 rangées. 5 × 4 = 20 cases.",
+        "en": "From b to f there are 5 columns and from 2 to 5 there are 4 rows. 5 × 4 = 20 squares."
+      },
+      "tags": [
+        "coordinates",
+        "rectangle",
+        "area"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.006",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Trois pièces sont sur les cases b1, d3 et f6.",
+        "en": "Three pieces are on squares b1, d3 and f6."
+      },
+      "prompt": {
+        "fr": "Ces trois cases sont-elles sur une même diagonale ?",
+        "en": "Are these three squares on the same diagonal?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 2,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            },
+            {
+              "x": 4,
+              "y": 3,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            },
+            {
+              "x": 6,
+              "y": 6,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_direction"
+      },
+      "hint": {
+        "fr": "Sur une diagonale, la colonne et la rangée changent du même nombre à chaque pas.",
+        "en": "On a diagonal, the column and the row change by the same amount each step."
+      },
+      "explain": {
+        "fr": "De b1 à d3 on monte de 2 colonnes et 2 rangées. De d3 à f6 on monte de 2 colonnes mais 3 rangées. Ce n’est pas une diagonale.",
+        "en": "From b1 to d3 we go up 2 columns and 2 rows. From d3 to f6 we go up 2 columns but 3 rows. It is not a diagonal."
+      },
+      "tags": [
+        "coordinates",
+        "diagonal",
+        "truefalse"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.007",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un cavalier est en a1. Il veut aller en c4. Il saute en L : 2 cases dans une direction et 1 case dans l’autre.",
+        "en": "A knight is on a1. It wants to get to c4. It jumps in an L: 2 squares one way and 1 square the other."
+      },
+      "prompt": {
+        "fr": "Quel est le plus petit nombre de sauts ?",
+        "en": "What is the smallest number of jumps?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-knight",
+                "en": "img:chess-knight"
+              }
+            }
+          ],
+          "axes": "letters",
+          "after": {
+            "marks": [
+              {
+                "x": 3,
+                "y": 4,
+                "tone": "good"
+              }
+            ]
+          }
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "3"
+      },
+      "common_errors": [
+        {
+          "value": 2,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Deux sauts n’arrivent pas en c4.",
+            "en": "Two jumps do not reach c4."
+          }
+        },
+        {
+          "value": 4,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il existe un chemin plus court.",
+            "en": "There is a shorter path."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Un seul saut ne suffit pas. Cherche une case d’étape.",
+        "en": "One jump is not enough. Look for a stepping square."
+      },
+      "explain": {
+        "fr": "Le chemin a1, c2, e3, c4 marche en 3 sauts. Avec 1 ou 2 sauts, on ne peut pas arriver en c4.",
+        "en": "The path a1, c2, e3, c4 works in 3 jumps. With 1 or 2 jumps, c4 cannot be reached."
+      },
+      "tags": [
+        "coordinates",
+        "knight",
+        "shortest-path"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.coordonnees.008",
+      "quest": "echecs.coordonnees",
+      "skill": "GEO-A02",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un fou est en c1. Il avance de 4 cases en diagonale vers le haut et la droite. Puis il avance de 2 cases en diagonale vers le haut et la gauche.",
+        "en": "A bishop is on c1. It moves 4 squares diagonally up and to the right. Then it moves 2 squares diagonally up and to the left."
+      },
+      "prompt": {
+        "fr": "Dans quelle colonne est-il à la fin ? (a = 1, b = 2, c = 3, ...)",
+        "en": "Which column is it in at the end? (a = 1, b = 2, c = 3, ...)"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-bishop",
+                "en": "img:chess-bishop"
+              }
+            }
+          ],
+          "axes": "letters"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "3+4-2"
+      },
+      "common_errors": [
+        {
+          "value": 9,
+          "misconception": "mis_direction",
+          "feedback": {
+            "fr": "Le deuxième déplacement va vers la gauche.",
+            "en": "The second move goes to the left."
+          }
+        },
+        {
+          "value": 7,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il reste le deuxième déplacement à faire.",
+            "en": "The second move is still to do."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Vers la droite la colonne augmente, vers la gauche elle diminue.",
+        "en": "Going right the column goes up, going left it goes down."
+      },
+      "explain": {
+        "fr": "Colonne c = 3. Vers la droite : 3 + 4 = 7. Vers la gauche : 7 - 2 = 5, c’est la colonne e.",
+        "en": "Column c = 3. To the right: 3 + 4 = 7. To the left: 7 - 2 = 5, that is column e."
+      },
+      "tags": [
+        "coordinates",
+        "bishop",
+        "two-moves"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.001",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Zoé choisit un maillot parmi 3 couleurs, un insigne parmi 2 et un ruban parmi 2.",
+        "en": "Zoe picks a shirt from 3 colours, a badge from 2 and a ribbon from 2."
+      },
+      "prompt": {
+        "fr": "Combien d’équipements différents peut-elle faire ?",
+        "en": "How many different outfits can she make?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "L’équipement",
+            "en": "The outfit"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "maillots",
+                "en": "shirts"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "insignes",
+                "en": "badges"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "rubans",
+                "en": "ribbons"
+              },
+              "value": 2
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 12,
+        "calc": "3*2*2"
+      },
+      "common_errors": [
+        {
+          "value": 7,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Tu as additionné les choix. Il faut les multiplier.",
+            "en": "You added the choices. You need to multiply them."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il manque encore un choix à combiner.",
+            "en": "One more choice still has to be combined."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Chaque choix se combine avec tous les autres.",
+        "en": "Each choice combines with all the others."
+      },
+      "explain": {
+        "fr": "3 × 2 = 6 combinaisons avec le maillot et l’insigne. Puis 6 × 2 = 12 avec le ruban.",
+        "en": "3 × 2 = 6 with the shirt and the badge. Then 6 × 2 = 12 with the ribbon."
+      },
+      "tags": [
+        "outcomes",
+        "multiplication",
+        "three-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "club",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.002",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa range une tour, un fou et un cavalier en ligne, sur trois cases côte à côte.",
+        "en": "Lea lines up a rook, a bishop and a knight on three squares side by side."
+      },
+      "prompt": {
+        "fr": "De combien de façons peut-elle les ranger ?",
+        "en": "In how many ways can she arrange them?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 3,
+          "rows": 1,
+          "board": true,
+          "cells": []
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "3",
+            "en": "3"
+          },
+          "misconception": "mis_partial_result"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "6",
+            "en": "6"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "9",
+            "en": "9"
+          },
+          "misconception": "mis_wrong_operation"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "12",
+            "en": "12"
+          },
+          "misconception": "mis_add_instead_of_multiply"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b",
+        "calc_choice": {
+          "b": "3*2*1"
+        }
+      },
+      "hint": {
+        "fr": "Pour la première case, pense au nombre de pièces possibles. Puis pour la suivante.",
+        "en": "For the first square, think of how many pieces are possible. Then for the next one."
+      },
+      "explain": {
+        "fr": "3 pièces pour la 1re case, 2 pour la 2e, 1 pour la 3e. 3 × 2 × 1 = 6 façons.",
+        "en": "3 pieces for the 1st square, 2 for the 2nd, 1 for the 3rd. 3 × 2 × 1 = 6 ways."
+      },
+      "tags": [
+        "outcomes",
+        "arrangements",
+        "pieces"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "club",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.003",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "6 joueurs arrivent au tournoi. Chaque joueur serre la main de chacun des autres une seule fois.",
+        "en": "6 players arrive at the tournament. Each player shakes hands with each of the others once."
+      },
+      "prompt": {
+        "fr": "Combien de poignées de main y a-t-il en tout ?",
+        "en": "How many handshakes are there in all?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les joueurs",
+            "en": "The players"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "joueurs",
+                "en": "players"
+              },
+              "value": 6
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 15,
+        "calc": "6*5/2"
+      },
+      "common_errors": [
+        {
+          "value": 30,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Chaque poignée a été comptée deux fois.",
+            "en": "Each handshake was counted twice."
+          }
+        },
+        {
+          "value": 36,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Un joueur ne se serre pas la main à lui-même.",
+            "en": "A player does not shake their own hand."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Chaque poignée concerne deux joueurs : ne la compte pas deux fois.",
+        "en": "Each handshake involves two players: do not count it twice."
+      },
+      "explain": {
+        "fr": "Chaque joueur serre 5 mains : 6 × 5 = 30. Chaque poignée est comptée deux fois, donc 30 ÷ 2 = 15.",
+        "en": "Each player shakes 5 hands: 6 × 5 = 30. Each handshake is counted twice, so 30 ÷ 2 = 15."
+      },
+      "tags": [
+        "outcomes",
+        "pairs",
+        "handshakes"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.004",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "visual",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Hugo écrit des nombres à 2 chiffres avec les cartes 1, 2, 3 et 4. Il ne peut pas utiliser deux fois la même carte.",
+        "en": "Hugo writes 2 digit numbers with cards 1, 2, 3 and 4. He cannot use the same card twice."
+      },
+      "prompt": {
+        "fr": "Combien de nombres différents peut-il écrire ?",
+        "en": "How many different numbers can he write?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les cartes",
+            "en": "The cards"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "cartes",
+                "en": "cards"
+              },
+              "value": 4
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 12,
+        "calc": "4*3"
+      },
+      "common_errors": [
+        {
+          "value": 16,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Il ne peut pas reprendre la même carte.",
+            "en": "He cannot take the same card again."
+          }
+        },
+        {
+          "value": 7,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Tu as additionné. Il faut multiplier.",
+            "en": "You added. You need to multiply."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Pense au nombre de cartes pour le premier chiffre, puis pour le second.",
+        "en": "Think of how many cards for the first digit, then for the second."
+      },
+      "explain": {
+        "fr": "4 cartes pour le premier chiffre, puis 3 restent pour le second. 4 × 3 = 12 nombres.",
+        "en": "4 cards for the first digit, then 3 are left for the second. 4 × 3 = 12 numbers."
+      },
+      "tags": [
+        "outcomes",
+        "cards",
+        "no-repeat"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "club",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.005",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "32 joueurs jouent un tournoi à élimination directe. Le gagnant de chaque partie continue et l’autre joueur est éliminé. À la fin, un seul champion reste.",
+        "en": "32 players enter a knockout tournament. The winner of each game goes on and the other player is out. In the end, one champion remains."
+      },
+      "prompt": {
+        "fr": "Combien de parties faut-il jouer en tout ?",
+        "en": "How many games must be played in all?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les joueurs",
+            "en": "The players"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "joueurs",
+                "en": "players"
+              },
+              "value": 32
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 31,
+        "calc": "32-1"
+      },
+      "common_errors": [
+        {
+          "value": 16,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as compté seulement la première ronde.",
+            "en": "You counted the first round only."
+          }
+        },
+        {
+          "value": 32,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Il n’y a pas une partie par joueur.",
+            "en": "There is not one game per player."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Chaque partie élimine exactement un joueur.",
+        "en": "Each game knocks out exactly one player."
+      },
+      "explain": {
+        "fr": "Tout le monde sauf le champion doit être éliminé, soit 32 - 1 = 31 joueurs. Donc 31 parties.",
+        "en": "Everyone except the champion must be knocked out, that is 32 - 1 = 31 players. So 31 games."
+      },
+      "tags": [
+        "outcomes",
+        "knockout",
+        "tournament"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.006",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Le code d’un casier a 2 lettres différentes, prises parmi les 4 lettres A, B, C et D. Puis il a un chiffre de 1 à 3.",
+        "en": "A locker code has 2 different letters taken from the 4 letters A, B, C and D. Then it has a digit from 1 to 3."
+      },
+      "prompt": {
+        "fr": "Combien de codes différents existe-t-il ?",
+        "en": "How many different codes are there?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Le code",
+            "en": "The code"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "lettres",
+                "en": "letters"
+              },
+              "value": 4
+            },
+            {
+              "label": {
+                "fr": "chiffres",
+                "en": "digits"
+              },
+              "value": 3
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 36,
+        "calc": "4*3*3"
+      },
+      "common_errors": [
+        {
+          "value": 48,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Les deux lettres sont différentes.",
+            "en": "The two letters are different."
+          }
+        },
+        {
+          "value": 12,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il manque le chiffre.",
+            "en": "The digit is missing."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte d’abord les paires de lettres dans l’ordre, puis le chiffre.",
+        "en": "First count the ordered pairs of letters, then the digit."
+      },
+      "explain": {
+        "fr": "4 × 3 = 12 façons de choisir les lettres. Puis 12 × 3 = 36 codes avec le chiffre.",
+        "en": "4 × 3 = 12 ways to pick the letters. Then 12 × 3 = 36 codes with the digit."
+      },
+      "tags": [
+        "outcomes",
+        "codes",
+        "three-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "club",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.007",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Léa lance un dé rouge et un dé bleu, puis elle additionne les deux résultats. Elle veut un total de 8.",
+        "en": "Lea rolls a red die and a blue die, then adds the two results. She wants a total of 8."
+      },
+      "prompt": {
+        "fr": "Combien de lancers différents donnent un total de 8 ?",
+        "en": "How many different rolls give a total of 8?"
+      },
+      "visual": {
+        "kind": "dice",
+        "data": {
+          "dice": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 5,
+        "calc": "5"
+      },
+      "common_errors": [
+        {
+          "value": 3,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Les dés sont de couleurs différentes : 2+6 et 6+2 ne sont pas le même lancer.",
+            "en": "The dice are different colours: 2+6 and 6+2 are not the same roll."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Un des lancers n’est pas un total de 8.",
+            "en": "One of the rolls is not a total of 8."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Le dé rouge et le dé bleu sont différents : l’ordre compte.",
+        "en": "The red die and the blue die are different: order matters."
+      },
+      "explain": {
+        "fr": "2+6, 3+5, 4+4, 5+3, 6+2. Cela fait 5 lancers.",
+        "en": "2+6, 3+5, 4+4, 5+3, 6+2. That makes 5 rolls."
+      },
+      "tags": [
+        "outcomes",
+        "dice",
+        "sums"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "club",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.hasard.008",
+      "quest": "echecs.hasard",
+      "skill": "PRO-08a",
+      "type": "word",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Une tour est en a1. Elle avance d’une case à la fois, seulement vers la droite ou vers le haut.",
+        "en": "A rook is on a1. It moves one square at a time, only to the right or up."
+      },
+      "prompt": {
+        "fr": "Combien de chemins différents mènent à la case c3 ?",
+        "en": "How many different paths lead to square c3?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 3,
+          "rows": 3,
+          "board": true,
+          "cells": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": {
+                "fr": "img:chess-rook",
+                "en": "img:chess-rook"
+              }
+            }
+          ],
+          "axes": "letters",
+          "after": {
+            "marks": [
+              {
+                "x": 3,
+                "y": 3,
+                "tone": "good"
+              }
+            ]
+          }
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 6,
+        "calc": "4*3/2"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il y a encore d’autres chemins à trouver.",
+            "en": "There are still other paths to find."
+          }
+        },
+        {
+          "value": 5,
+          "misconception": "mis_off_by_one",
+          "feedback": {
+            "fr": "Un chemin est compté de trop.",
+            "en": "One path is counted too many."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les chemins qui arrivent à chaque case, de proche en proche.",
+        "en": "Count the paths that reach each square, step by step."
+      },
+      "explain": {
+        "fr": "Dans la rangée du bas et la colonne de gauche, 1 chemin par case. Puis 2, 3, 3, 6. La case c3 a 6 chemins.",
+        "en": "In the bottom row and the left column, 1 path per square. Then 2, 3, 3, 6. Square c3 has 6 paths."
+      },
+      "tags": [
+        "outcomes",
+        "paths",
+        "grid"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "path",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.001",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un échiquier a 64 cases. Il y a 32 cases noires et les autres sont blanches.",
+        "en": "A chessboard has 64 squares. There are 32 black squares and the rest are white."
+      },
+      "prompt": {
+        "fr": "Quelle fraction des cases est noire ?",
+        "en": "What fraction of the squares is black?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": []
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "1/2",
+            "en": "1/2"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "1/4",
+            "en": "1/4"
+          },
+          "misconception": "mis_fraction_denominator"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "2/3",
+            "en": "2/3"
+          },
+          "misconception": "mis_fraction_parts_unequal"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "32/2",
+            "en": "32/2"
+          },
+          "misconception": "mis_fraction_denominator"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      },
+      "hint": {
+        "fr": "Compare les cases noires avec le total des cases.",
+        "en": "Compare the black squares with the total number of squares."
+      },
+      "explain": {
+        "fr": "32 cases sur 64, c’est la moitié du plateau : 32/64 = 1/2.",
+        "en": "32 squares out of 64 is half of the board: 32/64 = 1/2."
+      },
+      "tags": [
+        "fraction",
+        "half",
+        "board"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.002",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Léa colorie un quart des 64 cases d’un échiquier.",
+        "en": "Lea colours a quarter of the 64 squares of a chessboard."
+      },
+      "prompt": {
+        "fr": "Combien de cases colorie-t-elle ?",
+        "en": "How many squares does she colour?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 16,
+        "calc": "64/4"
+      },
+      "common_errors": [
+        {
+          "value": 32,
+          "misconception": "mis_fraction_denominator",
+          "feedback": {
+            "fr": "Cela, c’est la moitié des cases.",
+            "en": "That is half of the squares."
+          }
+        },
+        {
+          "value": 48,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, ce sont les cases qui restent sans couleur.",
+            "en": "That is the squares left without colour."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Un quart, c’est une part quand on partage en 4 parts égales.",
+        "en": "A quarter is one part when we share into 4 equal parts."
+      },
+      "explain": {
+        "fr": "64 ÷ 4 = 16. Léa colorie 16 cases.",
+        "en": "64 ÷ 4 = 16. Lea colours 16 squares."
+      },
+      "tags": [
+        "fraction",
+        "quarter",
+        "share"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.003",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "order",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un échiquier est coupé en 8 parts égales. Quatre joueurs reçoivent 3, 7, 1 et 5 parts.",
+        "en": "A chessboard is cut into 8 equal parts. Four players get 3, 7, 1 and 5 parts."
+      },
+      "prompt": {
+        "fr": "Range leurs fractions du plateau, de la plus petite à la plus grande.",
+        "en": "Order their fractions of the board, from the smallest to the largest."
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 1,
+          "board": true,
+          "cells": []
+        }
+      },
+      "items": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "3/8",
+            "en": "3/8"
+          },
+          "key": "3/8"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "7/8",
+            "en": "7/8"
+          },
+          "key": "7/8"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "1/8",
+            "en": "1/8"
+          },
+          "key": "1/8"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "5/8",
+            "en": "5/8"
+          },
+          "key": "5/8"
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "by": "asc",
+        "misconception": "mis_order_reversed"
+      },
+      "hint": {
+        "fr": "Les parts sont toutes de même taille. Compare les numérateurs.",
+        "en": "All parts are the same size. Compare the numerators."
+      },
+      "explain": {
+        "fr": "Le dénominateur est le même, 8. Il suffit de ranger 1, 3, 5, 7 : 1/8, 3/8, 5/8, 7/8.",
+        "en": "The denominator is the same, 8. We only need to order 1, 3, 5, 7: 1/8, 3/8, 5/8, 7/8."
+      },
+      "tags": [
+        "fraction",
+        "order",
+        "same-denominator"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.004",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "truefalse",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Noah a mangé 7/8 d’une galette de la même taille que celle de Mia. Mia en a mangé 5/8.",
+        "en": "Noah ate 7/8 of a cake the same size as Mia’s. Mia ate 5/8."
+      },
+      "prompt": {
+        "fr": "Noah en a-t-il mangé moins que Mia ?",
+        "en": "Did Noah eat less than Mia?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 2,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_order_reversed"
+      },
+      "hint": {
+        "fr": "Les parts sont de même taille. Regarde qui en a le plus.",
+        "en": "The parts are the same size. Look at who has more."
+      },
+      "explain": {
+        "fr": "7 parts valent plus que 5 parts de même taille. Donc 7/8 est plus grand que 5/8.",
+        "en": "7 parts are worth more than 5 parts of the same size. So 7/8 is larger than 5/8."
+      },
+      "tags": [
+        "fraction",
+        "compare",
+        "truefalse"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.005",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "L’équipe de Jade a joué 40 parties. Elle en a gagné les 3/8.",
+        "en": "Jade’s team played 40 games. It won 3/8 of them."
+      },
+      "prompt": {
+        "fr": "Combien de parties a-t-elle gagnées ?",
+        "en": "How many games did it win?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les parties",
+            "en": "The games"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "parties",
+                "en": "games"
+              },
+              "value": 40
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 15,
+        "calc": "40/8*3"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as trouvé une seule part.",
+            "en": "You found only one part."
+          }
+        },
+        {
+          "value": 24,
+          "misconception": "mis_fraction_denominator",
+          "feedback": {
+            "fr": "Le dénominateur est 8, pas 5.",
+            "en": "The denominator is 8, not 5."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord combien vaut une part sur 8.",
+        "en": "First find how much one part out of 8 is worth."
+      },
+      "explain": {
+        "fr": "40 ÷ 8 = 5 parties par part. 5 × 3 = 15 parties gagnées.",
+        "en": "40 ÷ 8 = 5 games per part. 5 × 3 = 15 games won."
+      },
+      "tags": [
+        "fraction",
+        "of-a-number",
+        "games"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.006",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "order",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Quatre joueurs ont résolu une fraction de leur problème d’échecs : 3/4, 1/2, 5/8 et 3/8.",
+        "en": "Four players solved a fraction of their chess puzzle: 3/4, 1/2, 5/8 and 3/8."
+      },
+      "prompt": {
+        "fr": "Range-les du plus petit au plus grand.",
+        "en": "Order them from smallest to largest."
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 4,
+          "board": true,
+          "cells": []
+        }
+      },
+      "items": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "3/4",
+            "en": "3/4"
+          },
+          "key": "3/4"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "1/2",
+            "en": "1/2"
+          },
+          "key": "1/2"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "5/8",
+            "en": "5/8"
+          },
+          "key": "5/8"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "3/8",
+            "en": "3/8"
+          },
+          "key": "3/8"
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "d",
+          "b",
+          "c",
+          "a"
+        ],
+        "by": "asc",
+        "misconception": "mis_fraction_denominator"
+      },
+      "hint": {
+        "fr": "Essaie d’écrire toutes les fractions avec le même dénominateur.",
+        "en": "Try writing all the fractions with the same denominator."
+      },
+      "explain": {
+        "fr": "En huitièmes : 3/8, 4/8, 5/8, 6/8. L’ordre est 3/8, 1/2, 5/8, 3/4.",
+        "en": "In eighths: 3/8, 4/8, 5/8, 6/8. The order is 3/8, 1/2, 5/8, 3/4."
+      },
+      "tags": [
+        "fraction",
+        "order",
+        "different-denominators"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.007",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Sur 20 parties, Noah en a gagné 15.",
+        "en": "Out of 20 games, Noah won 15."
+      },
+      "prompt": {
+        "fr": "Quel pourcentage de parties a-t-il gagné ?",
+        "en": "What percentage of the games did he win?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les parties",
+            "en": "The games"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "parties jouées",
+                "en": "games played"
+              },
+              "value": 20
+            },
+            {
+              "label": {
+                "fr": "parties gagnées",
+                "en": "games won"
+              },
+              "value": 15
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 75,
+        "calc": "15/20*100",
+        "unit": "%"
+      },
+      "common_errors": [
+        {
+          "value": 15,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Le pourcentage se calcule sur 100 parties.",
+            "en": "A percentage is worked out on 100 games."
+          }
+        },
+        {
+          "value": 35,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as additionné les deux nombres.",
+            "en": "You added the two numbers."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Pense à la fraction des parties gagnées, puis écris-la sur 100.",
+        "en": "Think of the fraction of games won, then write it out of 100."
+      },
+      "explain": {
+        "fr": "15/20 = 3/4 = 75/100. Noah a gagné 75 pour cent des parties.",
+        "en": "15/20 = 3/4 = 75/100. Noah won 75 percent of the games."
+      },
+      "tags": [
+        "fraction",
+        "percent",
+        "games"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.fractions.008",
+      "quest": "echecs.fractions",
+      "skill": "ARI-SEN-B10",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un échiquier a 64 cases. Les 3/8 des cases sont couvertes par un tapis.",
+        "en": "A chessboard has 64 squares. 3/8 of the squares are covered by a mat."
+      },
+      "prompt": {
+        "fr": "Combien de cases ne sont pas couvertes ?",
+        "en": "How many squares are not covered?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 40,
+        "calc": "64-64/8*3"
+      },
+      "common_errors": [
+        {
+          "value": 24,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, ce sont les cases couvertes.",
+            "en": "That is the covered squares."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_fraction_denominator",
+          "feedback": {
+            "fr": "Cela, c’est seulement une part sur 8.",
+            "en": "That is only one part out of 8."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve les cases couvertes, puis enlève-les du total.",
+        "en": "Find the covered squares, then take them off the total."
+      },
+      "explain": {
+        "fr": "64 ÷ 8 = 8 cases par part, et 8 × 3 = 24 couvertes. Il reste 64 - 24 = 40 cases.",
+        "en": "64 ÷ 8 = 8 squares per part, and 8 × 3 = 24 covered. That leaves 64 - 24 = 40 squares."
+      },
+      "tags": [
+        "fraction",
+        "two-steps",
+        "mat"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.001",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Le graphique montre les points gagnés par Léa à chacune des quatre rondes du tournoi.",
+        "en": "The graph shows the points Lea won in each of the four rounds of the tournament."
+      },
+      "prompt": {
+        "fr": "Combien de points a-t-elle gagnés en tout ?",
+        "en": "How many points did she win in all?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les points de Léa",
+            "en": "Lea’s points"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "ronde 1",
+                "en": "round 1"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "ronde 2",
+                "en": "round 2"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "ronde 3",
+                "en": "round 3"
+              },
+              "value": 1
+            },
+            {
+              "label": {
+                "fr": "ronde 4",
+                "en": "round 4"
+              },
+              "value": 4
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 10,
+        "calc": "2+3+1+4"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_read_wrong_bar",
+          "feedback": {
+            "fr": "Tu as lu seulement la dernière barre.",
+            "en": "You read only the last bar."
+          }
+        },
+        {
+          "value": 9,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Une barre a été oubliée.",
+            "en": "One bar was left out."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Lis la valeur de chaque barre, puis additionne.",
+        "en": "Read the value of each bar, then add."
+      },
+      "explain": {
+        "fr": "Au total : 2 + 3 + 1 + 4 = 10 points.",
+        "en": "In total: 2 + 3 + 1 + 4 = 10 points."
+      },
+      "tags": [
+        "graph",
+        "total",
+        "rounds"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.002",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Le graphique montre le total des points de Noah après chaque ronde. Son total grandit.",
+        "en": "The graph shows Noah’s running total of points after each round. His total keeps growing."
+      },
+      "prompt": {
+        "fr": "Combien de points a-t-il gagnés pendant la ronde 4 seulement ?",
+        "en": "How many points did he win in round 4 only?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Le total de Noah",
+            "en": "Noah’s total"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "ronde 1",
+                "en": "round 1"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "ronde 2",
+                "en": "round 2"
+              },
+              "value": 5
+            },
+            {
+              "label": {
+                "fr": "ronde 3",
+                "en": "round 3"
+              },
+              "value": 8
+            },
+            {
+              "label": {
+                "fr": "ronde 4",
+                "en": "round 4"
+              },
+              "value": 14
+            },
+            {
+              "label": {
+                "fr": "ronde 5",
+                "en": "round 5"
+              },
+              "value": 17
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 6,
+        "calc": "14-8"
+      },
+      "common_errors": [
+        {
+          "value": 14,
+          "misconception": "mis_read_scale",
+          "feedback": {
+            "fr": "Cette barre est le total, pas les points de la ronde.",
+            "en": "That bar is the total, not the points of the round."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_read_wrong_bar",
+          "feedback": {
+            "fr": "Tu as lu la mauvaise barre.",
+            "en": "You read the wrong bar."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compare le total après la ronde 4 avec le total d’avant.",
+        "en": "Compare the total after round 4 with the total before."
+      },
+      "explain": {
+        "fr": "Après la ronde 3 il avait 8 points et après la ronde 4 il en a 14. 14 - 8 = 6 points.",
+        "en": "After round 3 he had 8 points and after round 4 he has 14. 14 - 8 = 6 points."
+      },
+      "tags": [
+        "graph",
+        "running-total",
+        "difference"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.003",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Mia a marqué 3, 7 et 8 points aux trois premières rondes.",
+        "en": "Mia scored 3, 7 and 8 points in the first three rounds."
+      },
+      "prompt": {
+        "fr": "Quelle est sa moyenne de points par ronde ?",
+        "en": "What is her average number of points per round?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les points de Mia",
+            "en": "Mia’s points"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "ronde 1",
+                "en": "round 1"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "ronde 2",
+                "en": "round 2"
+              },
+              "value": 7
+            },
+            {
+              "label": {
+                "fr": "ronde 3",
+                "en": "round 3"
+              },
+              "value": 8
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 6,
+        "calc": "(3+7+8)/3"
+      },
+      "common_errors": [
+        {
+          "value": 18,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as additionné sans partager entre les rondes.",
+            "en": "You added without sharing among the rounds."
+          }
+        },
+        {
+          "value": 7,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Ce n’est pas la valeur du milieu.",
+            "en": "That is not the middle value."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne tous les points, puis partage en parts égales entre les rondes.",
+        "en": "Add all the points, then share them equally among the rounds."
+      },
+      "explain": {
+        "fr": "3 + 7 + 8 = 18 points. 18 ÷ 3 = 6 points par ronde.",
+        "en": "3 + 7 + 8 = 18 points. 18 ÷ 3 = 6 points per round."
+      },
+      "tags": [
+        "graph",
+        "average",
+        "rounds"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.004",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Le graphique montre le total des points d’Amir après chacune des cinq rondes.",
+        "en": "The graph shows Amir’s running total after each of the five rounds."
+      },
+      "prompt": {
+        "fr": "Entre quelles rondes a-t-il gagné le plus de points ?",
+        "en": "Between which rounds did he win the most points?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Le total d’Amir",
+            "en": "Amir’s total"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "ronde 1",
+                "en": "round 1"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "ronde 2",
+                "en": "round 2"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "ronde 3",
+                "en": "round 3"
+              },
+              "value": 7
+            },
+            {
+              "label": {
+                "fr": "ronde 4",
+                "en": "round 4"
+              },
+              "value": 8
+            },
+            {
+              "label": {
+                "fr": "ronde 5",
+                "en": "round 5"
+              },
+              "value": 10
+            }
+          ]
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "entre les rondes 1 et 2",
+            "en": "between rounds 1 and 2"
+          },
+          "misconception": "mis_read_scale"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "entre les rondes 2 et 3",
+            "en": "between rounds 2 and 3"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "entre les rondes 4 et 5",
+            "en": "between rounds 4 and 5"
+          },
+          "misconception": "mis_read_wrong_bar"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "entre les rondes 3 et 4",
+            "en": "between rounds 3 and 4"
+          },
+          "misconception": "mis_read_wrong_bar"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      },
+      "hint": {
+        "fr": "Cherche la marche la plus haute entre deux barres voisines.",
+        "en": "Look for the tallest step between two neighbouring bars."
+      },
+      "explain": {
+        "fr": "Les gains sont 1, 4, 1 et 2. Le plus grand gain est 4, entre les rondes 2 et 3.",
+        "en": "The gains are 1, 4, 1 and 2. The largest gain is 4, between rounds 2 and 3."
+      },
+      "tags": [
+        "graph",
+        "change",
+        "compare"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.005",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Le tableau montre les victoires de quatre joueurs : Mia 7, Hugo 5, Jade 9 et Amir 3. Les trois meilleurs joueurs se partagent un prix.",
+        "en": "The table shows the wins of four players: Mia 7, Hugo 5, Jade 9 and Amir 3. The three best players share a prize."
+      },
+      "prompt": {
+        "fr": "Combien de victoires ont ces trois joueurs en tout ?",
+        "en": "How many wins do these three players have in all?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les victoires",
+            "en": "The wins"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "Mia",
+                "en": "Mia"
+              },
+              "value": 7
+            },
+            {
+              "label": {
+                "fr": "Hugo",
+                "en": "Hugo"
+              },
+              "value": 5
+            },
+            {
+              "label": {
+                "fr": "Jade",
+                "en": "Jade"
+              },
+              "value": 9
+            },
+            {
+              "label": {
+                "fr": "Amir",
+                "en": "Amir"
+              },
+              "value": 3
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 21,
+        "calc": "9+7+5"
+      },
+      "common_errors": [
+        {
+          "value": 24,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Le quatrième joueur n’est pas parmi les trois meilleurs.",
+            "en": "The fourth player is not among the three best."
+          }
+        },
+        {
+          "value": 16,
+          "misconception": "mis_order_partial",
+          "feedback": {
+            "fr": "Il y a un troisième joueur à ajouter.",
+            "en": "There is a third player to add."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord quel joueur n’est pas parmi les trois meilleurs.",
+        "en": "First find which player is not among the three best."
+      },
+      "explain": {
+        "fr": "Le dernier est Amir avec 3. Les trois meilleurs ont 9 + 7 + 5 = 21 victoires.",
+        "en": "The last is Amir with 3. The three best have 9 + 7 + 5 = 21 wins."
+      },
+      "tags": [
+        "graph",
+        "table",
+        "two-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.006",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "truefalse",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Le tableau montre les victoires de quatre joueurs : Mia 6, Hugo 4, Jade 8 et Amir 2.",
+        "en": "The table shows the wins of four players: Mia 6, Hugo 4, Jade 8 and Amir 2."
+      },
+      "prompt": {
+        "fr": "Mia et Jade ont-elles gagné plus de la moitié de toutes les victoires ?",
+        "en": "Did Mia and Jade win more than half of all the wins?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les victoires",
+            "en": "The wins"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "Mia",
+                "en": "Mia"
+              },
+              "value": 6
+            },
+            {
+              "label": {
+                "fr": "Hugo",
+                "en": "Hugo"
+              },
+              "value": 4
+            },
+            {
+              "label": {
+                "fr": "Jade",
+                "en": "Jade"
+              },
+              "value": 8
+            },
+            {
+              "label": {
+                "fr": "Amir",
+                "en": "Amir"
+              },
+              "value": 2
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_partial_result"
+      },
+      "hint": {
+        "fr": "Trouve le total de toutes les victoires, puis prends la moitié.",
+        "en": "Find the total of all the wins, then take half."
+      },
+      "explain": {
+        "fr": "Le total est 6 + 4 + 8 + 2 = 20. La moitié est 10. Mia et Jade ont 6 + 8 = 14, plus de 10.",
+        "en": "The total is 6 + 4 + 8 + 2 = 20. Half is 10. Mia and Jade have 6 + 8 = 14, more than 10."
+      },
+      "tags": [
+        "graph",
+        "half",
+        "truefalse"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.007",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Après 5 rondes, Léa a une moyenne de 3 points par ronde.",
+        "en": "After 5 rounds, Lea has an average of 3 points per round."
+      },
+      "prompt": {
+        "fr": "Combien de points doit-elle gagner à la ronde 6 pour avoir une moyenne de 4 sur les 6 rondes ?",
+        "en": "How many points must she win in round 6 to have an average of 4 over the 6 rounds?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les rondes de Léa",
+            "en": "Lea’s rounds"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "5 rondes",
+                "en": "5 rounds"
+              },
+              "value": 3
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 9,
+        "calc": "4*6-3*5"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Ce n’est pas la moyenne voulue qu’on cherche, mais les points de la ronde.",
+            "en": "We are not looking for the wanted average but the points of the round."
+          }
+        },
+        {
+          "value": 1,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as seulement comparé les deux moyennes.",
+            "en": "You only compared the two averages."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord le total qu’elle doit avoir, puis celui qu’elle a déjà.",
+        "en": "First find the total she needs, then the total she already has."
+      },
+      "explain": {
+        "fr": "Total voulu : 4 × 6 = 24. Total actuel : 3 × 5 = 15. Il faut 24 - 15 = 9 points.",
+        "en": "Total wanted: 4 × 6 = 24. Total now: 3 × 5 = 15. She needs 24 - 15 = 9 points."
+      },
+      "tags": [
+        "graph",
+        "average",
+        "target"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.classement.008",
+      "quest": "echecs.classement",
+      "skill": "STA-03b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Le graphique montre les points de Léa aux six rondes. Sa moyenne est de 6 points par ronde.",
+        "en": "The graph shows Lea’s points in the six rounds. Her average is 6 points per round."
+      },
+      "prompt": {
+        "fr": "Combien de rondes ont un score au-dessus de la moyenne ?",
+        "en": "How many rounds have a score above the average?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les points de Léa",
+            "en": "Lea’s points"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "ronde A",
+                "en": "round A"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "ronde B",
+                "en": "round B"
+              },
+              "value": 9
+            },
+            {
+              "label": {
+                "fr": "ronde C",
+                "en": "round C"
+              },
+              "value": 4
+            },
+            {
+              "label": {
+                "fr": "ronde D",
+                "en": "round D"
+              },
+              "value": 8
+            },
+            {
+              "label": {
+                "fr": "ronde E",
+                "en": "round E"
+              },
+              "value": 7
+            },
+            {
+              "label": {
+                "fr": "ronde F",
+                "en": "round F"
+              },
+              "value": 6
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3,
+        "calc": "3"
+      },
+      "common_errors": [
+        {
+          "value": 4,
+          "misconception": "mis_read_scale",
+          "feedback": {
+            "fr": "Le score égal à la moyenne n’est pas au-dessus.",
+            "en": "A score equal to the average is not above it."
+          }
+        },
+        {
+          "value": 2,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Regarde encore les barres plus hautes que la ligne.",
+            "en": "Look again at the bars taller than the line."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Repère la ligne de la moyenne et regarde quelles barres la dépassent.",
+        "en": "Spot the average line and see which bars go above it."
+      },
+      "explain": {
+        "fr": "Les scores 9, 8 et 7 dépassent 6. Le score 6 est égal à la moyenne. Cela fait 3 rondes.",
+        "en": "The scores 9, 8 and 7 are above 6. The score 6 equals the average. That makes 3 rounds."
+      },
+      "tags": [
+        "graph",
+        "average",
+        "compare"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.001",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un tapis de jeu est fait de deux rectangles collés. Le premier a 5 cases sur 4 cases, le second a 2 cases sur 3 cases.",
+        "en": "A game mat is made of two rectangles stuck together. The first has 5 squares by 4 squares, the second has 2 squares by 3 squares."
+      },
+      "prompt": {
+        "fr": "Combien de cases le tapis couvre-t-il en tout ?",
+        "en": "How many squares does the mat cover in all?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 7,
+          "rows": 4,
+          "board": true,
+          "cells": [],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 26,
+        "calc": "5*4+2*3"
+      },
+      "common_errors": [
+        {
+          "value": 20,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as oublié le deuxième rectangle.",
+            "en": "You forgot the second rectangle."
+          }
+        },
+        {
+          "value": 14,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as additionné les côtés au lieu de calculer les aires.",
+            "en": "You added the sides instead of working out the areas."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve l’aire de chaque rectangle, puis additionne.",
+        "en": "Find the area of each rectangle, then add."
+      },
+      "explain": {
+        "fr": "5 × 4 = 20 et 2 × 3 = 6. Le tapis couvre 20 + 6 = 26 cases.",
+        "en": "5 × 4 = 20 and 2 × 3 = 6. The mat covers 20 + 6 = 26 squares."
+      },
+      "tags": [
+        "area",
+        "composite",
+        "mat"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.002",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Léa coupe 1 case à chacun des quatre coins d’un échiquier de 8 cases sur 8 cases.",
+        "en": "Lea cuts 1 square off each of the four corners of a board that is 8 squares by 8 squares."
+      },
+      "prompt": {
+        "fr": "Combien de cases reste-t-il sur le plateau ?",
+        "en": "How many squares are left on the board?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 8,
+          "board": true,
+          "cells": [],
+          "axes": "numbers"
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 60,
+        "calc": "8*8-4"
+      },
+      "common_errors": [
+        {
+          "value": 64,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il faut encore retirer les coins.",
+            "en": "The corners still have to be taken off."
+          }
+        },
+        {
+          "value": 56,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as retiré une rangée entière.",
+            "en": "You took away a whole row."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule d’abord toutes les cases du plateau entier.",
+        "en": "First work out all the squares of the whole board."
+      },
+      "explain": {
+        "fr": "8 × 8 = 64 cases. On enlève 4 coins : 64 - 4 = 60 cases.",
+        "en": "8 × 8 = 64 squares. We take away 4 corners: 64 - 4 = 60 squares."
+      },
+      "tags": [
+        "area",
+        "subtract",
+        "corners"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.003",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un grand tapis mesure 16 cases sur 12 cases. Chaque petit plateau couvre 8 cases sur 6 cases.",
+        "en": "A big mat measures 16 squares by 12 squares. Each small board covers 8 squares by 6 squares."
+      },
+      "prompt": {
+        "fr": "Combien de petits plateaux faut-il pour couvrir le tapis ?",
+        "en": "How many small boards are needed to cover the mat?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 16,
+          "rows": 12,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 4,
+        "calc": "16*12/(8*6)"
+      },
+      "common_errors": [
+        {
+          "value": 2,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as regardé une seule dimension.",
+            "en": "You looked at one dimension only."
+          }
+        },
+        {
+          "value": 8,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as divisé les longueurs au lieu des aires.",
+            "en": "You divided the lengths instead of the areas."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compare l’aire du grand tapis avec l’aire d’un petit plateau.",
+        "en": "Compare the area of the big mat with the area of one small board."
+      },
+      "explain": {
+        "fr": "16 × 12 = 192 et 8 × 6 = 48. 192 ÷ 48 = 4 plateaux.",
+        "en": "16 × 12 = 192 and 8 × 6 = 48. 192 ÷ 48 = 4 boards."
+      },
+      "tags": [
+        "area",
+        "division",
+        "tiling"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.004",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un échiquier carré mesure 36 cm de côté. Emma a un ruban de 200 cm et elle fait un tour complet du plateau.",
+        "en": "A square board is 36 cm on each side. Emma has a 200 cm ribbon and she goes once all the way around the board."
+      },
+      "prompt": {
+        "fr": "Combien de cm de ruban lui reste-t-il ?",
+        "en": "How many cm of ribbon are left?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 6,
+          "rows": 6,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 56,
+        "calc": "200-4*36",
+        "unit": "cm"
+      },
+      "common_errors": [
+        {
+          "value": 92,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Tu as compté seulement trois côtés.",
+            "en": "You counted only three sides."
+          }
+        },
+        {
+          "value": 164,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Tu as compté un seul côté.",
+            "en": "You counted one side only."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord la longueur du tour du plateau.",
+        "en": "First find the distance around the board."
+      },
+      "explain": {
+        "fr": "Le tour mesure 4 × 36 = 144 cm. Il reste 200 - 144 = 56 cm.",
+        "en": "The distance around is 4 × 36 = 144 cm. There are 200 - 144 = 56 cm left."
+      },
+      "tags": [
+        "perimeter",
+        "two-steps",
+        "ribbon"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.005",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Léa veut poser 24 cases en forme de rectangle. Elle veut le plus court tour possible.",
+        "en": "Lea wants to lay out 24 squares in a rectangle. She wants the shortest distance around."
+      },
+      "prompt": {
+        "fr": "Quel rectangle a le plus court tour ?",
+        "en": "Which rectangle has the shortest distance around?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 6,
+          "board": true,
+          "cells": []
+        }
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "1 sur 24",
+            "en": "1 by 24"
+          },
+          "misconception": "mis_perimeter_area"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "2 sur 12",
+            "en": "2 by 12"
+          },
+          "misconception": "mis_perimeter_area"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "3 sur 8",
+            "en": "3 by 8"
+          },
+          "misconception": "mis_compare_by_length"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "4 sur 6",
+            "en": "4 by 6"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "d"
+      },
+      "hint": {
+        "fr": "Le tour d’un rectangle est 2 × (longueur + largeur).",
+        "en": "The distance around a rectangle is 2 × (length + width)."
+      },
+      "explain": {
+        "fr": "Les tours sont 50, 28, 22 et 20 cases. Le rectangle de 4 sur 6 a le plus court tour.",
+        "en": "The distances around are 50, 28, 22 and 20 squares. The 4 by 6 rectangle has the shortest."
+      },
+      "tags": [
+        "perimeter",
+        "area",
+        "compare"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.006",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Une bordure large de 2 cases entoure un échiquier de 8 cases sur 8 cases.",
+        "en": "A border 2 squares wide goes around a board that is 8 squares by 8 squares."
+      },
+      "prompt": {
+        "fr": "Combien de cases la bordure contient-elle ?",
+        "en": "How many squares does the border contain?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 12,
+          "rows": 12,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 80,
+        "calc": "12*12-8*8"
+      },
+      "common_errors": [
+        {
+          "value": 64,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as oublié les carrés des coins.",
+            "en": "You forgot the corner squares."
+          }
+        },
+        {
+          "value": 32,
+          "misconception": "mis_fence_post",
+          "feedback": {
+            "fr": "Il manque la largeur de la bordure.",
+            "en": "The width of the border is missing."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule le grand carré entier, puis enlève l’échiquier.",
+        "en": "Work out the whole big square, then take away the board."
+      },
+      "explain": {
+        "fr": "Le grand carré fait 8 + 2 + 2 = 12 de côté. 12 × 12 = 144 et 144 - 64 = 80 cases.",
+        "en": "The big square is 8 + 2 + 2 = 12 on a side. 12 × 12 = 144 and 144 - 64 = 80 squares."
+      },
+      "tags": [
+        "area",
+        "ring",
+        "two-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.007",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un rectangle de cases a un tour de 30 cases. Sa longueur est de 9 cases.",
+        "en": "A rectangle of squares has a distance around of 30 squares. Its length is 9 squares."
+      },
+      "prompt": {
+        "fr": "Quelle est son aire en cases ?",
+        "en": "What is its area in squares?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 9,
+          "rows": 6,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 54,
+        "calc": "9*(30/2-9)"
+      },
+      "common_errors": [
+        {
+          "value": 270,
+          "misconception": "mis_perimeter_area",
+          "feedback": {
+            "fr": "Tu as multiplié la longueur par le tour.",
+            "en": "You multiplied the length by the distance around."
+          }
+        },
+        {
+          "value": 6,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, c’est seulement la largeur.",
+            "en": "That is the width only."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "La moitié du tour est la longueur plus la largeur.",
+        "en": "Half the distance around is the length plus the width."
+      },
+      "explain": {
+        "fr": "La moitié du tour est 15. La largeur est 15 - 9 = 6. L’aire est 9 × 6 = 54 cases.",
+        "en": "Half the distance around is 15. The width is 15 - 9 = 6. The area is 9 × 6 = 54 squares."
+      },
+      "tags": [
+        "area",
+        "perimeter",
+        "missing-side"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.surfaces.008",
+      "quest": "echecs.surfaces",
+      "skill": "MES-B01b",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un rectangle de cases a une aire de 40 cases et un tour de 26 cases. Sa longueur est plus grande que sa largeur.",
+        "en": "A rectangle of squares has an area of 40 squares and a distance around of 26 squares. Its length is greater than its width."
+      },
+      "prompt": {
+        "fr": "Quelle est sa longueur ?",
+        "en": "What is its length?"
+      },
+      "visual": {
+        "kind": "grid",
+        "data": {
+          "cols": 8,
+          "rows": 5,
+          "board": true,
+          "cells": []
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 8,
+        "calc": "8"
+      },
+      "common_errors": [
+        {
+          "value": 5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, c’est la largeur.",
+            "en": "That is the width."
+          }
+        },
+        {
+          "value": 20,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Tu as seulement partagé l’aire en deux.",
+            "en": "You only halved the area."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Cherche deux nombres qui font 40 quand on les multiplie.",
+        "en": "Look for two numbers that make 40 when multiplied."
+      },
+      "explain": {
+        "fr": "8 × 5 = 40 et 2 × (8 + 5) = 26. La longueur est 8 cases.",
+        "en": "8 × 5 = 40 and 2 × (8 + 5) = 26. The length is 8 squares."
+      },
+      "tags": [
+        "area",
+        "perimeter",
+        "two-clues"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "board",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.001",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Une victoire vaut 1 point et une partie nulle vaut 0,5 point. Léa gagne 5 parties, fait 3 nulles et en perd 2.",
+        "en": "A win is worth 1 point and a draw is worth 0.5 point. Lea wins 5 games, draws 3 and loses 2."
+      },
+      "prompt": {
+        "fr": "Combien de points a-t-elle ?",
+        "en": "How many points does she have?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les parties de Léa",
+            "en": "Lea’s games"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "victoires",
+                "en": "wins"
+              },
+              "value": 5
+            },
+            {
+              "label": {
+                "fr": "nulles",
+                "en": "draws"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "défaites",
+                "en": "losses"
+              },
+              "value": 2
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 6.5,
+        "calc": "5+3*0.5"
+      },
+      "common_errors": [
+        {
+          "value": 8,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Une nulle ne vaut pas 1 point.",
+            "en": "A draw is not worth 1 point."
+          }
+        },
+        {
+          "value": 5.5,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "Les nulles valent 0,5 chacune.",
+            "en": "The draws are worth 0.5 each."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Une partie perdue ne rapporte rien. Calcule les points des victoires et des nulles.",
+        "en": "A lost game earns nothing. Work out the points of the wins and the draws."
+      },
+      "explain": {
+        "fr": "5 × 1 = 5 et 3 × 0,5 = 1,5. Elle a 5 + 1,5 = 6,5 points.",
+        "en": "5 × 1 = 5 and 3 × 0.5 = 1.5. She has 5 + 1.5 = 6.5 points."
+      },
+      "tags": [
+        "decimals",
+        "points",
+        "chess-score"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.002",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Noah a 4,5 points avant les 5 dernières parties. Il en gagne 2, fait 2 nulles et en perd 1.",
+        "en": "Noah has 4.5 points before the last 5 games. He wins 2, draws 2 and loses 1."
+      },
+      "prompt": {
+        "fr": "Combien de points a-t-il à la fin ?",
+        "en": "How many points does he have at the end?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les dernières parties",
+            "en": "The last games"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "victoires",
+                "en": "wins"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "nulles",
+                "en": "draws"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "défaite",
+                "en": "loss"
+              },
+              "value": 1
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 7.5,
+        "calc": "4.5+2+2*0.5"
+      },
+      "common_errors": [
+        {
+          "value": 6.5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Les nulles ont été oubliées.",
+            "en": "The draws were forgotten."
+          }
+        },
+        {
+          "value": 8.5,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Une nulle ne vaut pas 1 point.",
+            "en": "A draw is not worth 1 point."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Compte les points des 5 dernières parties, puis ajoute-les aux points d’avant.",
+        "en": "Count the points of the last 5 games, then add them to the points from before."
+      },
+      "explain": {
+        "fr": "Les victoires donnent 2 et les nulles 2 × 0,5 = 1. Le total est 4,5 + 2 + 1 = 7,5 points.",
+        "en": "The wins give 2 and the draws 2 × 0.5 = 1. The total is 4.5 + 2 + 1 = 7.5 points."
+      },
+      "tags": [
+        "decimals",
+        "points",
+        "two-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.003",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Quatre joueurs jouent chacun une partie contre chacun des autres. Chaque partie donne 1 point en tout. Trois joueurs ont 2,5 points, 2 points et 0 point.",
+        "en": "Four players each play one game against each of the others. Each game gives 1 point in all. Three players have 2.5 points, 2 points and 0 points."
+      },
+      "prompt": {
+        "fr": "Combien de points a le quatrième joueur ?",
+        "en": "How many points does the fourth player have?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les points",
+            "en": "The points"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "joueur 1",
+                "en": "player 1"
+              },
+              "value": 2.5
+            },
+            {
+              "label": {
+                "fr": "joueur 2",
+                "en": "player 2"
+              },
+              "value": 2
+            },
+            {
+              "label": {
+                "fr": "joueur 3",
+                "en": "player 3"
+              },
+              "value": 0
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 1.5,
+        "calc": "4*3/2-(2.5+2+0)"
+      },
+      "common_errors": [
+        {
+          "value": 4.5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, c’est le total des trois joueurs.",
+            "en": "That is the total of the three players."
+          }
+        },
+        {
+          "value": 3,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Il y a 6 parties au total, pas 5.",
+            "en": "There are 6 games in all, not 5."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord combien de parties il y a, donc combien de points au total.",
+        "en": "First find how many games there are, so how many points in all."
+      },
+      "explain": {
+        "fr": "4 × 3 ÷ 2 = 6 parties, donc 6 points en tout. 2,5 + 2 + 0 = 4,5 et 6 - 4,5 = 1,5 point.",
+        "en": "4 × 3 ÷ 2 = 6 games, so 6 points in all. 2.5 + 2 + 0 = 4.5 and 6 - 4.5 = 1.5 points."
+      },
+      "tags": [
+        "decimals",
+        "round-robin",
+        "missing-term"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu ne t’es pas laissé piéger. Continue comme ça.",
+          "en": "You did not fall for the trap. Keep it up."
+        },
+        "wrong": {
+          "fr": "Presque, mais pas encore. Un petit schéma peut aider.",
+          "en": "Close, but not yet. A small sketch can help."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.004",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "visual",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un trophée coûte 12,75 $. Une médaille coûte 4,50 $. Le club achète 1 trophée et 3 médailles.",
+        "en": "A trophy costs $12.75. A medal costs $4.50. The club buys 1 trophy and 3 medals."
+      },
+      "prompt": {
+        "fr": "Combien le club paie-t-il en tout ?",
+        "en": "How much does the club pay in all?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les achats",
+            "en": "The purchases"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "trophée",
+                "en": "trophy"
+              },
+              "value": 1
+            },
+            {
+              "label": {
+                "fr": "médailles",
+                "en": "medals"
+              },
+              "value": 3
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 26.25,
+        "calc": "12.75+3*4.5",
+        "unit": "$"
+      },
+      "common_errors": [
+        {
+          "value": 17.25,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as compté une seule médaille.",
+            "en": "You counted only one medal."
+          }
+        },
+        {
+          "value": 30,
+          "misconception": "mis_estimate_rounding",
+          "feedback": {
+            "fr": "C’est une estimation, pas le prix exact.",
+            "en": "That is an estimate, not the exact price."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule d’abord le prix des 3 médailles.",
+        "en": "First work out the price of the 3 medals."
+      },
+      "explain": {
+        "fr": "3 × 4,50 = 13,50. Puis 12,75 + 13,50 = 26,25 $.",
+        "en": "3 × 4.50 = 13.50. Then 12.75 + 13.50 = 26.25 dollars."
+      },
+      "tags": [
+        "decimals",
+        "money",
+        "two-steps"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "trophy",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Bien regardé le dessin. Garde ce rythme.",
+          "en": "Good look at the picture. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Rien de grave. Compte lentement.",
+          "en": "No harm done. Count slowly."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.005",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Léa paie avec un billet de 40 $. Elle achète 2 trophées à 12,75 $ chacun.",
+        "en": "Lea pays with a 40 dollar bill. She buys 2 trophies at $12.75 each."
+      },
+      "prompt": {
+        "fr": "Combien d’argent lui rend-on ?",
+        "en": "How much money does she get back?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "La caisse",
+            "en": "The till"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "trophées",
+                "en": "trophies"
+              },
+              "value": 2
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 14.5,
+        "calc": "40-2*12.75",
+        "unit": "$"
+      },
+      "common_errors": [
+        {
+          "value": 25.5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Cela, c’est le prix des trophées, pas l’argent rendu.",
+            "en": "That is the price of the trophies, not the change."
+          }
+        },
+        {
+          "value": 27.25,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Elle achète deux trophées.",
+            "en": "She buys two trophies."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve le prix des deux trophées, puis compare avec le billet.",
+        "en": "Find the price of the two trophies, then compare with the bill."
+      },
+      "explain": {
+        "fr": "2 × 12,75 = 25,50. On rend 40 - 25,50 = 14,50 $.",
+        "en": "2 × 12.75 = 25.50. She gets back 40 - 25.50 = 14.50 dollars."
+      },
+      "tags": [
+        "decimals",
+        "money",
+        "change"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "trophy",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Le compte est bon. Continue comme ça.",
+          "en": "That count is right. Keep it up."
+        },
+        "wrong": {
+          "fr": "Pas tout à fait. Relis l’histoire.",
+          "en": "Not quite. Read the story again."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.006",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "order",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Quatre trophées ont des masses de 3,5 kg, 3,05 kg, 3,25 kg et 3,125 kg.",
+        "en": "Four trophies have masses of 3.5 kg, 3.05 kg, 3.25 kg and 3.125 kg."
+      },
+      "prompt": {
+        "fr": "Range-les du plus léger au plus lourd.",
+        "en": "Order them from the lightest to the heaviest."
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les trophées",
+            "en": "The trophies"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "trophée A",
+                "en": "trophy A"
+              },
+              "value": 3.5
+            },
+            {
+              "label": {
+                "fr": "trophée B",
+                "en": "trophy B"
+              },
+              "value": 3.05
+            },
+            {
+              "label": {
+                "fr": "trophée C",
+                "en": "trophy C"
+              },
+              "value": 3.25
+            },
+            {
+              "label": {
+                "fr": "trophée D",
+                "en": "trophy D"
+              },
+              "value": 3.125
+            }
+          ]
+        }
+      },
+      "items": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "3,5 kg",
+            "en": "3.5 kg"
+          },
+          "key": "3.5"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "3,05 kg",
+            "en": "3.05 kg"
+          },
+          "key": "3.05"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "3,25 kg",
+            "en": "3.25 kg"
+          },
+          "key": "3.25"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "3,125 kg",
+            "en": "3.125 kg"
+          },
+          "key": "3.125"
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ],
+        "by": "asc",
+        "misconception": "mis_decimal_longer_bigger"
+      },
+      "hint": {
+        "fr": "Compare d’abord les dixièmes, puis les centièmes.",
+        "en": "Compare the tenths first, then the hundredths."
+      },
+      "explain": {
+        "fr": "Les dixièmes : 0, 1, 2, 5. L’ordre est 3,05 ; 3,125 ; 3,25 ; 3,5.",
+        "en": "The tenths: 0, 1, 2, 5. The order is 3.05, 3.125, 3.25, 3.5."
+      },
+      "tags": [
+        "decimals",
+        "order",
+        "mass"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "trophy",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Oui, c’est ça. Tu avances bien au club.",
+          "en": "Yes, that is it. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "Ce n’est pas la bonne réponse. Regarde bien le dessin.",
+          "en": "That is not the right answer. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.007",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Huit joueurs jouent chacun une partie contre chacun des autres. Chaque partie donne 1 point en tout. Sept joueurs ont 24,5 points ensemble.",
+        "en": "Eight players each play one game against each of the others. Each game gives 1 point in all. Seven players have 24.5 points together."
+      },
+      "prompt": {
+        "fr": "Combien de points a le huitième joueur ?",
+        "en": "How many points does the eighth player have?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les joueurs",
+            "en": "The players"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "joueurs",
+                "en": "players"
+              },
+              "value": 8
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3.5,
+        "calc": "8*7/2-24.5"
+      },
+      "common_errors": [
+        {
+          "value": 28,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Il faut encore retirer les points des sept joueurs.",
+            "en": "The points of the seven players still have to come off."
+          }
+        },
+        {
+          "value": 4.5,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Regarde bien le nombre de parties.",
+            "en": "Look closely at the number of games."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord le nombre de parties pour 8 joueurs.",
+        "en": "First find the number of games for 8 players."
+      },
+      "explain": {
+        "fr": "Chaque joueur joue 7 parties : 8 × 7 ÷ 2 = 28 parties, donc 28 points. 28 - 24,5 = 3,5 points.",
+        "en": "Each player plays 7 games: 8 × 7 ÷ 2 = 28 games, so 28 points. 28 - 24.5 = 3.5 points."
+      },
+      "tags": [
+        "decimals",
+        "round-robin",
+        "missing-term"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "tournament",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Joli travail. Tu avances bien au club.",
+          "en": "Nice work. You are doing well at the club."
+        },
+        "wrong": {
+          "fr": "L’erreur est facile à faire. Regarde bien le dessin.",
+          "en": "That slip is easy to make. Look closely at the picture."
+        }
+      },
+      "style": "context"
+    },
+    {
+      "id": "echecs.points.008",
+      "quest": "echecs.points",
+      "skill": "ARI-OPE-C03a",
+      "type": "word",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Le club a 50 $. Il achète 3 médailles à 4,75 $ chacune et 2 trophées à 12,75 $ chacun.",
+        "en": "The club has $50. It buys 3 medals at $4.75 each and 2 trophies at $12.75 each."
+      },
+      "prompt": {
+        "fr": "Combien d’argent lui reste-t-il ?",
+        "en": "How much money does the club have left?"
+      },
+      "visual": {
+        "kind": "bars",
+        "data": {
+          "title": {
+            "fr": "Les achats",
+            "en": "The purchases"
+          },
+          "bars": [
+            {
+              "label": {
+                "fr": "médailles",
+                "en": "medals"
+              },
+              "value": 3
+            },
+            {
+              "label": {
+                "fr": "trophées",
+                "en": "trophies"
+              },
+              "value": 2
+            }
+          ]
+        }
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 10.25,
+        "calc": "50-3*4.75-2*12.75",
+        "unit": "$"
+      },
+      "common_errors": [
+        {
+          "value": 24.5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Les médailles ont été oubliées.",
+            "en": "The medals were forgotten."
+          }
+        },
+        {
+          "value": 35.75,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Les trophées ont été oubliés.",
+            "en": "The trophies were forgotten."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule le prix des médailles, celui des trophées, puis retire les deux du budget.",
+        "en": "Work out the price of the medals and of the trophies, then take both off the budget."
+      },
+      "explain": {
+        "fr": "3 × 4,75 = 14,25 et 2 × 12,75 = 25,50. Total 39,75 $. Il reste 50 - 39,75 = 10,25 $.",
+        "en": "3 × 4.75 = 14.25 and 2 × 12.75 = 25.50. Total 39.75 dollars. There are 50 - 39.75 = 10.25 dollars left."
+      },
+      "tags": [
+        "decimals",
+        "money",
+        "budget"
+      ],
+      "media": [
+        {
+          "role": "scene",
+          "criteria": {
+            "world": "echecs",
+            "topic": "trophy",
+            "kind": "photo",
+            "mood": "curious"
+          }
+        }
+      ],
+      "status": "published",
+      "author": "numerix-echecs56",
+      "version": 1,
+      "reaction": {
+        "right": {
+          "fr": "Tu as bien lu l’histoire. Garde ce rythme.",
+          "en": "You read the story well. Keep that pace."
+        },
+        "wrong": {
+          "fr": "Oups, il y a une erreur. Compte lentement.",
+          "en": "Oops, something slipped. Count slowly."
+        }
+      },
+      "style": "context"
     }
   ]
 }
