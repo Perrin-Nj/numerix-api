@@ -15,7 +15,7 @@ func TestMigration0017DedupeKeepsActiveThenNewest(t *testing.T) {
 		t.Fatal(err)
 	}
 	defer s.Close()
-	body, _ := migrationFiles.ReadFile("migrations/0017_billing_dark.sql")
+	body, _ := migrationFiles.ReadFile("migrations/0018_billing_dark.sql")
 	part, _, _ := strings.Cut(string(body), "CREATE UNIQUE INDEX")
 	for _, q := range []string{
 		`DROP INDEX idx_subscriptions_parent_unique`,
