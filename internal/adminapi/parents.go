@@ -86,6 +86,7 @@ func effective(s subRow, now time.Time) subJSON {
 		return nil
 	}
 	in := access.Sub{Status: s.Status, TrialEnds: parse(s.TrialEnds), PeriodEnd: parse(s.PeriodEnd)}
+	in.OpenEnded, in.PeriodBad = out.MarkedByAdmin, s.PeriodEnd != "" && in.PeriodEnd == nil
 	var fa freeAccess
 	if raw, ok := s.Extra["free_access"]; ok {
 		bb, _ := json.Marshal(raw)

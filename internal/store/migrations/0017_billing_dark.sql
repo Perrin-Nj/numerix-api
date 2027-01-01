@@ -1,6 +1,11 @@
 -- 0017_billing_dark: groundwork for paid plans, inactive until configured (spec 005 section C).
 -- One subscription per parent: keep the newest row, then the unique index (0002 already made it; this is the guard).
-DELETE FROM subscriptions WHERE rowid NOT IN (SELECT MAX(rowid) FROM subscriptions GROUP BY parent_id);
+-- The row kept per parent: an active one first, then the most recently updated. Removed rows are copied aside first.
+CREATE TABLE IF NOT EXISTS subscriptions_dedupe_backup AS SELECT * FROM subscriptions WHERE 0;
+INSERT INTO subscriptions_dedupe_backup SELECT s.* FROM subscriptions s WHERE s.rowid NOT IN (
+    SELECT rowid FROM (SELECT rowid, ROW_NUMBER() OVER (PARTITION BY parent_id ORDER BY (status = 'active') DESC, updated_at DESC, rowid DESC) AS n FROM subscriptions) WHERE n = 1);
+DELETE FROM subscriptions WHERE rowid NOT IN (
+    SELECT rowid FROM (SELECT rowid, ROW_NUMBER() OVER (PARTITION BY parent_id ORDER BY (status = 'active') DESC, updated_at DESC, rowid DESC) AS n FROM subscriptions) WHERE n = 1);
 CREATE UNIQUE INDEX IF NOT EXISTS idx_subscriptions_parent_unique ON subscriptions(parent_id);
 
 ALTER TABLE subscriptions ADD COLUMN stripe_customer_id TEXT;

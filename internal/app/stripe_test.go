@@ -244,3 +244,102 @@ func TestProductionNeverUsesDevPayments(t *testing.T) {
 		t.Fatal("production activated a subscription without payment")
 	}
 }
+
+func TestStripeLateInvoicePaidStillActivatesAndOnlyRaises(t *testing.T) {
+	e := newWH(t)
+	t0 := time.Now().Unix()
+	far := time.Now().Add(60 * 24 * time.Hour).Unix()
+	inv := func(end int64) string {
+		return `{"customer":"cus_1","subscription":"sub_1","metadata":{"parent_id":"p-1"},"lines":{"data":[{"period":{"end":` + strconv.FormatInt(end, 10) + `},"price":{"id":"price_m"}}]}}`
+	}
+	if c := e.send(t, "evt_a", "customer.subscription.updated", t0+10, `{"object":"subscription","id":"sub_1","customer":"cus_1","metadata":{"parent_id":"p-1"},"status":"active"}`); c != 200 {
+		t.Fatal(c)
+	}
+	if c := e.send(t, "evt_b", "invoice.paid", t0, inv(far)); c != 200 { // older than the event above
+		t.Fatal(c)
+	}
+	if st, _, end, _, _ := e.row(t); st != "active" || end != plTS(time.Unix(far, 0)) {
+		t.Fatalf("late invoice.paid dropped: %s %s", st, end)
+	}
+	if c := e.send(t, "evt_c", "invoice.paid", t0-50, inv(far-86400*20)); c != 200 { // an older, shorter period never lowers the end
+		t.Fatal(c)
+	}
+	if _, _, end, _, _ := e.row(t); end != plTS(time.Unix(far, 0)) {
+		t.Fatalf("end lowered: %s", end)
+	}
+}
+
+func TestStripeDeletedKeepsTrialAccessAndUnhandledNotStored(t *testing.T) {
+	e := newWH(t)
+	t0 := time.Now().Unix()
+	if c := e.send(t, "evt_d", "customer.subscription.deleted", t0, `{"object":"subscription","id":"sub_1","customer":"cus_1","metadata":{"parent_id":"p-1"}}`); c != 200 {
+		t.Fatal(c)
+	}
+	st, _, end, _, _ := e.row(t)
+	if st != "canceled" || end == "" {
+		t.Fatalf("a trial must keep its remaining access: %s %q", st, end)
+	}
+	if code, out, _ := e.f.subscription(t, e.f.parentTok); code != 200 || out["can_play"] != true {
+		t.Fatalf("trial access lost: %v", out)
+	}
+	if c := e.send(t, "evt_e", "customer.created", t0, `{}`); c != 200 {
+		t.Fatal(c)
+	}
+	var n int
+	_ = e.f.s.Store.R.QueryRow(`SELECT COUNT(*) FROM payment_events WHERE event_id = 'evt_e'`).Scan(&n)
+	if n != 0 {
+		t.Fatal("unhandled type stored")
+	}
+}
+
+func TestCheckoutRefusesSecondSubscriptionAndSendsIdempotencyAndCustomer(t *testing.T) {
+	f := newFeedFixture(t, true)
+	f.sql(t, `INSERT INTO subscriptions (id, parent_id, plan_id, status, current_period_end, provider_ref, stripe_customer_id) VALUES ('s1','p-1','family_monthly','active',?,'sub_1','cus_1')`,
+		time.Now().Add(10*24*time.Hour).UTC().Format(plTSLayout))
+	code, out, _ := f.gcall(t, "POST", "/v1/subscription/checkout", f.parentTok, `{"plan":"family_yearly","method":"card"}`, nil)
+	if code != 409 {
+		t.Fatalf("already subscribed = %d %v", code, out)
+	}
+	var idem string
+	var form url.Values
+	api := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		b, _ := io.ReadAll(r.Body)
+		form, _ = url.ParseQuery(string(b))
+		idem = r.Header.Get("Idempotency-Key")
+		_, _ = w.Write([]byte(`{"id":"cs_1","url":"https://checkout.stripe.com/x"}`))
+	}))
+	defer api.Close()
+	p := NewStripeProvider(stTest).(*stripeProvider)
+	p.baseURL = api.URL
+	fixed := time.Unix(1_800_000_000, 0)
+	p.clock = func() time.Time { return fixed }
+	r := CheckoutRequest{ParentID: "p-1", Plan: "family_monthly", CustomerID: "cus_1"}
+	if _, err := p.Checkout(context.Background(), r); err != nil || idem == "" || form.Get("customer") != "cus_1" {
+		t.Fatalf("%v %q %v", err, idem, form)
+	}
+	first := idem
+	_, _ = p.Checkout(context.Background(), r)
+	if idem != first {
+		t.Fatal("same request in the same window must reuse the idempotency key")
+	}
+}
+
+func TestActiveWithoutPeriodEndFailsClosedAndBadGrantDateIsNotOpenEnded(t *testing.T) {
+	f := newFeedFixture(t, true)
+	f.sql(t, `INSERT INTO subscriptions (id, parent_id, plan_id, status) VALUES ('s1','p-1','family_monthly','active')`)
+	if err := f.s.gamePlayAllowed(t.Context(), "p-1"); err == nil {
+		t.Fatal("active with no end date must not play unlimited")
+	}
+	f.sql(t, `UPDATE subscriptions SET json = '{"marked_by_admin":true}' WHERE id='s1'`)
+	if err := f.s.gamePlayAllowed(t.Context(), "p-1"); err != nil {
+		t.Fatalf("admin marked open ended row: %v", err)
+	}
+	f.sql(t, `UPDATE subscriptions SET current_period_end = 'garbage' WHERE id='s1'`)
+	if err := f.s.gamePlayAllowed(t.Context(), "p-1"); err == nil {
+		t.Fatal("unreadable end date must fail closed")
+	}
+	f.sql(t, `UPDATE subscriptions SET status='expired', current_period_end=NULL, json = '{"free_access":{"until":"not a date","reason":"x"}}' WHERE id='s1'`)
+	if err := f.s.gamePlayAllowed(t.Context(), "p-1"); err == nil {
+		t.Fatal("a grant with a bad date must not be open ended")
+	}
+}

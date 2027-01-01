@@ -17,3 +17,10 @@ nothing here switches the paywall on. All of it is inert until the owner sets ST
 
 ## Enable order (owner)
 announce banner and email, then `grandfather_trial` (dry run, then real), then `end_free` with `keep_reasons`, then set `unpaid_policy=block`, after a Stripe test cycle (purchase, webhook, renewal, cancel) and one real payment.
+
+## Review fixes (decisions)
+- An active row with no readable period end fails closed (reads `expired`), unless an admin marked it (`marked_by_admin`, no provider): then no end date means open ended until the admin ends it. An unreadable stored date always fails closed. A free_access grant whose document cannot be read is never open ended.
+- `invoice.paid` is never stale: it always activates and only raises the period end. Late older events never downgrade.
+- Webhook for an unknown parent answers 5xx for 15 minutes after the event (Stripe retries, the checkout event may come later), then drops it with 200.
+- Grandfather trial length is stored beside T0 (`billing_state.grandfather_days`); later `trial_days` edits do not shift a re-run. Not done: the optional 24h mid-chapter grace.
+- `payment_events` stores handled types only; purge rows older than a few weeks by `received_at` when it grows.

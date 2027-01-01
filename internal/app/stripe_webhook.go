@@ -21,6 +21,12 @@ import (
 	"github.com/google/uuid"
 )
 
+// stripeHandled lists the event types this server acts on (or logs). payment_events keeps one row per such event;
+// purge old rows by received_at when the table is large (they are only needed for replay protection, Stripe retries for 3 days).
+var stripeHandled = map[string]bool{"checkout.session.completed": true, "invoice.paid": true, "invoice.payment_failed": true,
+	"customer.subscription.updated": true, "customer.subscription.deleted": true, "charge.refunded": true,
+	"charge.dispute.created": true, "charge.dispute.closed": true}
+
 const stripeTolerance = 5 * time.Minute
 
 // stripeVerify checks a Stripe-Signature header ("t=...,v1=...") against the raw body.
@@ -76,6 +82,10 @@ func (s *Server) StripeWebhook() http.Handler {
 		}
 		if json.Unmarshal(body, &ev) != nil || ev.ID == "" || ev.Type == "" {
 			http.Error(w, "bad event", http.StatusBadRequest)
+			return
+		}
+		if !stripeHandled[ev.Type] { // other types are acknowledged but not stored, so the table only grows with billing events
+			w.WriteHeader(http.StatusOK)
 			return
 		}
 		err = s.Store.WithWriteTx(r.Context(), func(tx *sql.Tx) error {
@@ -188,7 +198,7 @@ func (s *Server) stripeApply(tx *sql.Tx, typ string, created int64, obj map[stri
 		return nil // not ours
 	}
 	pid, err := stripeParent(tx, obj)
-	if errors.Is(err, sql.ErrNoRows) { // the checkout event may come after an invoice: let Stripe retry for a while, then drop
+	if errors.Is(err, sql.ErrNoRows) { // the checkout event may come after an invoice: answer 5xx so Stripe retries (it does for days), but drop events older than 15 minutes as noise of other products
 		if s.plNow().Sub(time.Unix(created, 0)) < 15*time.Minute {
 			return errors.New("parent not known yet")
 		}
@@ -201,17 +211,19 @@ func (s *Server) stripeApply(tx *sql.Tx, typ string, created int64, obj map[stri
 		return err
 	}
 	var id, status, plan, raw string
-	var end, canceled, ref, cust sql.NullString
-	if err := tx.QueryRow(`SELECT id, status, COALESCE(plan_id,'free'), current_period_end, canceled_at, provider_ref, stripe_customer_id, json FROM subscriptions WHERE parent_id = ?`, pid).
-		Scan(&id, &status, &plan, &end, &canceled, &ref, &cust, &raw); err != nil {
+	var end, canceled, ref, cust, trialEnd sql.NullString
+	if err := tx.QueryRow(`SELECT id, status, COALESCE(plan_id,'free'), current_period_end, canceled_at, provider_ref, stripe_customer_id, json, trial_ends_at FROM subscriptions WHERE parent_id = ?`, pid).
+		Scan(&id, &status, &plan, &end, &canceled, &ref, &cust, &raw, &trialEnd); err != nil {
 		return err
 	}
 	extra := map[string]any{}
 	_ = json.Unmarshal([]byte(raw), &extra)
-	if last, _ := extra["stripe_last_event_at"].(float64); int64(last) > created {
-		return nil // an older event arriving late: ignore
+	last, _ := extra["stripe_last_event_at"].(float64)
+	// A late event never downgrades. invoice.paid is different: money received is never stale, it only raises the end date.
+	if int64(last) > created && typ != "invoice.paid" {
+		return nil
 	}
-	extra["stripe_last_event_at"] = created
+	extra["stripe_last_event_at"] = max(int64(last), created)
 	now := plTS(s.plNow())
 	if c := jstr(obj, "customer"); c != "" {
 		cust = sql.NullString{String: c, Valid: true}
@@ -233,9 +245,13 @@ func (s *Server) stripeApply(tx *sql.Tx, typ string, created int64, obj map[stri
 	}
 	switch typ {
 	case "invoice.paid":
+		old := end
 		setEnd()
 		if !end.Valid {
 			return errors.New("invoice.paid without a period end")
+		}
+		if old.Valid && old.String > end.String { // only ever raise the paid end (stored strings sort as times)
+			end = old
 		}
 		for i := 0; jget(obj, "lines", "data", i) != nil; i++ {
 			if p := stripePlanFor(s.Config.Stripe, jstr(obj, "lines", "data", i, "price", "id")); p != "" {
@@ -267,6 +283,9 @@ func (s *Server) stripeApply(tx *sql.Tx, typ string, created int64, obj map[stri
 		}
 	case "customer.subscription.deleted":
 		status, canceled = "canceled", sql.NullString{String: now, Valid: true} // access runs to the period end already stored
+	}
+	if !end.Valid && status == "canceled" && trialEnd.Valid { // a trial with no paid period keeps the access it has left
+		end = trialEnd
 	}
 	ex, _ := json.Marshal(extra)
 	_, err = tx.Exec(`UPDATE subscriptions SET status = ?, plan_id = ?, current_period_end = ?, canceled_at = ?, provider_ref = ?,

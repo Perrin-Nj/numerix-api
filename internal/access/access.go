@@ -11,6 +11,10 @@ type Sub struct {
 	TrialEnds, PeriodEnd *time.Time
 	FreeAccess           bool       // an admin grant exists
 	FreeUntil            *time.Time // nil with FreeAccess = no end date
+	// OpenEnded: an admin marked this active row (no provider), so an unset period end means "until the admin ends it".
+	// PeriodBad: the stored end date exists but cannot be read. An active row with no readable end plays only when
+	// OpenEnded and not PeriodBad; everything else fails closed.
+	OpenEnded, PeriodBad bool
 }
 
 // Result is the answer. Status is the real status (a trial or period that ended reads "expired"),
@@ -34,7 +38,7 @@ func Effective(s Sub, now time.Time) Result {
 		}
 	case "active":
 		r.End = s.PeriodEnd
-		r.CanPlay = r.End == nil || r.End.After(now)
+		r.CanPlay = r.End != nil && r.End.After(now) || r.End == nil && s.OpenEnded && !s.PeriodBad
 		if !r.CanPlay {
 			r.Status = "expired"
 		}

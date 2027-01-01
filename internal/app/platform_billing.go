@@ -33,6 +33,8 @@ type CheckoutRequest struct {
 	ParentID string
 	Plan     string // family_monthly or family_yearly
 	Method   string // card, interac, ...
+	// CustomerID is the provider's customer when we know it (reuse it, never create a second one).
+	CustomerID string
 }
 
 // CheckoutSession is the provider's answer: either the payment is already done (Activated) or the
@@ -157,7 +159,9 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 				Until *time.Time `json:"until"`
 			} `json:"free_access"`
 		}
-		_ = json.Unmarshal([]byte(raw), &j)
+		if json.Unmarshal([]byte(raw), &j) != nil { // a half read document (bad grant date) must never leave an open ended grant
+			j.FreeAccess = nil
+		}
 		sub.Method, sub.MarkedByAdmin = j.Method, j.MarkedByAdmin
 		if j.FreeAccess != nil {
 			sub.FreeAccess, sub.FreeUntil = true, j.FreeAccess.Until
@@ -166,7 +170,7 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 	}
 	sub, err := scan(s.Store.R.QueryRowContext(ctx, q, parentID))
 	if errors.Is(err, sql.ErrNoRows) {
-		end := plTS(time.Now().Add(time.Duration(s.plConfig(ctx).TrialDays) * plDay))
+		end := plTS(s.plNow().Add(time.Duration(s.plConfig(ctx).TrialDays) * plDay))
 		err = s.Store.WithWriteTx(ctx, func(tx *sql.Tx) error {
 			_, e := tx.ExecContext(ctx, `INSERT OR IGNORE INTO subscriptions (id, parent_id, plan_id, status, trial_ends_at) VALUES (?, ?, 'free', 'trial', ?)`,
 				uuid.NewString(), parentID, end)
@@ -188,7 +192,8 @@ func (s *Server) plNow() time.Time { return s.game().now() }
 // plAccess maps the stored row to the shared access rule input.
 func (sub plSub) access() access.Sub {
 	return access.Sub{Status: sub.Status, TrialEnds: plNullTime(sub.TrialEnds), PeriodEnd: plNullTime(sub.RenewsAt),
-		FreeAccess: sub.FreeAccess, FreeUntil: sub.FreeUntil}
+		FreeAccess: sub.FreeAccess, FreeUntil: sub.FreeUntil, OpenEnded: sub.MarkedByAdmin,
+		PeriodBad: sub.RenewsAt.Valid && sub.RenewsAt.String != "" && plNullTime(sub.RenewsAt) == nil}
 }
 
 // plView computes the effective status, can_play and days_left (guide 8.2) through access.Effective.
@@ -284,7 +289,16 @@ func (s *Server) CheckoutSubscription(ctx context.Context, req api.CheckoutSubsc
 	if prov == nil {
 		return nil, httpapi.NewError(http.StatusServiceUnavailable, "service_unavailable", "Payments are not available yet.")
 	}
-	sess, err := prov.Checkout(ctx, CheckoutRequest{ParentID: p.ParentID, Plan: string(req.Body.Plan), Method: string(req.Body.Method)})
+	cur, err := s.plLoadSub(ctx, p.ParentID)
+	if err != nil {
+		return nil, err
+	}
+	if cur.Status == "active" && cur.ProviderRef.Valid && plView(cur, s.plNow()).CanPlay { // already paying: no second subscription
+		return nil, plConflict("already_subscribed", "This family already has an active subscription.")
+	}
+	var cust sql.NullString
+	_ = s.Store.R.QueryRowContext(ctx, `SELECT stripe_customer_id FROM subscriptions WHERE parent_id = ?`, p.ParentID).Scan(&cust)
+	sess, err := prov.Checkout(ctx, CheckoutRequest{ParentID: p.ParentID, Plan: string(req.Body.Plan), Method: string(req.Body.Method), CustomerID: cust.String})
 	if err != nil {
 		return nil, s.plInternalErr(ctx, "payment provider checkout", err)
 	}

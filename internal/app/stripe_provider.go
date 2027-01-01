@@ -6,12 +6,15 @@ package app
 
 import (
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"io"
 	"net/http"
 	"net/url"
+	"strconv"
 	"strings"
 	"time"
 
@@ -23,6 +26,21 @@ type stripeProvider struct {
 	cfg     config.Stripe
 	baseURL string
 	hc      *http.Client
+	clock   func() time.Time // tests replace it
+}
+
+func (p *stripeProvider) now() time.Time {
+	if p.clock != nil {
+		return p.clock()
+	}
+	return time.Now()
+}
+
+// checkoutIdemKey is the same for the same parent, plan and customer inside one 10 minute window: a double click or a
+// network retry gets the same Checkout session from Stripe instead of a second one.
+func checkoutIdemKey(r CheckoutRequest, now time.Time) string {
+	h := sha256.Sum256([]byte(r.ParentID + "|" + r.Plan + "|" + r.CustomerID + "|" + strconv.FormatInt(now.Unix()/600, 10)))
+	return "co_" + hex.EncodeToString(h[:16])
 }
 
 // NewStripeProvider returns the provider, or nil when Stripe is not fully configured.
@@ -55,13 +73,14 @@ func stripePlanFor(c config.Stripe, price string) string {
 	return ""
 }
 
-func (p *stripeProvider) call(ctx context.Context, path string, form url.Values, out any) error {
+func (p *stripeProvider) call(ctx context.Context, path, idem string, form url.Values, out any) error {
 	req, err := http.NewRequestWithContext(ctx, http.MethodPost, p.baseURL+path, strings.NewReader(form.Encode()))
 	if err != nil {
 		return err
 	}
 	req.SetBasicAuth(p.cfg.SecretKey, "")
 	req.Header.Set("Content-Type", "application/x-www-form-urlencoded")
+	req.Header.Set("Idempotency-Key", idem) // a retry of the same request never creates a second object
 	resp, err := p.hc.Do(req)
 	if err != nil {
 		return errors.New("stripe request failed") // never wrap err: it can carry the URL, not secrets, but keep logs minimal
@@ -86,6 +105,9 @@ func (p *stripeProvider) Checkout(ctx context.Context, r CheckoutRequest) (Check
 	f.Set("line_items[0][quantity]", "1")
 	f.Set("success_url", p.cfg.SuccessURL)
 	f.Set("cancel_url", p.cfg.CancelURL)
+	if r.CustomerID != "" {
+		f.Set("customer", r.CustomerID)
+	}
 	f.Set("client_reference_id", r.ParentID)
 	f.Set("metadata[parent_id]", r.ParentID)
 	f.Set("subscription_data[metadata][parent_id]", r.ParentID)
@@ -93,7 +115,7 @@ func (p *stripeProvider) Checkout(ctx context.Context, r CheckoutRequest) (Check
 		ID  string `json:"id"`
 		URL string `json:"url"`
 	}
-	if err := p.call(ctx, "/v1/checkout/sessions", f, &out); err != nil {
+	if err := p.call(ctx, "/v1/checkout/sessions", checkoutIdemKey(r, p.now()), f, &out); err != nil {
 		return CheckoutSession{}, err
 	}
 	if !strings.HasPrefix(out.URL, "https://") {
@@ -108,5 +130,5 @@ func (p *stripeProvider) Cancel(ctx context.Context, ref string) error {
 		return nil
 	}
 	var out map[string]any
-	return p.call(ctx, "/v1/subscriptions/"+url.PathEscape(ref), url.Values{"cancel_at_period_end": {"true"}}, &out)
+	return p.call(ctx, "/v1/subscriptions/"+url.PathEscape(ref), "cancel_"+ref, url.Values{"cancel_at_period_end": {"true"}}, &out)
 }

@@ -10,6 +10,7 @@ import (
 	"database/sql"
 	"errors"
 	"net/http"
+	"strconv"
 	"strings"
 	"time"
 
@@ -39,7 +40,18 @@ func (a *API) grandfatherT0(ctx context.Context) (time.Time, error) {
 	if err != nil {
 		return time.Time{}, err
 	}
-	return time.Parse(time.RFC3339, v)
+	t, err := time.Parse(time.RFC3339, v)
+	if err != nil {
+		return time.Time{}, httpapi.NewError(http.StatusInternalServerError, "grandfather_t0_corrupt", "billing_state grandfather_t0 is not a valid date; fix it by hand before running again.")
+	}
+	return t, nil
+}
+
+// grandfatherDays is the trial length stored beside T0 (so a later trial_days edit cannot shift a re-run); 0 = none stored.
+func (a *API) grandfatherDays(ctx context.Context) int {
+	var v int
+	_ = a.db.R.QueryRowContext(ctx, `SELECT CAST(value AS INTEGER) FROM billing_state WHERE key = 'grandfather_days'`).Scan(&v)
+	return v
 }
 
 func (a *API) grandfather(w http.ResponseWriter, r *http.Request, in bulkBody) {
@@ -52,6 +64,9 @@ func (a *API) grandfather(w http.ResponseWriter, r *http.Request, in bulkBody) {
 	}
 	reverse := in.Action == "reverse_grandfather"
 	trialDays := appconfig.Get[appconfig.Platform](ctx, a.cfg, appconfig.NSPlatform).TrialDays
+	if d := a.grandfatherDays(ctx); !t0.IsZero() && d > 0 {
+		trialDays = d
+	}
 	if trialDays <= 0 {
 		trialDays = 14
 	}
@@ -60,7 +75,10 @@ func (a *API) grandfather(w http.ResponseWriter, r *http.Request, in bulkBody) {
 			t0 = now
 			if !in.DryRun { // stored once, before any parent changes
 				if err := a.db.WithWriteTx(ctx, func(tx *sql.Tx) error {
-					_, e := tx.Exec(`INSERT OR IGNORE INTO billing_state (key, value) VALUES (?, ?)`, t0Key, t0.Format(time.RFC3339))
+					if _, e := tx.Exec(`INSERT OR IGNORE INTO billing_state (key, value) VALUES (?, ?)`, t0Key, t0.Format(time.RFC3339)); e != nil {
+						return e
+					}
+					_, e := tx.Exec(`INSERT OR IGNORE INTO billing_state (key, value) VALUES ('grandfather_days', ?)`, strconv.Itoa(trialDays))
 					return e
 				}); err != nil {
 					a.fail(w, r, err)
@@ -156,6 +174,15 @@ func (a *API) grandfatherCandidates(ctx context.Context, in bulkBody, reverse bo
 }
 
 func (a *API) grandfatherOne(tx *sql.Tx, c gfCand, who, bulkID string, target time.Time, res *bulkResult) error {
+	// The list was read before this transaction: read the row again, so a payment that landed meanwhile is never overwritten.
+	var plan, ref string
+	if err := tx.QueryRow(`SELECT COALESCE(plan_id,'free'), COALESCE(provider_ref,''), status, COALESCE(trial_ends_at,''), json FROM subscriptions WHERE id = ?`, c.SubID).
+		Scan(&plan, &ref, &c.Status, &c.TrialEnd, &c.JSON); err != nil {
+		return err
+	}
+	if plan != "free" || ref != "" || (c.Status != "trial" && c.Status != "expired" && c.Status != "unpaid") {
+		return errSkip("changed_since_listed")
+	}
 	cur, _ := time.Parse(time.RFC3339, c.TrialEnd)
 	if c.Status == "trial" && !cur.Before(target) {
 		return errSkip("already_covered") // never shortens a trial, and a re-run finds nothing to do
@@ -169,24 +196,30 @@ func (a *API) grandfatherOne(tx *sql.Tx, c gfCand, who, bulkID string, target ti
 		c.ParentID, c.Status, c.TrialEnd, c.JSON, bulkID, ns); err != nil {
 		return err
 	}
-	if _, err := tx.Exec(`UPDATE subscriptions SET status = 'trial', trial_ends_at = ?, updated_at = ? WHERE id = ?`, ns, a.stamp(), c.SubID); err != nil {
+	up, err := tx.Exec(`UPDATE subscriptions SET status = 'trial', trial_ends_at = ?, updated_at = ? WHERE id = ?
+		AND status IN ('trial','expired','unpaid') AND COALESCE(provider_ref,'') = '' AND COALESCE(plan_id,'free') = 'free'`, ns, a.stamp(), c.SubID)
+	if err != nil {
 		return err
+	}
+	if n, _ := up.RowsAffected(); n == 0 {
+		return errSkip("changed_since_listed") // rolls back the backup row too
 	}
 	res.NewTrialEnd = ns
 	return a.writeAudit(tx, who, "parent.grandfather_trial", "parent", c.ParentID, "bulk "+bulkID+": "+c.Status+" "+c.TrialEnd+" -> trial "+ns)
 }
 
 func (a *API) reverseOne(tx *sql.Tx, c gfCand, who, bulkID string, now time.Time, res *bulkResult) error {
-	var oldStatus, oldEnd, oldJSON, newEnd string
-	if err := tx.QueryRow(`SELECT old_status, COALESCE(old_trial_end,''), old_json, COALESCE(new_trial_end,'') FROM migration_backup WHERE bulk_id = ? AND parent_id = ?`,
-		bulkID, c.ParentID).Scan(&oldStatus, &oldEnd, &oldJSON, &newEnd); err != nil {
+	var oldStatus, oldEnd, newEnd string
+	if err := tx.QueryRow(`SELECT old_status, COALESCE(old_trial_end,''), COALESCE(new_trial_end,'') FROM migration_backup WHERE bulk_id = ? AND parent_id = ?`,
+		bulkID, c.ParentID).Scan(&oldStatus, &oldEnd, &newEnd); err != nil {
 		return err
 	}
 	if c.Status != "trial" || c.TrialEnd != newEnd { // the parent paid or was changed since: leave it
 		return errSkip("changed_since")
 	}
-	if _, err := tx.Exec(`UPDATE subscriptions SET status = ?, trial_ends_at = NULLIF(?,''), json = ?, updated_at = ? WHERE id = ?`,
-		oldStatus, oldEnd, oldJSON, a.stamp(), c.SubID); err != nil {
+	// json is left alone: grandfather never changed it, and a grant added since must stay
+	if _, err := tx.Exec(`UPDATE subscriptions SET status = ?, trial_ends_at = NULLIF(?,''), updated_at = ? WHERE id = ?`,
+		oldStatus, oldEnd, a.stamp(), c.SubID); err != nil {
 		return err
 	}
 	if _, err := tx.Exec(`UPDATE migration_backup SET reversed_at = ? WHERE bulk_id = ? AND parent_id = ?`, now.Format(tsLayout), bulkID, c.ParentID); err != nil {
