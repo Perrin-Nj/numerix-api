@@ -156,14 +156,16 @@ func (s *Server) gamePlayAllowed(ctx context.Context, parentID string) error {
 
 // sessData is the JSON kept in sessions.json. The feed module reads $.kind from it.
 type sessData struct {
-	Kind     string `json:"kind"`
-	Skill    string `json:"skill_id"`
-	Seed     uint32 `json:"seed"`
-	Length   int    `json:"length"`
-	TitleIdx int    `json:"title_idx"`
-	Reason   string `json:"reason"`
-	Lang     string `json:"lang"`           // language of the story title stored on the card
-	Idem     string `json:"idem,omitempty"` // Idempotency-Key of the start request (a retry returns the same session)
+	Kind     string   `json:"kind"`
+	Skill    string   `json:"skill_id"`
+	Seed     uint32   `json:"seed"`
+	Length   int      `json:"length"`
+	TitleIdx int      `json:"title_idx"`
+	Reason   string   `json:"reason"`
+	Lang     string   `json:"lang"`               // language of the story title stored on the card
+	Idem     string   `json:"idem,omitempty"`     // Idempotency-Key of the start request (a retry returns the same session)
+	Placed   []string `json:"placed,omitempty"`   // quests opened as done by level when the child entered the grade (spec 004)
+	QuestID  string   `json:"quest_id,omitempty"` // quest of a track world (spec 004); absent for every other session
 	// Variants are the client's recent scene ids (last maxVariantHistory), kept so a reload keeps the no-repeat rule.
 	Variants []string `json:"variants,omitempty"`
 }

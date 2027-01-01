@@ -263,6 +263,7 @@ func (e FeedItemKind) Valid() bool {
 const (
 	Grade         JourneyNodeLockedReason = "grade"
 	Prerequisites JourneyNodeLockedReason = "prerequisites"
+	PreviousQuest JourneyNodeLockedReason = "previous_quest"
 )
 
 // Valid indicates whether the value is a known member of the JourneyNodeLockedReason enum.
@@ -271,6 +272,8 @@ func (e JourneyNodeLockedReason) Valid() bool {
 	case Grade:
 		return true
 	case Prerequisites:
+		return true
+	case PreviousQuest:
 		return true
 	default:
 		return false
@@ -1698,6 +1701,10 @@ type Journey struct {
 
 // JourneyNode defines model for JourneyNode.
 type JourneyNode struct {
+	// Grade School year of the node's quest, present when the quest is on the quest track or serves a single school year.
+	// Absent for skills played through a generator only. The client groups nodes by it.
+	Grade *int `json:"grade,omitempty"`
+
 	// Label Child-friendly title of the chapter
 	Label string `json:"label"`
 
@@ -1706,7 +1713,9 @@ type JourneyNode struct {
 
 	// LockedReason Present only when `state` is `locked`. `prerequisites`: earlier chapters first. `grade`: the quest has fewer
 	// published questions than the playable threshold (8) for the child's school year, so it is shown but cannot
-	// be started yet (starting it answers 422 on `skill_id`). The client shows a soft locked node, never an error.
+	// be started yet (starting it answers 422 on `skill_id`). `previous_quest`: the quest before it in the track is
+	// not finished yet (worlds listed in `quest_track.worlds` only; starting it answers 422 on `quest_id`).
+	// The client shows a soft locked node, never an error.
 	LockedReason *JourneyNodeLockedReason `json:"locked_reason,omitempty"`
 
 	// Media Icon of the quest when one is approved (CR-18)
@@ -1731,19 +1740,30 @@ type JourneyNode struct {
 
 // JourneyNodeLockedReason Present only when `state` is `locked`. `prerequisites`: earlier chapters first. `grade`: the quest has fewer
 // published questions than the playable threshold (8) for the child's school year, so it is shown but cannot
-// be started yet (starting it answers 422 on `skill_id`). The client shows a soft locked node, never an error.
+// be started yet (starting it answers 422 on `skill_id`). `previous_quest`: the quest before it in the track is
+// not finished yet (worlds listed in `quest_track.worlds` only; starting it answers 422 on `quest_id`).
+// The client shows a soft locked node, never an error.
 type JourneyNodeLockedReason string
 
 // JourneyQuest defines model for JourneyQuest.
 type JourneyQuest struct {
-	// Goal What the child practises
+	// DoneByLevel True when placement opened the quest as done because the child's level is above its band. It stays replayable.
+	DoneByLevel *bool `json:"done_by_level,omitempty"`
+
+	// Goal What the child practises, in the request language
 	Goal string `json:"goal"`
+
+	// Grade School year of the quest on a quest track. Absent when the world is not on a track.
+	Grade *int `json:"grade,omitempty"`
 
 	// Id Example: cuisine.fournee
 	Id string `json:"id"`
 
 	// Name Example: La fournée de biscuits
 	Name string `json:"name"`
+
+	// Stars Best first-try correct count (0 to 5) of a completed chapter of this quest.
+	Stars *int `json:"stars,omitempty"`
 }
 
 // LoginRequest defines model for LoginRequest.
@@ -1765,13 +1785,13 @@ type MediaCredit struct {
 
 // MediaItem One curated Discover item (a real photo, a short animation or a short captioned video). Texts are in the language of the request.
 type MediaItem struct {
-	// Alt What the picture shows
+	// Alt What the picture shows, for screen readers.
 	Alt string `json:"alt"`
 
-	// Attribution Credit line
+	// Attribution Credit line, always shown on the card.
 	Attribution string `json:"attribution"`
 
-	// Caption The fun fact
+	// Caption The fun fact, one or two short sentences.
 	Caption string `json:"caption"`
 
 	// Captions WebVTT tracks of a video, fr-CA and en-CA. Captions describe what is shown.
@@ -1820,7 +1840,7 @@ type MediaItem struct {
 	// SourceUrl Page of the original work.
 	SourceUrl string `json:"source_url"`
 
-	// Src Photo 960 px webp
+	// Src Photo 960 px webp, or the mp4 of an animation or video. Relative to the API base, served by getFeedMedia.
 	Src string `json:"src"`
 
 	// SrcSmall Photo 480 px webp (data saver and small screens).
@@ -1844,10 +1864,10 @@ type MediaItemMediaKind string
 
 // MediaRef defines model for MediaRef.
 type MediaRef struct {
-	// Alt Describes what is visible
+	// Alt Describes what is visible, in the request language. Never hints at an answer.
 	Alt string `json:"alt"`
 
-	// Color Dominant colour
+	// Color Dominant colour, use it as the background while loading
 	Color string `json:"color"`
 
 	// Credit Present when the licence asks for attribution. Show it near the image or on the credits page.
@@ -1951,7 +1971,7 @@ type Outcome string
 
 // Passkey defines model for Passkey.
 type Passkey struct {
-	// Aaguid Authenticator model id (hex
+	// Aaguid Authenticator model id (hex, 32 chars)
 	Aaguid *string `json:"aaguid,omitempty"`
 
 	// BackupEligible Synced passkey (can be backed up)
@@ -2132,7 +2152,7 @@ type Question struct {
 	MathText string           `json:"math_text"`
 	Media    *[]QuestionMedia `json:"media,omitempty"`
 
-	// Prompt What to answer
+	// Prompt What to answer, in the request language (curated questions)
 	Prompt *string `json:"prompt,omitempty"`
 
 	// Scene Question-phase part of the 3D scene spec (SceneSpec v1 without any answer-bound value). Sent only for a bank question whose scene was approved while platform.scenes_enabled is on; absent otherwise (old clients ignore it).
@@ -2351,6 +2371,11 @@ type SkillProgress struct {
 // StartSessionRequest defines model for StartSessionRequest.
 type StartSessionRequest struct {
 	Kind StartSessionRequestKind `json:"kind"`
+
+	// QuestId Optional. Play a quest of the quest track. Ignored for a world that is not listed in `quest_track.worlds`.
+	// Without `quest_id` on a track world the server plays the child's current quest (or the first open quest of `skill_id` when given).
+	// A locked quest answers 422 `validation_failed` with the field error `quest_id` and message `locked: previous_quest`.
+	QuestId *string `json:"quest_id,omitempty"`
 
 	// SkillId Optional. Replay a specific node from the journey.
 	SkillId *SkillId `json:"skill_id,omitempty"`
@@ -10932,6 +10957,20 @@ func (response StartSession409ApplicationProblemPlusJSONResponse) VisitStartSess
 	}
 	w.Header().Set("Content-Type", "application/problem+json")
 	w.WriteHeader(409)
+	_, err := buf.WriteTo(w)
+	return err
+}
+
+type StartSession422ApplicationProblemPlusJSONResponse Problem
+
+func (response StartSession422ApplicationProblemPlusJSONResponse) VisitStartSessionResponse(w http.ResponseWriter) error {
+
+	var buf bytes.Buffer
+	if err := json.NewEncoder(&buf).Encode(response); err != nil {
+		return err
+	}
+	w.Header().Set("Content-Type", "application/problem+json")
+	w.WriteHeader(422)
 	_, err := buf.WriteTo(w)
 	return err
 }
