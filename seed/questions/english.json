@@ -4051,10 +4051,10 @@
     {
      "id": "a",
      "text": {
-      "fr": "She walks to school.",
-      "en": "She walks to school."
+      "fr": "She is walking.",
+      "en": "She is walking."
      },
-     "misconception": "mis_en_detail_missed"
+     "misconception": "mis_en_continuous"
     },
     {
      "id": "b",
@@ -4619,8 +4619,8 @@
     "en": "Which word is not a piece of clothing?"
    },
    "hint": {
-    "fr": "Un mot est un objet de cuisine.",
-    "en": "One word is a kitchen object."
+    "fr": "Lequel de ces mots ne se porte pas ?",
+    "en": "Which of these words is not worn?"
    },
    "explain": {
     "fr": "A spoon sert à manger, pas à s'habiller.",
@@ -4631,8 +4631,8 @@
     "clothes"
    ],
    "retry_hint": {
-    "fr": "Pense à la cuisine.",
-    "en": "Think about the kitchen."
+    "fr": "Pense à ce qu'on met le matin.",
+    "en": "Think of what you put on in the morning."
    },
    "status": "published",
    "author": "numerix-content-english",
@@ -4704,8 +4704,8 @@
     "english"
    ],
    "retry_hint": {
-    "fr": "Le passé simple n'a pas ed ici.",
-    "en": "The simple past has no ed here."
+    "fr": "Le passé de swim ne finit pas par ed.",
+    "en": "The past of swim does not end in ed."
    },
    "status": "published",
    "author": "numerix-content-english",
@@ -4765,8 +4765,8 @@
     "en": "True or false: The past of buy is buyed."
    },
    "hint": {
-    "fr": "Pense à bought.",
-    "en": "Think of the word bought."
+    "fr": "Ce verbe ne prend pas ed.",
+    "en": "This verb does not take ed."
    },
    "explain": {
     "fr": "Le passé de buy est bought.",
@@ -5011,7 +5011,7 @@
     "add"
    ],
    "retry_hint": {
-    "fr": "Lis bien le mot more.",
+    "fr": "Lis bien « 5 de plus ».",
     "en": "Read the word more again."
    },
    "status": "published",
@@ -5421,8 +5421,8 @@
    "difficulty": 4,
    "style": "context",
    "story": {
-    "fr": "La bibliothèque est en face du parc. La boulangerie est d'un côté de l'école et la bibliothèque est de l'autre.",
-    "en": "The library is opposite the park. The bakery is on one side of the school and the library is on the other."
+    "fr": "L'école est entre la boulangerie et la bibliothèque. La bibliothèque est en face du parc.",
+    "en": "The school is between the bakery and the library. The library is opposite the park."
    },
    "prompt": {
     "fr": "Quels bâtiments sont à côté de l'école ?",
@@ -6383,7 +6383,7 @@
    },
    "prompt": {
     "fr": "Vrai ou faux : On peut écrire She cans swim.",
-    "en": "True or false: We can write She cans swim."
+    "en": "True or false: « She cans swim » is correct."
    },
    "hint": {
     "fr": "Un modal ne change pas avec she.",
