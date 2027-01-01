@@ -2197,7 +2197,7 @@
     {
       "id": "english.past5",
       "world": "english",
-      "ord": 7,
+      "ord": 1,
       "skill": "ARI-SEN-A08",
       "name": {
         "fr": "Le passé en anglais",
@@ -2209,12 +2209,17 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
     },
     {
       "id": "english.words5",
       "world": "english",
-      "ord": 8,
+      "ord": 2,
       "skill": "ARI-SEN-A03",
       "name": {
         "fr": "Verbes du passé",
@@ -2226,12 +2231,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "english.past5"
     },
     {
       "id": "english.text5",
       "world": "english",
-      "ord": 9,
+      "ord": 3,
       "skill": "ARI-SEN-A02c",
       "name": {
         "fr": "Lire et compter",
@@ -2243,12 +2254,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.words5"
     },
     {
       "id": "english.compare5",
       "world": "english",
-      "ord": 10,
+      "ord": 4,
       "skill": "ARI-SEN-A07",
       "name": {
         "fr": "Comparer",
@@ -2260,12 +2277,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.text5"
     },
     {
       "id": "english.present6",
       "world": "english",
-      "ord": 11,
+      "ord": 1,
       "skill": "ARI-SEN-A08",
       "name": {
         "fr": "Maintenant ou toujours",
@@ -2277,12 +2300,17 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
     },
     {
       "id": "english.words6",
       "world": "english",
-      "ord": 12,
+      "ord": 2,
       "skill": "ARI-SEN-A03",
       "name": {
         "fr": "Les petits mots utiles",
@@ -2294,12 +2322,18 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "english.present6"
     },
     {
       "id": "english.text6",
       "world": "english",
-      "ord": 13,
+      "ord": 3,
       "skill": "ARI-SEN-A02c",
       "name": {
         "fr": "Lire de près",
@@ -2311,12 +2345,18 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "english.words6"
     },
     {
       "id": "english.compare6",
       "world": "english",
-      "ord": 14,
+      "ord": 4,
       "skill": "ARI-SEN-A07",
       "name": {
         "fr": "Mieux comparer",
@@ -2328,7 +2368,13 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "english.text6"
     }
   ]
 }

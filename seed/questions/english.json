@@ -4795,7 +4795,7 @@
    "skill": "ARI-SEN-A03",
    "type": "match",
    "grade": 5,
-   "difficulty": 5,
+   "difficulty": 4,
    "style": "context",
    "story": {
     "fr": "Quatre verbes plus rares ont un passé spécial.",
@@ -5982,7 +5982,7 @@
    "skill": "ARI-SEN-A08",
    "type": "order",
    "grade": 6,
-   "difficulty": 5,
+   "difficulty": 4,
    "style": "context",
    "story": {
     "fr": "Tu veux savoir où ta soeur mange d'habitude.",
@@ -6083,7 +6083,7 @@
    "skill": "ARI-SEN-A08",
    "type": "choice",
    "grade": 6,
-   "difficulty": 5,
+   "difficulty": 4,
    "style": "context",
    "story": {
     "fr": "Il neige dehors.",
@@ -6156,7 +6156,7 @@
    "skill": "ARI-SEN-A08",
    "type": "choice",
    "grade": 6,
-   "difficulty": 5,
+   "difficulty": 4,
    "style": "context",
    "story": {
     "fr": "Tu apprends à poser des questions.",
@@ -7550,6 +7550,1206 @@
    "answer": {
     "kind": "choice",
     "correct": "b"
+   }
+  },
+  {
+   "id": "english.past5.007",
+   "quest": "english.past5",
+   "skill": "ARI-SEN-A08",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Nina raconte sa fin de semaine.",
+    "en": "Nina tells about her weekend."
+   },
+   "prompt": {
+    "fr": "Quelle phrase est correcte ?",
+    "en": "Which sentence is correct?"
+   },
+   "hint": {
+    "fr": "Go est un verbe irrégulier.",
+    "en": "Go is an irregular verb."
+   },
+   "explain": {
+    "fr": "Le passé de go est went.",
+    "en": "The past of go is went."
+   },
+   "tags": [
+    "past-simple",
+    "irregular"
+   ],
+   "retry_hint": {
+    "fr": "Hier veut dire que c'est fini.",
+    "en": "Yesterday means it is over."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Yesterday we went to the zoo.",
+      "en": "Yesterday we went to the zoo."
+     }
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Yesterday we goed to the zoo.",
+      "en": "Yesterday we goed to the zoo."
+     },
+     "misconception": "mis_en_past_form"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Yesterday we go to the zoo.",
+      "en": "Yesterday we go to the zoo."
+     },
+     "misconception": "mis_en_past_form"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Yesterday we going to the zoo.",
+      "en": "Yesterday we going to the zoo."
+     },
+     "misconception": "mis_en_continuous"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "a"
+   }
+  },
+  {
+   "id": "english.past5.008",
+   "quest": "english.past5",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 5,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Tu parles d'un film que ta soeur n'a pas vu.",
+    "en": "You talk about a film your sister did not see."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui ? Puis le petit verbe.",
+    "en": "Who? Then the helper verb."
+   },
+   "explain": {
+    "fr": "Elle n'a pas regardé le film : She did not watch the film.",
+    "en": "She did not watch the film."
+   },
+   "tags": [
+    "past-simple",
+    "negative"
+   ],
+   "retry_hint": {
+    "fr": "Le petit verbe passe avant not.",
+    "en": "The helper verb goes before not."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "watch",
+      "en": "watch"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "She",
+      "en": "She"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "film",
+      "en": "film"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "not",
+      "en": "not"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "the",
+      "en": "the"
+     }
+    },
+    {
+     "id": "i6",
+     "text": {
+      "fr": "did",
+      "en": "did"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i6",
+     "i4",
+     "i1",
+     "i5",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.words5.007",
+   "quest": "english.words5",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Le coach parle de la course d'hier.",
+    "en": "The coach talks about yesterday's race."
+   },
+   "prompt": {
+    "fr": "Quel mot est le passé de run ?",
+    "en": "Which word is the past of run?"
+   },
+   "hint": {
+    "fr": "Ce verbe change de voyelle.",
+    "en": "This verb changes its vowel."
+   },
+   "explain": {
+    "fr": "Le passé de run est ran.",
+    "en": "The past of run is ran."
+   },
+   "tags": [
+    "irregular-verbs",
+    "vocabulary"
+   ],
+   "retry_hint": {
+    "fr": "Pas de ed ici.",
+    "en": "No ed here."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "runned",
+      "en": "runned"
+     },
+     "misconception": "mis_en_past_form"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "ran",
+      "en": "ran"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "runs",
+      "en": "runs"
+     },
+     "misconception": "mis_en_verb_s"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "running",
+      "en": "running"
+     },
+     "misconception": "mis_en_continuous"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.words5.008",
+   "quest": "english.words5",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Au marché, tu ranges des mots par thème.",
+    "en": "At the market you sort words by theme."
+   },
+   "prompt": {
+    "fr": "Quel mot n'est pas un fruit ?",
+    "en": "Which word is not a fruit?"
+   },
+   "hint": {
+    "fr": "Un mot est un légume.",
+    "en": "One word is a vegetable."
+   },
+   "explain": {
+    "fr": "Carrot veut dire carotte, un légume.",
+    "en": "Carrot is a vegetable."
+   },
+   "tags": [
+    "vocabulary",
+    "food"
+   ],
+   "retry_hint": {
+    "fr": "Pense à ce qui pousse sous terre.",
+    "en": "Think of what grows under the ground."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "apple",
+      "en": "apple"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "banana",
+      "en": "banana"
+     },
+     "misconception": "mis_en_similar"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "carrot",
+      "en": "carrot"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "orange",
+      "en": "orange"
+     },
+     "misconception": "mis_en_similar"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.text5.007",
+   "quest": "english.text5",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Zoé a 4 stylos rouges et 6 stylos bleus. Elle donne 3 stylos à son frère.",
+    "en": "Zoe has 4 red pens and 6 blue pens. She gives 3 pens to her brother."
+   },
+   "prompt": {
+    "fr": "Combien de stylos Zoé a-t-elle maintenant ?",
+    "en": "How many pens does Zoe have now?"
+   },
+   "hint": {
+    "fr": "Additionne, puis enlève.",
+    "en": "Add first, then take away."
+   },
+   "explain": {
+    "fr": "4 + 6 = 10, puis 10 - 3 = 7.",
+    "en": "4 + 6 = 10, then 10 - 3 = 7."
+   },
+   "tags": [
+    "reading",
+    "add"
+   ],
+   "retry_hint": {
+    "fr": "Lis bien gives to her brother.",
+    "en": "Read gives to her brother again."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "10",
+      "en": "10"
+     },
+     "misconception": "mis_en_detail_missed"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "13",
+      "en": "13"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "7",
+      "en": "7"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "3",
+      "en": "3"
+     },
+     "misconception": "mis_off_by_one"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.text5.008",
+   "quest": "english.text5",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Le professeur écrit un jour de la semaine au tableau.",
+    "en": "The teacher writes a day of the week on the board."
+   },
+   "prompt": {
+    "fr": "Combien de lettres y a-t-il dans Wednesday ?",
+    "en": "How many letters are in Wednesday?"
+   },
+   "hint": {
+    "fr": "Compte lettre par lettre.",
+    "en": "Count letter by letter."
+   },
+   "explain": {
+    "fr": "W e d n e s d a y : 9 lettres.",
+    "en": "W e d n e s d a y: 9 letters."
+   },
+   "tags": [
+    "spelling",
+    "count"
+   ],
+   "retry_hint": {
+    "fr": "Le d muet compte aussi.",
+    "en": "The silent d counts too."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "8",
+      "en": "8"
+     },
+     "misconception": "mis_off_by_one"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "9",
+      "en": "9"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "10",
+      "en": "10"
+     },
+     "misconception": "mis_off_by_one"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "7",
+      "en": "7"
+     },
+     "misconception": "mis_off_by_one"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.compare5.007",
+   "quest": "english.compare5",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Rex pèse 20 kilos, Bo 12 kilos et Max 15 kilos.",
+    "en": "Rex weighs 20 kilos, Bo 12 kilos and Max 15 kilos."
+   },
+   "prompt": {
+    "fr": "Quelle phrase est correcte ?",
+    "en": "Which sentence is correct?"
+   },
+   "hint": {
+    "fr": "Rex est comparé à deux chiens.",
+    "en": "Rex is compared with two dogs."
+   },
+   "explain": {
+    "fr": "Heavy devient the heaviest.",
+    "en": "Heavy becomes the heaviest."
+   },
+   "tags": [
+    "superlatives",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Y devient i devant est.",
+    "en": "Y becomes i before est."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Rex is the most heavy dog.",
+      "en": "Rex is the most heavy dog."
+     },
+     "misconception": "mis_en_comparative"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Rex is the heaviest dog.",
+      "en": "Rex is the heaviest dog."
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Rex is heavier dog.",
+      "en": "Rex is heavier dog."
+     },
+     "misconception": "mis_en_comparative"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Rex is the heavier dog.",
+      "en": "Rex is the heavier dog."
+     },
+     "misconception": "mis_en_comparative"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.compare5.008",
+   "quest": "english.compare5",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 5,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Mia cherche sa balle dans la classe.",
+    "en": "Mia looks for her ball in the classroom."
+   },
+   "prompt": {
+    "fr": "Complète : The ball is ___ the chair and the table.",
+    "en": "The ball is ___ the chair and the table."
+   },
+   "hint": {
+    "fr": "Il y a deux objets.",
+    "en": "There are two objects."
+   },
+   "explain": {
+    "fr": "Entre deux choses : between.",
+    "en": "Between two things: between."
+   },
+   "tags": [
+    "prepositions",
+    "place"
+   ],
+   "retry_hint": {
+    "fr": "Un mot pour deux choses seulement.",
+    "en": "A word for two things only."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "among",
+      "en": "among"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "between",
+      "en": "between"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "on",
+      "en": "on"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "behind",
+      "en": "behind"
+     },
+     "misconception": "mis_en_preposition"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.present6.007",
+   "quest": "english.present6",
+   "skill": "ARI-SEN-A08",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Tu parles des habitudes de ta famille.",
+    "en": "You talk about your family's habits."
+   },
+   "prompt": {
+    "fr": "Complète : My parents ___ TV every evening.",
+    "en": "My parents ___ TV every evening."
+   },
+   "hint": {
+    "fr": "Every evening parle d'une habitude.",
+    "en": "Every evening talks about a habit."
+   },
+   "explain": {
+    "fr": "Parents est pluriel : watch, sans s.",
+    "en": "Parents is plural: watch, with no s."
+   },
+   "tags": [
+    "present-simple",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Compte les parents.",
+    "en": "Count the parents."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "is watching",
+      "en": "is watching"
+     },
+     "misconception": "mis_en_continuous"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "watches",
+      "en": "watches"
+     },
+     "misconception": "mis_en_verb_s"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "watch",
+      "en": "watch"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "watching",
+      "en": "watching"
+     },
+     "misconception": "mis_en_continuous"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.present6.008",
+   "quest": "english.present6",
+   "skill": "ARI-SEN-A08",
+   "type": "order",
+   "grade": 6,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Ta soeur ne joue pas au tennis en ce moment.",
+    "en": "Your sister is not playing tennis right now."
+   },
+   "prompt": {
+    "fr": "Mets les mots dans le bon ordre.",
+    "en": "Put the words in the right order."
+   },
+   "hint": {
+    "fr": "Qui ? Puis le petit verbe.",
+    "en": "Who? Then the small verb."
+   },
+   "explain": {
+    "fr": "Elle ne joue pas en ce moment : She is not playing tennis.",
+    "en": "She is not playing tennis."
+   },
+   "tags": [
+    "present-continuous",
+    "negative"
+   ],
+   "retry_hint": {
+    "fr": "Not vient après is.",
+    "en": "Not comes after is."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "items": [
+    {
+     "id": "i1",
+     "text": {
+      "fr": "playing",
+      "en": "playing"
+     }
+    },
+    {
+     "id": "i2",
+     "text": {
+      "fr": "She",
+      "en": "She"
+     }
+    },
+    {
+     "id": "i3",
+     "text": {
+      "fr": "tennis",
+      "en": "tennis"
+     }
+    },
+    {
+     "id": "i4",
+     "text": {
+      "fr": "not",
+      "en": "not"
+     }
+    },
+    {
+     "id": "i5",
+     "text": {
+      "fr": "is",
+      "en": "is"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "order",
+    "sequence": [
+     "i2",
+     "i5",
+     "i4",
+     "i1",
+     "i3"
+    ],
+    "by": "asc",
+    "misconception": "mis_order"
+   }
+  },
+  {
+   "id": "english.words6.007",
+   "quest": "english.words6",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Tu penses à la plage demain, peut-être.",
+    "en": "You think about the beach tomorrow, maybe."
+   },
+   "prompt": {
+    "fr": "Complète : We ___ go to the beach tomorrow. Peut-être.",
+    "en": "We ___ go to the beach tomorrow. Maybe."
+   },
+   "hint": {
+    "fr": "Peut-être n'est pas sûr.",
+    "en": "Maybe is not sure."
+   },
+   "explain": {
+    "fr": "Might veut dire peut-être.",
+    "en": "Might means maybe."
+   },
+   "tags": [
+    "modals",
+    "might"
+   ],
+   "retry_hint": {
+    "fr": "Ce n'est ni une règle ni un interdit.",
+    "en": "It is not a rule or a ban."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "must",
+      "en": "must"
+     },
+     "misconception": "mis_en_modal"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "mustn't",
+      "en": "mustn't"
+     },
+     "misconception": "mis_en_modal"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "might",
+      "en": "might"
+     }
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "can't",
+      "en": "can't"
+     },
+     "misconception": "mis_en_modal"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "c"
+   }
+  },
+  {
+   "id": "english.words6.008",
+   "quest": "english.words6",
+   "skill": "ARI-SEN-A03",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 4,
+   "style": "context",
+   "story": {
+    "fr": "Le médecin parle avec Tom.",
+    "en": "The doctor talks with Tom."
+   },
+   "prompt": {
+    "fr": "Quelle phrase donne un conseil ?",
+    "en": "Which sentence gives advice?"
+   },
+   "hint": {
+    "fr": "Un conseil dit ce qui est une bonne idée.",
+    "en": "Advice says what is a good idea."
+   },
+   "explain": {
+    "fr": "Should donne un conseil.",
+    "en": "Should gives advice."
+   },
+   "tags": [
+    "modals",
+    "should"
+   ],
+   "retry_hint": {
+    "fr": "Ce n'est pas une règle.",
+    "en": "It is not a rule."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "You must be at school at eight.",
+      "en": "You must be at school at eight."
+     },
+     "misconception": "mis_en_modal"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "I can swim fast.",
+      "en": "I can swim fast."
+     },
+     "misconception": "mis_en_modal"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "She might come.",
+      "en": "She might come."
+     },
+     "misconception": "mis_en_modal"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "You should drink more water.",
+      "en": "You should drink more water."
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
+   }
+  },
+  {
+   "id": "english.text6.007",
+   "quest": "english.text6",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Ava prend le train pour voir sa grand-mère. Il part à 9 h 40 et le voyage dure 1 h 35.",
+    "en": "Ava takes a train to visit her grandmother. It leaves at 9:40 and the trip takes 1 hour 35 minutes."
+   },
+   "prompt": {
+    "fr": "À quelle heure le train arrive-t-il ?",
+    "en": "At what time does the train arrive?"
+   },
+   "hint": {
+    "fr": "Ajoute d'abord l'heure, puis les minutes.",
+    "en": "Add the hour first, then the minutes."
+   },
+   "explain": {
+    "fr": "9:40 + 1 h = 10:40, puis + 35 min = 11:15.",
+    "en": "9:40 + 1 hour = 10:40, then + 35 minutes = 11:15."
+   },
+   "tags": [
+    "reading",
+    "time"
+   ],
+   "retry_hint": {
+    "fr": "Les minutes passent 60 : change d'heure.",
+    "en": "Minutes pass 60: change the hour."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "11:05",
+      "en": "11:05"
+     },
+     "misconception": "mis_en_time"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "11:15",
+      "en": "11:15"
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "11:25",
+      "en": "11:25"
+     },
+     "misconception": "mis_en_time"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "10:35",
+      "en": "10:35"
+     },
+     "misconception": "mis_en_detail_missed"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.text6.008",
+   "quest": "english.text6",
+   "skill": "ARI-SEN-A02c",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Un magasin vend des crayons en boîtes de 12. Mia achète 3 boîtes et donne 10 crayons à ses amis.",
+    "en": "A shop sells pencils in boxes of 12. Mia buys 3 boxes and gives 10 pencils to her friends."
+   },
+   "prompt": {
+    "fr": "Combien de crayons Mia garde-t-elle ?",
+    "en": "How many pencils does Mia keep?"
+   },
+   "hint": {
+    "fr": "Trouve d'abord le total des crayons.",
+    "en": "Find the total number of pencils first."
+   },
+   "explain": {
+    "fr": "3 x 12 = 36, puis 36 - 10 = 26.",
+    "en": "3 x 12 = 36, then 36 - 10 = 26."
+   },
+   "tags": [
+    "reading",
+    "multiply"
+   ],
+   "retry_hint": {
+    "fr": "Mia en donne une partie.",
+    "en": "Mia gives some away."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "36",
+      "en": "36"
+     },
+     "misconception": "mis_en_detail_missed"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "22",
+      "en": "22"
+     },
+     "misconception": "mis_off_by_one"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "46",
+      "en": "46"
+     },
+     "misconception": "mis_subtract_instead_of_add"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "26",
+      "en": "26"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
+   }
+  },
+  {
+   "id": "english.compare6.007",
+   "quest": "english.compare6",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Tu parles des élèves de ta classe.",
+    "en": "You talk about the students in your class."
+   },
+   "prompt": {
+    "fr": "Quelle phrase est correcte ?",
+    "en": "Which sentence is correct?"
+   },
+   "hint": {
+    "fr": "Un seul garçon est le plus grand.",
+    "en": "Only one boy is the biggest."
+   },
+   "explain": {
+    "fr": "The tallest : le plus grand de la classe.",
+    "en": "The tallest: the biggest of the class."
+   },
+   "tags": [
+    "superlatives",
+    "english"
+   ],
+   "retry_hint": {
+    "fr": "Le mot the doit être là.",
+    "en": "The word the must be there."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "Tom is the most tall boy in the class.",
+      "en": "Tom is the most tall boy in the class."
+     },
+     "misconception": "mis_en_comparative"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "Tom is the tallest boy in the class.",
+      "en": "Tom is the tallest boy in the class."
+     }
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "Tom is tallest boy of the class.",
+      "en": "Tom is tallest boy of the class."
+     },
+     "misconception": "mis_en_comparative"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "Tom is the taller boy in the class.",
+      "en": "Tom is the taller boy in the class."
+     },
+     "misconception": "mis_en_comparative"
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "b"
+   }
+  },
+  {
+   "id": "english.compare6.008",
+   "quest": "english.compare6",
+   "skill": "ARI-SEN-A07",
+   "type": "choice",
+   "grade": 6,
+   "difficulty": 5,
+   "style": "context",
+   "story": {
+    "fr": "Tu parles de sport.",
+    "en": "You talk about sport."
+   },
+   "prompt": {
+    "fr": "Complète : We play hockey ___ winter and ___ Saturday mornings.",
+    "en": "We play hockey ___ winter and ___ Saturday mornings."
+   },
+   "hint": {
+    "fr": "Une saison et un jour n'ont pas le même petit mot.",
+    "en": "A season and a day do not use the same small word."
+   },
+   "explain": {
+    "fr": "On dit in winter et on Saturday mornings.",
+    "en": "In winter, on Saturday mornings."
+   },
+   "tags": [
+    "prepositions",
+    "time"
+   ],
+   "retry_hint": {
+    "fr": "Pense à on Monday.",
+    "en": "Think of on Monday."
+   },
+   "status": "published",
+   "author": "numerix-content-english",
+   "version": 1,
+   "choices": [
+    {
+     "id": "a",
+     "text": {
+      "fr": "on ... in",
+      "en": "on ... in"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "b",
+     "text": {
+      "fr": "at ... on",
+      "en": "at ... on"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "c",
+     "text": {
+      "fr": "in ... at",
+      "en": "in ... at"
+     },
+     "misconception": "mis_en_preposition"
+    },
+    {
+     "id": "d",
+     "text": {
+      "fr": "in ... on",
+      "en": "in ... on"
+     }
+    }
+   ],
+   "answer": {
+    "kind": "choice",
+    "correct": "d"
    }
   }
  ]
