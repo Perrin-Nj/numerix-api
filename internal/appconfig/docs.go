@@ -95,8 +95,8 @@ func (t QuestTrack) check() error {
 		}
 	}
 	for g, list := range t.Bands {
-		if len(g) != 1 || g[0] < '1' || g[0] > '4' || len(list) != 4 {
-			return errors.New("invalid config quest_track.bands: grades 1 to 4, four bands each")
+		if len(g) != 1 || g[0] < '1' || g[0] > '6' || len(list) != 4 {
+			return errors.New("invalid config quest_track.bands: grades 1 to 6, four bands each")
 		}
 		for i, b := range list {
 			if len(b) != 2 || b[0] < 1 || b[1] > 5 || b[0] > b[1] || (i > 0 && (b[0] < list[i-1][0] || b[1] < list[i-1][1])) {

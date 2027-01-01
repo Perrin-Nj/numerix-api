@@ -18,6 +18,20 @@ All changes are additive and optional, so an older web client keeps working. To 
             `quest_track.worlds` only). The client shows a soft locked node with a plain reason, never an error.
 ```
 
+### 1b. `JourneyNode.grade` (new, optional)
+
+```yaml
+        grade:
+          type: integer
+          minimum: 1
+          maximum: 6
+          description: |
+            School year of the node's quest, present when the quest is on the quest track or serves a single school year.
+            Absent for skills played through a generator only. The client groups nodes by it.
+```
+
+(Insert it after `label`; oapi-codegen sorts the generated fields and enum constants alphabetically, so run `bash scripts/gen.sh` rather than hand editing `api.gen.go`.)
+
 ### 2. `JourneyQuest`: optional `grade`, `stars`, `done_by_level`
 
 ```yaml
@@ -87,7 +101,7 @@ rollback is clearing it):
               description: Mastery that lets a child skip the last quest of the own grade.
             bands:
               type: object
-              description: Default band [lo, hi] of quest 1 to 4 per grade "1".."4" (the seed bands are authoritative; the validator compares).
+              description: Default band [lo, hi] of quest 1 to 4 per grade "1".."6" (the seed bands are authoritative; the validator compares).
               additionalProperties:
                 type: array
                 items: { type: array, items: { type: integer, minimum: 1, maximum: 5 }, minItems: 2, maxItems: 2 }
@@ -105,7 +119,7 @@ A bad value answers `422` with `invalid config quest_track...` (same as the othe
 `GET /quests` items (and the quest object the content list returns) now carry, only for quests on a track:
 
 ```yaml
-        grade:    { type: integer, minimum: 1, maximum: 4 }
+        grade:    { type: integer, minimum: 1, maximum: 6 }
         band:     { type: array, items: { type: integer, minimum: 1, maximum: 5 }, minItems: 2, maxItems: 2 }
         requires: { type: string, description: "Quest id that must be finished first; default the previous ord of the same grade." }
 ```
@@ -119,6 +133,6 @@ New codes in the validate/import issue lists (errors for worlds in `quest_track.
 
 ## Seed file (not a contract, for the content side)
 
-`seed/quests.json` quest records may add `"grade": 1..4`, `"band": [lo, hi]`, `"requires": "<quest id>"`. Without `grade` a quest is
+`seed/quests.json` quest records may add `"grade": 1..6`, `"band": [lo, hi]`, `"requires": "<quest id>"`. Without `grade` a quest is
 not on a track. Per `(world, grade)` the `ord` values are 1..4. `cmd/seed --quest-track-worlds=espace,echecs` makes the track rules errors
 for those worlds (use the same list as `quest_track.worlds`).

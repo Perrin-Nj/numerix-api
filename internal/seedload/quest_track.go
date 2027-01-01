@@ -16,6 +16,8 @@ import (
 
 // Floors of the track, from the owner decisions of spec 004.
 const (
+	trackCoreGrades    = 4  // grades 1 to 4 are required on an enabled track
+	trackMaxGrade      = 6  // grades 5 and 6 are optional (B1 grade cap)
 	trackMinBank       = 5  // published questions inside the band of one quest
 	trackGradeHard     = 8  // published questions per grade of a world (error below)
 	trackGradeSoft     = 20 // published questions per grade of a world (warning below)
@@ -60,14 +62,17 @@ func (f *Files) validateQuestTrack() []content.Issue {
 		// quest_track_ord: four quests per grade 1..4 with contiguous ord 1..4, and complete track data
 		perGrade := map[int][]content.Quest{}
 		for _, q := range quests {
-			if q.Grade < 1 || q.Grade > 4 || len(q.Band) != 2 {
-				add("quest_track_ord", q.ID, "a track quest needs grade 1..4 and band [lo,hi]", true)
+			if q.Grade < 1 || q.Grade > trackMaxGrade || len(q.Band) != 2 {
+				add("quest_track_ord", q.ID, "a track quest needs grade 1..6 and band [lo,hi]", true)
 				continue
 			}
 			perGrade[q.Grade] = append(perGrade[q.Grade], q)
 		}
-		for g := 1; g <= 4; g++ {
+		for g := 1; g <= trackMaxGrade; g++ {
 			list := perGrade[g]
+			if g > trackCoreGrades && len(list) == 0 {
+				continue // grades 5 and 6 are optional; once a world has one, it needs its four quests like any other
+			}
 			slices.SortFunc(list, func(a, b content.Quest) int { return a.Ord - b.Ord })
 			ords := make([]int, len(list))
 			for i, q := range list {
@@ -91,7 +96,7 @@ func (f *Files) validateQuestTrack() []content.Issue {
 			}
 		}
 		// quest_grade_start: the first band of grade g starts above the start of g-1 and below the end of g-1
-		for g := 2; g <= 4; g++ {
+		for g := 2; g <= trackMaxGrade; g++ {
 			cur, prev := perGrade[g], perGrade[g-1]
 			if len(cur) == 0 || len(prev) == 0 {
 				continue
@@ -145,7 +150,10 @@ func (f *Files) validateQuestTrack() []content.Issue {
 				add("quest_min_bank", q.ID, fmt.Sprintf("%d published questions inside the band, needs at least %d", bank[q.ID], trackMinBank), true)
 			}
 		}
-		for g := 1; g <= 4; g++ {
+		for g := 1; g <= trackMaxGrade; g++ {
+			if g > trackCoreGrades && len(perGrade[g]) == 0 {
+				continue
+			}
 			switch n := perGradeQ[g]; {
 			case n < trackGradeHard:
 				add("grade_floor", fmt.Sprintf("%s#g%d", w, g), fmt.Sprintf("%d published questions in grade %d, the hard floor is %d", n, g, trackGradeHard), true)

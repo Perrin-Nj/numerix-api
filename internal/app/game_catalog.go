@@ -207,7 +207,13 @@ func (s *Server) GetJourney(ctx context.Context, req api.GetJourneyRequestObject
 			reason := api.Prerequisites
 			n.LockedReason = &reason
 		}
-		if nd.quest != nil {
+		if nd.quest != nil { // the school year of the node: the track grade, else the single year the quest serves
+			switch {
+			case nd.quest.Grade > 0:
+				n.Grade = &nd.quest.Grade
+			case nd.quest.GradeMin == nd.quest.GradeMax && nd.quest.GradeMin > 0:
+				n.Grade = &nd.quest.GradeMin
+			}
 			n.Quest = &api.JourneyQuest{Id: nd.quest.ID, Name: label, Goal: nd.quest.Goal.Get(lang)}
 			if nd.track != nil {
 				qg, stars, lvl := nd.quest.Grade, nd.track.stars, nd.track.byLevel

@@ -3974,6 +3974,13 @@ components:
         label:
           type: string
           description: Child-friendly title of the chapter
+        grade:
+          type: integer
+          minimum: 1
+          maximum: 6
+          description: |
+            School year of the node's quest, present when the quest is on the quest track or serves a single school year.
+            Absent for skills played through a generator only. The client groups nodes by it.
         state:
           $ref: '#/components/schemas/NodeState'
         locked_reason:
@@ -4032,6 +4039,7 @@ components:
         goal:
           type: string
           description: What the child practises
+          in the request language: null
         grade:
           type: integer
           description: School year of the quest on a quest track (spec 004).
@@ -4041,7 +4049,6 @@ components:
         done_by_level:
           type: boolean
           description: True when placement opened the quest as done because the child's level is above its band (spec 004); it stays replayable.
-          in the request language: null
     Journey:
       type: object
       required:

@@ -17,7 +17,7 @@ func TestQuestTrackDefaultIsOffAndBadValuesAreRefused(t *testing.T) {
 		"bad world":            func(q *QuestTrack) { q.Worlds = []string{"Not A World"} },
 		"band decreasing":      func(q *QuestTrack) { q.Bands["1"] = [][]int{{2, 3}, {1, 2}, {3, 4}, {4, 5}} },
 		"band out of range":    func(q *QuestTrack) { q.Bands["2"] = [][]int{{1, 3}, {2, 3}, {3, 4}, {4, 6}} },
-		"unknown grade":        func(q *QuestTrack) { q.Bands["5"] = [][]int{{1, 2}, {2, 3}, {3, 4}, {4, 5}} },
+		"unknown grade":        func(q *QuestTrack) { q.Bands["7"] = [][]int{{1, 2}, {2, 3}, {3, 4}, {4, 5}} },
 		"three bands in grade": func(q *QuestTrack) { q.Bands["3"] = [][]int{{2, 3}, {3, 4}, {4, 5}} },
 	} {
 		q := platformDefault(false)

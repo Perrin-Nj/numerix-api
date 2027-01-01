@@ -115,6 +115,38 @@ func (f feedFixture) trackJourney(t *testing.T, k kid) []trackNode {
 	return out
 }
 
+// JourneyNode.grade: the track grade on a track world, the single year of a one-year quest elsewhere, absent for a multi-year quest.
+func TestQuestTrackJourneyNodeGrade(t *testing.T) {
+	f := trackFixture(t, true, true)
+	grades := func(k kid, world string) map[string]any {
+		code, j, raw := f.gcall(t, "GET", "/v1/children/"+k.id+"/journey?world="+world, k.tok, "", nil)
+		if code != 200 {
+			t.Fatalf("journey %s: %d %s", world, code, raw)
+		}
+		out := map[string]any{}
+		for _, n := range j["nodes"].([]any) {
+			m := n.(map[string]any)
+			id := m["skill_id"].(string)
+			if q, ok := m["quest"].(map[string]any); ok {
+				id = q["id"].(string)
+			}
+			out[id] = m["grade"] // nil when absent
+		}
+		return out
+	}
+	got := grades(f.newKid(t, 3), "cuisine")
+	if got["cuisine.u1"] != float64(3) || got["cuisine.t1"] != float64(2) || got["cuisine.t4"] != float64(2) {
+		t.Fatalf("track node grades = %v", got)
+	}
+	nat := grades(f.newKid(t, 2), "nature") // nature.feuilles serves grades 1 to 2: no single year, no grade
+	if g, ok := nat["nature.feuilles"]; ok && g != nil {
+		t.Fatalf("a two-year quest must not carry a grade: %v", g)
+	}
+	if len(nat) == 0 {
+		t.Fatal("nature journey is empty: the check above proved nothing")
+	}
+}
+
 // playChapter starts a chapter (quest "" = the current one) and answers 5 beats, `right` of them correctly.
 // It returns the session id and the bank question ids served.
 func (f feedFixture) playChapter(t *testing.T, k kid, quest string, right int) (string, []string) {

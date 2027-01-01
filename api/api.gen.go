@@ -262,8 +262,8 @@ func (e FeedItemKind) Valid() bool {
 // Defines values for JourneyNodeLockedReason.
 const (
 	Grade         JourneyNodeLockedReason = "grade"
-	PreviousQuest JourneyNodeLockedReason = "previous_quest"
 	Prerequisites JourneyNodeLockedReason = "prerequisites"
+	PreviousQuest JourneyNodeLockedReason = "previous_quest"
 )
 
 // Valid indicates whether the value is a known member of the JourneyNodeLockedReason enum.
@@ -271,9 +271,9 @@ func (e JourneyNodeLockedReason) Valid() bool {
 	switch e {
 	case Grade:
 		return true
-	case PreviousQuest:
-		return true
 	case Prerequisites:
+		return true
+	case PreviousQuest:
 		return true
 	default:
 		return false
@@ -1701,6 +1701,10 @@ type Journey struct {
 
 // JourneyNode defines model for JourneyNode.
 type JourneyNode struct {
+	// Grade School year of the node's quest, present when the quest is on the quest track or serves a single school year.
+	// Absent for skills played through a generator only. The client groups nodes by it.
+	Grade *int `json:"grade,omitempty"`
+
 	// Label Child-friendly title of the chapter
 	Label string `json:"label"`
 

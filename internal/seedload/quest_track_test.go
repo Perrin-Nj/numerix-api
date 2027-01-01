@@ -124,3 +124,33 @@ func TestQuestTrackEnabledWithoutDataAndSoftFloor(t *testing.T) {
 }
 
 func withBand(q content.Quest, lo, hi int) content.Quest { q.Band = []int{lo, hi}; return q }
+
+// Grades 5 and 6 are optional; once a world has one it follows the same rules as grades 1 to 4.
+func TestQuestTrackGrades5And6(t *testing.T) {
+	f := trackFiles()
+	f.QuestTrackWorlds = []string{"w"}
+	bands := [][2]int{{3, 4}, {3, 5}, {4, 5}, {5, 5}}
+	var qs []*content.Question
+	for ord := 1; ord <= 4; ord++ {
+		b := bands[ord-1]
+		id := fmt.Sprintf("w.g5q%d", ord)
+		f.Quests = append(f.Quests, content.Quest{ID: id, World: "w", Ord: ord, Grade: 5, Band: []int{b[0], b[1]}})
+		for i := 0; i < 5; i++ {
+			q := &content.Question{ID: fmt.Sprintf("%s.%03d", id, i+1), Quest: id, Grade: 5, Difficulty: b[0] + i%(b[1]-b[0]+1), Status: content.StatusPublished}
+			f.Approved[q.ID] = true
+			qs = append(qs, q)
+		}
+	}
+	f.QuestionFiles[0].Questions = append(f.QuestionFiles[0].Questions, qs...)
+	if is := f.validateQuestTrack(); len(is) != 0 {
+		t.Fatalf("valid grade 5 raised %v", is)
+	}
+	f.Quests = f.Quests[:len(f.Quests)-1] // grade 5 with three quests: refused
+	if is := codes(f.validateQuestTrack()); is["quest_track_ord"].Warning || is["quest_track_ord"].Code == "" {
+		t.Fatalf("a grade 5 with three quests must fail: %v", is)
+	}
+	f.Quests = append(f.Quests, content.Quest{ID: "w.g7q1", World: "w", Ord: 1, Grade: 7, Band: []int{1, 2}})
+	if is := codes(f.validateQuestTrack()); is["quest_track_ord"].Warning {
+		t.Fatalf("grade 7 must fail: %v", is)
+	}
+}
