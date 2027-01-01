@@ -58,6 +58,15 @@ func (s *Server) pickSceneOnly(ctx context.Context, tx *sql.Tx, sessionID, child
 	if err != nil || len(all) == 0 {
 		return "", "", false, false, err
 	}
+	// Fail closed above grade 4: scene content tops out at the highest year the world has, so a g5/g6 child is
+	// ranked as a child of that year (never widened to a lower tier). Grades 1 to 4 are untouched.
+	if grade > 4 {
+		top := 4
+		for _, r := range all {
+			top = max(top, r.Grade)
+		}
+		grade = min(grade, top)
+	}
 	lo := 0
 	cfg := s.plConfig(ctx)
 	if cfg.GradeWindow && s.game().graph.WindowFor(world, grade) {
