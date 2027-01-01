@@ -5167,7 +5167,7 @@
       "difficulty": 3,
       "style": "context",
       "story": {
-        "fr": "Une tisserande fait des rangées de 15 perles. Elle a 135 perles.",
+        "fr": "Un tisserand fait des rangées de 15 perles. Elle a 135 perles.",
         "en": "A weaver makes rows of 15 beads. She has 135 beads."
       },
       "prompt": {
@@ -6153,6 +6153,930 @@
         "outcomes",
         "dice",
         "pairs"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.kente.007",
+      "quest": "histoires.kente",
+      "skill": "MES-A05a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Un tisserand du Ghana coupe une bande de kenté de 4 m et 6 dm.",
+        "en": "A weaver in Ghana cuts a strip of kente cloth 4 m and 6 dm long."
+      },
+      "prompt": {
+        "fr": "Quelle est sa longueur en cm ?",
+        "en": "What is its length in cm?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 460,
+        "calc": "4*100+6*10"
+      },
+      "common_errors": [
+        {
+          "value": 46,
+          "misconception": "mis_unit_confusion",
+          "feedback": {
+            "fr": "Change les m et les dm en cm avant d’additionner.",
+            "en": "Change the m and the dm into cm before adding."
+          }
+        },
+        {
+          "value": 406,
+          "misconception": "mis_place_value",
+          "feedback": {
+            "fr": "6 dm valent 60 cm, pas 6 cm.",
+            "en": "6 dm is 60 cm, not 6 cm."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "1 m = 100 cm et 1 dm = 10 cm.",
+        "en": "1 m = 100 cm and 1 dm = 10 cm."
+      },
+      "explain": {
+        "fr": "4 m = 400 cm et 6 dm = 60 cm, donc 400 + 60 = 460 cm.",
+        "en": "4 m = 400 cm and 6 dm = 60 cm, so 400 + 60 = 460 cm."
+      },
+      "tags": [
+        "kente",
+        "Ghana",
+        "length"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.kente.008",
+      "quest": "histoires.kente",
+      "skill": "MES-A05a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 3,
+      "style": "context",
+      "story": {
+        "fr": "Un ruban de 7 dm est coupé en petits morceaux de 5 cm.",
+        "en": "A 7 dm ribbon is cut into small pieces of 5 cm."
+      },
+      "prompt": {
+        "fr": "Combien de morceaux obtient-on ?",
+        "en": "How many pieces do we get?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 14,
+        "calc": "7*10/5"
+      },
+      "common_errors": [
+        {
+          "value": 35,
+          "misconception": "mis_unit_confusion",
+          "feedback": {
+            "fr": "Change d’abord 7 dm en cm, puis divise.",
+            "en": "First change 7 dm into cm, then divide."
+          }
+        },
+        {
+          "value": 70,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est la longueur en cm. Partage-la en morceaux de 5 cm.",
+            "en": "That is the length in cm. Share it into pieces of 5 cm."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Mets tout en cm, puis partage.",
+        "en": "Put everything in cm, then share."
+      },
+      "explain": {
+        "fr": "7 dm = 70 cm, et 70 ÷ 5 = 14 morceaux.",
+        "en": "7 dm = 70 cm, and 70 ÷ 5 = 14 pieces."
+      },
+      "tags": [
+        "ribbon",
+        "length",
+        "sharing"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.sacs.007",
+      "quest": "histoires.sacs",
+      "skill": "ARI-OPE-A07a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un camion du Niger transporte 1248 kg de mil dans 8 sacs égaux.",
+        "en": "A truck in Niger carries 1248 kg of millet in 8 equal bags."
+      },
+      "prompt": {
+        "fr": "Combien de kg y a-t-il dans un sac ?",
+        "en": "How many kg are in one bag?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 156,
+        "calc": "1248/8"
+      },
+      "common_errors": [
+        {
+          "value": 146,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Vérifie ta division chiffre par chiffre.",
+            "en": "Check your division one digit at a time."
+          }
+        },
+        {
+          "value": 9984,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "On partage : on divise.",
+            "en": "We are sharing: we divide."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Partage 800, puis 448.",
+        "en": "Share 800, then 448."
+      },
+      "explain": {
+        "fr": "1248 ÷ 8 = 100 + 56 = 156, car 800 ÷ 8 = 100 et 448 ÷ 8 = 56.",
+        "en": "1248 ÷ 8 = 100 + 56 = 156, because 800 ÷ 8 = 100 and 448 ÷ 8 = 56."
+      },
+      "tags": [
+        "Niger",
+        "millet",
+        "sharing"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.sacs.008",
+      "quest": "histoires.sacs",
+      "skill": "ARI-OPE-A07a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un marché reçoit 9 camions de 245 sacs de riz. Les marchands en vendent 1000.",
+        "en": "A market receives 9 trucks of 245 bags of rice. The merchants sell 1000."
+      },
+      "prompt": {
+        "fr": "Combien de sacs restent au marché ?",
+        "en": "How many bags are left at the market?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 1205,
+        "calc": "9*245-1000"
+      },
+      "common_errors": [
+        {
+          "value": 2205,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est le nombre de sacs reçus. Retire ceux qui sont vendus.",
+            "en": "That is the number of bags received. Take away the ones sold."
+          }
+        },
+        {
+          "value": 3205,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "On vend : on retire.",
+            "en": "They are sold: we take away."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord tous les sacs reçus.",
+        "en": "First find all the bags received."
+      },
+      "explain": {
+        "fr": "9 × 245 = 2205 sacs, puis 2205 - 1000 = 1205 sacs.",
+        "en": "9 × 245 = 2205 bags, then 2205 - 1000 = 1205 bags."
+      },
+      "tags": [
+        "rice",
+        "market",
+        "two-step"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.calebasses.007",
+      "quest": "histoires.calebasses",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Une calebasse est partagée en 10 parts égales.",
+        "en": "A gourd is cut into 10 equal parts."
+      },
+      "prompt": {
+        "fr": "Quelle fraction est plus grande que la moitié et plus petite qu’un tout ?",
+        "en": "Which fraction is bigger than half and smaller than one whole?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "3/10",
+            "en": "3/10"
+          },
+          "misconception": "mis_fraction_denominator"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "7/10",
+            "en": "7/10"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "10/10",
+            "en": "10/10"
+          },
+          "misconception": "mis_fraction_denominator"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "12/10",
+            "en": "12/10"
+          },
+          "misconception": "mis_fraction_denominator"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      },
+      "hint": {
+        "fr": "La moitié de 10 parts, c’est 5 parts.",
+        "en": "Half of 10 parts is 5 parts."
+      },
+      "explain": {
+        "fr": "La moitié est 5/10 et un tout est 10/10. La fraction 7/10 est entre les deux.",
+        "en": "Half is 5/10 and one whole is 10/10. The fraction 7/10 is between the two."
+      },
+      "tags": [
+        "fractions",
+        "gourd",
+        "compare"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.calebasses.008",
+      "quest": "histoires.calebasses",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Une récolte de bananes est partagée en 12 parts égales. Un groupe en reçoit 5.",
+        "en": "A banana harvest is split into 12 equal parts. One group gets 5."
+      },
+      "prompt": {
+        "fr": "Quelle phrase est vraie pour ce groupe ?",
+        "en": "Which sentence is true for this group?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il a plus que la moitié",
+            "en": "It has more than half"
+          },
+          "misconception": "mis_fraction_denominator"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il a moins que la moitié",
+            "en": "It has less than half"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il a tout",
+            "en": "It has the whole"
+          },
+          "misconception": "mis_fraction_denominator"
+        },
+        {
+          "id": "d",
+          "text": {
+            "fr": "Il a exactement la moitié",
+            "en": "It has exactly half"
+          },
+          "misconception": "mis_fraction_denominator"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      },
+      "hint": {
+        "fr": "La moitié de 12 parts, c’est 6 parts.",
+        "en": "Half of 12 parts is 6 parts."
+      },
+      "explain": {
+        "fr": "La moitié de 12 est 6. Comme 5 est plus petit que 6, le groupe a moins que la moitié.",
+        "en": "Half of 12 is 6. Since 5 is less than 6, the group has less than half."
+      },
+      "tags": [
+        "fractions",
+        "banana",
+        "half"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.balances.007",
+      "quest": "histoires.balances",
+      "skill": "ARI-OPE-C03a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Un marchand a 25 L de jus. Il remplit 3 bouteilles de 4,75 L et 2 bouteilles de 3,5 L.",
+        "en": "A merchant has 25 L of juice. He fills 3 bottles of 4.75 L and 2 bottles of 3.5 L."
+      },
+      "prompt": {
+        "fr": "Combien de litres de jus lui reste-t-il ?",
+        "en": "How many litres of juice does he have left?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 3.75,
+        "calc": "25-3*4.75-2*3.5"
+      },
+      "common_errors": [
+        {
+          "value": 21.25,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est le jus versé. Retire-le des 25 L.",
+            "en": "That is the juice poured. Take it away from 25 L."
+          }
+        },
+        {
+          "value": 10.75,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Tu as oublié les 2 bouteilles de 3,5 L.",
+            "en": "You forgot the 2 bottles of 3.5 L."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Calcule le jus versé dans toutes les bouteilles.",
+        "en": "Find the juice poured into all the bottles."
+      },
+      "explain": {
+        "fr": "3 × 4,75 = 14,25 et 2 × 3,5 = 7. Versé : 21,25 L. Reste : 25 - 21,25 = 3,75 L.",
+        "en": "3 × 4.75 = 14.25 and 2 × 3.5 = 7. Poured: 21.25 L. Left: 25 - 21.25 = 3.75 L."
+      },
+      "tags": [
+        "decimals",
+        "juice",
+        "two-step"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.balances.008",
+      "quest": "histoires.balances",
+      "skill": "ARI-OPE-C03a",
+      "type": "numeric",
+      "grade": 5,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Trois tas de mil pèsent 2,75 kg, 3,5 kg et 4,25 kg. On en retire 1,6 kg.",
+        "en": "Three piles of millet weigh 2.75 kg, 3.5 kg and 4.25 kg. 1.6 kg is taken away."
+      },
+      "prompt": {
+        "fr": "Quelle masse de mil reste-t-il, en kg ?",
+        "en": "How much millet is left, in kg?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 8.9,
+        "calc": "2.75+3.5+4.25-1.6"
+      },
+      "common_errors": [
+        {
+          "value": 10.5,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est la masse avant de retirer. Retire 1,6 kg.",
+            "en": "That is the mass before taking any away. Take away 1.6 kg."
+          }
+        },
+        {
+          "value": 9.9,
+          "misconception": "mis_forgot_borrow",
+          "feedback": {
+            "fr": "Regarde l’emprunt dans la soustraction.",
+            "en": "Look at the borrow in the subtraction."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Additionne les trois tas, puis retire.",
+        "en": "Add the three piles, then take away."
+      },
+      "explain": {
+        "fr": "2,75 + 3,5 + 4,25 = 10,5 kg, puis 10,5 - 1,6 = 8,9 kg.",
+        "en": "2.75 + 3.5 + 4.25 = 10.5 kg, then 10.5 - 1.6 = 8.9 kg."
+      },
+      "tags": [
+        "decimals",
+        "millet",
+        "mass"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.champs.007",
+      "quest": "histoires.champs",
+      "skill": "MES-B01b",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un champ du Mali mesure 40 m sur 25 m. Un étang carré de 5 m de côté occupe un coin.",
+        "en": "A field in Mali is 40 m by 25 m. A square pond with 5 m sides takes up a corner."
+      },
+      "prompt": {
+        "fr": "Quelle aire reste cultivable, en m² ?",
+        "en": "What area can still be farmed, in m²?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 975,
+        "calc": "40*25-5*5"
+      },
+      "common_errors": [
+        {
+          "value": 1000,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est l’aire du champ entier. Retire l’étang.",
+            "en": "That is the whole field. Take away the pond."
+          }
+        },
+        {
+          "value": 1025,
+          "misconception": "mis_add_instead_of_subtract",
+          "feedback": {
+            "fr": "L’étang ne se cultive pas : on le retire.",
+            "en": "The pond cannot be farmed: we take it away."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Aire du champ, puis retire l’aire de l’étang.",
+        "en": "Area of the field, then take away the pond’s area."
+      },
+      "explain": {
+        "fr": "Champ : 40 × 25 = 1000 m². Étang : 5 × 5 = 25 m². 1000 - 25 = 975 m².",
+        "en": "Field: 40 × 25 = 1000 m². Pond: 5 × 5 = 25 m². 1000 - 25 = 975 m²."
+      },
+      "tags": [
+        "area",
+        "pond",
+        "field"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.champs.008",
+      "quest": "histoires.champs",
+      "skill": "MES-B01b",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un terrain rectangulaire a une aire de 360 m² et une longueur de 24 m. On veut le clôturer.",
+        "en": "A rectangular plot has an area of 360 m² and a length of 24 m. We want to fence it."
+      },
+      "prompt": {
+        "fr": "Quelle longueur de clôture faut-il, en m ?",
+        "en": "How much fence is needed, in m?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 78,
+        "calc": "2*(360/24+24)"
+      },
+      "common_errors": [
+        {
+          "value": 15,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est la largeur. Il faut le tour complet.",
+            "en": "That is the width. We need the whole distance around."
+          }
+        },
+        {
+          "value": 39,
+          "misconception": "mis_perimeter_missing_side",
+          "feedback": {
+            "fr": "Compte les quatre côtés du terrain.",
+            "en": "Count all four sides of the plot."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord la largeur, puis le tour.",
+        "en": "First find the width, then the distance around."
+      },
+      "explain": {
+        "fr": "Largeur : 360 ÷ 24 = 15 m. Tour : 24 + 15 + 24 + 15 = 78 m.",
+        "en": "Width: 360 ÷ 24 = 15 m. Distance around: 24 + 15 + 24 + 15 = 78 m."
+      },
+      "tags": [
+        "area",
+        "fence",
+        "perimeter"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.paniers.007",
+      "quest": "histoires.paniers",
+      "skill": "ARI-OPE-A08",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un atelier fabrique le même nombre de pagnes chaque jour pendant 13 jours. Il en fabrique 234.",
+        "en": "A workshop makes the same number of cloths each day for 13 days. It makes 234."
+      },
+      "prompt": {
+        "fr": "Combien de pagnes par jour ? ? × 13 = 234",
+        "en": "How many cloths per day? ? × 13 = 234"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 18,
+        "calc": "234/13"
+      },
+      "common_errors": [
+        {
+          "value": 221,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Un facteur manquant d’un produit se trouve en divisant.",
+            "en": "A missing factor of a product is found by dividing."
+          }
+        },
+        {
+          "value": 247,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Vérifie : ton nombre × 13.",
+            "en": "Check: your number × 13."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Partage 234 en 13 jours égaux.",
+        "en": "Share 234 into 13 equal days."
+      },
+      "explain": {
+        "fr": "234 ÷ 13 = 18, car 13 × 18 = 234.",
+        "en": "234 ÷ 13 = 18, because 13 × 18 = 234."
+      },
+      "tags": [
+        "missing-term",
+        "cloth",
+        "days"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.paniers.008",
+      "quest": "histoires.paniers",
+      "skill": "ARI-OPE-A08",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "On partage des mangues en 15 paniers égaux. Chaque panier en contient 24.",
+        "en": "Mangoes are shared into 15 equal baskets. Each basket holds 24."
+      },
+      "prompt": {
+        "fr": "Combien de mangues au départ ? ? ÷ 15 = 24",
+        "en": "How many mangoes at the start? ? ÷ 15 = 24"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 360,
+        "calc": "24*15"
+      },
+      "common_errors": [
+        {
+          "value": 39,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Pour retrouver le départ d’un partage, on multiplie.",
+            "en": "To find the start of a sharing, multiply."
+          }
+        },
+        {
+          "value": 9,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Pour retrouver le départ d’un partage, on multiplie.",
+            "en": "To find the start of a sharing, multiply."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "15 paniers de 24 : combien en tout ?",
+        "en": "15 baskets of 24: how many in all?"
+      },
+      "explain": {
+        "fr": "? = 24 × 15 = 360 mangues.",
+        "en": "? = 24 × 15 = 360 mangoes."
+      },
+      "tags": [
+        "missing-term",
+        "mango",
+        "baskets"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.groupes.007",
+      "quest": "histoires.groupes",
+      "skill": "ARI-SEN-B03",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Un village compte 90 habitants. Les 2/3 ont écouté un conte. Parmi eux, 1/5 sont des enfants.",
+        "en": "A village has 90 people. 2/3 of them listened to a tale. Of those, 1/5 are children."
+      },
+      "prompt": {
+        "fr": "Combien d’enfants ont écouté le conte ?",
+        "en": "How many children listened to the tale?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 12,
+        "calc": "90/3*2/5"
+      },
+      "common_errors": [
+        {
+          "value": 60,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "C’est le groupe qui a écouté. Prends-en encore 1/5.",
+            "en": "That is the group that listened. Take 1/5 of it."
+          }
+        },
+        {
+          "value": 18,
+          "misconception": "mis_fraction_denominator",
+          "feedback": {
+            "fr": "Le cinquième se prend dans le groupe qui a écouté, pas dans le village.",
+            "en": "The fifth is taken from the group that listened, not the village."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Trouve d’abord combien ont écouté le conte.",
+        "en": "First find how many listened to the tale."
+      },
+      "explain": {
+        "fr": "2/3 de 90 = 60 personnes. 1/5 de 60 = 12 enfants.",
+        "en": "2/3 of 90 = 60 people. 1/5 of 60 = 12 children."
+      },
+      "tags": [
+        "fractions",
+        "village",
+        "tale"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.groupes.008",
+      "quest": "histoires.groupes",
+      "skill": "ARI-SEN-B03",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 4,
+      "style": "context",
+      "story": {
+        "fr": "Un enfant lit les 3/4 d’un livre de 120 pages.",
+        "en": "A child reads 3/4 of a 120-page book."
+      },
+      "prompt": {
+        "fr": "Combien de pages a-t-il lues ?",
+        "en": "How many pages has he read?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 90,
+        "calc": "120/4*3"
+      },
+      "common_errors": [
+        {
+          "value": 30,
+          "misconception": "mis_fraction_denominator",
+          "feedback": {
+            "fr": "3/4 veut dire 3 parts sur 4, pas 1 part.",
+            "en": "3/4 means 3 parts out of 4, not 1 part."
+          }
+        },
+        {
+          "value": 117,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Une fraction d’un groupe ne se trouve pas en soustrayant.",
+            "en": "A fraction of a group is not found by subtracting."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "Partage 120 en 4 parts, puis prends-en 3.",
+        "en": "Split 120 into 4 parts, then take 3."
+      },
+      "explain": {
+        "fr": "120 ÷ 4 = 30, et 3 parts valent 3 × 30 = 90 pages.",
+        "en": "120 ÷ 4 = 30, and 3 parts make 3 × 30 = 90 pages."
+      },
+      "tags": [
+        "fractions",
+        "book",
+        "pages"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.combinaisons.007",
+      "quest": "histoires.combinaisons",
+      "skill": "PRO-08a",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Un club doit choisir un chef et un adjoint parmi 6 enfants. Ce sont deux enfants différents.",
+        "en": "A club must choose a leader and an assistant from 6 children. They are two different children."
+      },
+      "prompt": {
+        "fr": "Combien de choix différents y a-t-il ?",
+        "en": "How many different choices are there?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 30,
+        "calc": "6*5"
+      },
+      "common_errors": [
+        {
+          "value": 36,
+          "misconception": "mis_wrong_operation",
+          "feedback": {
+            "fr": "Le même enfant ne peut pas avoir les deux rôles.",
+            "en": "The same child cannot have both roles."
+          }
+        },
+        {
+          "value": 15,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Chef et adjoint sont différents : l’ordre compte.",
+            "en": "Leader and assistant are different: the order matters."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "6 choix pour le chef, puis combien pour l’adjoint ?",
+        "en": "6 choices for the leader, then how many for the assistant?"
+      },
+      "explain": {
+        "fr": "6 × 5 = 30 choix.",
+        "en": "6 × 5 = 30 choices."
+      },
+      "tags": [
+        "outcomes",
+        "club",
+        "choices"
+      ],
+      "status": "published",
+      "author": "numerix-56w",
+      "version": 1
+    },
+    {
+      "id": "histoires.combinaisons.008",
+      "quest": "histoires.combinaisons",
+      "skill": "PRO-08a",
+      "type": "numeric",
+      "grade": 6,
+      "difficulty": 5,
+      "style": "context",
+      "story": {
+        "fr": "Un code secret a 3 chiffres. Chaque chiffre est 1, 2, 3 ou 4, et un chiffre peut se répéter.",
+        "en": "A secret code has 3 digits. Each digit is 1, 2, 3 or 4, and a digit can repeat."
+      },
+      "prompt": {
+        "fr": "Combien de codes différents existe-t-il ?",
+        "en": "How many different codes are there?"
+      },
+      "answer": {
+        "kind": "numeric",
+        "value": 64,
+        "calc": "4*4*4"
+      },
+      "common_errors": [
+        {
+          "value": 12,
+          "misconception": "mis_add_instead_of_multiply",
+          "feedback": {
+            "fr": "Chaque chiffre a 4 choix : multiplie les choix.",
+            "en": "Each digit has 4 choices: multiply the choices."
+          }
+        },
+        {
+          "value": 24,
+          "misconception": "mis_partial_result",
+          "feedback": {
+            "fr": "Un chiffre peut se répéter : il reste 4 choix à chaque fois.",
+            "en": "A digit can repeat: there are 4 choices every time."
+          }
+        }
+      ],
+      "hint": {
+        "fr": "4 choix pour le premier chiffre, puis pour le deuxième ?",
+        "en": "4 choices for the first digit, then for the second?"
+      },
+      "explain": {
+        "fr": "4 × 4 × 4 = 64 codes.",
+        "en": "4 × 4 × 4 = 64 possible codes."
+      },
+      "tags": [
+        "outcomes",
+        "code",
+        "digits"
       ],
       "status": "published",
       "author": "numerix-56w",

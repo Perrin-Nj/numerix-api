@@ -1249,7 +1249,7 @@
       "strand": "mesure",
       "skill": "MES-B01b",
       "difficulty_range": [
-        3,
+        2,
         4
       ],
       "style": "context",
@@ -1260,7 +1260,7 @@
       "strand": "arithmetique",
       "skill": "ARI-OPE-A08",
       "difficulty_range": [
-        3,
+        2,
         5
       ],
       "style": "context",
@@ -1271,7 +1271,7 @@
       "strand": "arithmetique",
       "skill": "ARI-SEN-B03",
       "difficulty_range": [
-        4,
+        3,
         5
       ],
       "style": "context",

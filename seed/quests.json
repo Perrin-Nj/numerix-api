@@ -2197,7 +2197,7 @@
     {
       "id": "histoires.kente",
       "world": "histoires",
-      "ord": 9,
+      "ord": 1,
       "skill": "MES-A05a",
       "name": {
         "fr": "Le kenté du Ghana",
@@ -2209,12 +2209,17 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        3
+      ]
     },
     {
       "id": "histoires.sacs",
       "world": "histoires",
-      "ord": 10,
+      "ord": 2,
       "skill": "ARI-OPE-A07a",
       "name": {
         "fr": "Les sacs de mil",
@@ -2226,12 +2231,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ],
+      "requires": "histoires.kente"
     },
     {
       "id": "histoires.calebasses",
       "world": "histoires",
-      "ord": 11,
+      "ord": 3,
       "skill": "ARI-SEN-B07",
       "name": {
         "fr": "Les calebasses partagées",
@@ -2243,12 +2254,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "histoires.sacs"
     },
     {
       "id": "histoires.balances",
       "world": "histoires",
-      "ord": 12,
+      "ord": 4,
       "skill": "ARI-OPE-C03a",
       "name": {
         "fr": "Les balances du marché",
@@ -2260,12 +2277,18 @@
       },
       "grade_min": 5,
       "grade_max": 5,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.calebasses"
     },
     {
       "id": "histoires.champs",
       "world": "histoires",
-      "ord": 13,
+      "ord": 1,
       "skill": "MES-B01b",
       "name": {
         "fr": "Les champs du village",
@@ -2277,12 +2300,17 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        4
+      ]
     },
     {
       "id": "histoires.paniers",
       "world": "histoires",
-      "ord": 14,
+      "ord": 2,
       "skill": "ARI-OPE-A08",
       "name": {
         "fr": "Les paniers de perles",
@@ -2294,12 +2322,18 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        2,
+        5
+      ],
+      "requires": "histoires.champs"
     },
     {
       "id": "histoires.groupes",
       "world": "histoires",
-      "ord": 15,
+      "ord": 3,
       "skill": "ARI-SEN-B03",
       "name": {
         "fr": "Les groupes de danseurs",
@@ -2311,12 +2345,18 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "histoires.paniers"
     },
     {
       "id": "histoires.combinaisons",
       "world": "histoires",
-      "ord": 16,
+      "ord": 4,
       "skill": "PRO-08a",
       "name": {
         "fr": "Les tenues de fête",
@@ -2328,7 +2368,13 @@
       },
       "grade_min": 6,
       "grade_max": 6,
-      "target_count": 6
+      "target_count": 8,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "histoires.groupes"
     }
   ]
 }
