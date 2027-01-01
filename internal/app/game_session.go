@@ -421,7 +421,11 @@ func (s *Server) NextBeat(ctx context.Context, req api.NextBeatRequestObject) (a
 	if err != nil {
 		return nil, err
 	}
-	if _, _, err := s.gameChild(ctx, r.ChildID, true); err != nil { // consent and subscription still hold
+	var started int // a chapter that already has a beat always finishes, even when the subscription ends meanwhile
+	if err := s.Store.R.QueryRowContext(ctx, `SELECT COUNT(*) FROM beats WHERE session_id = ?`, r.ID).Scan(&started); err != nil {
+		return nil, s.plInternalErr(ctx, "count beats", err)
+	}
+	if _, _, err := s.gameChildMid(ctx, r.ChildID, true, started > 0); err != nil { // consent and block still hold
 		return nil, err
 	}
 	lang := gameLang(req.Params.AcceptLanguage, c.Locale)

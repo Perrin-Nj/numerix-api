@@ -55,7 +55,20 @@ type Config struct {
 	MediaOptimize      bool          // MEDIA_OPTIMIZE: shrink the media files once at start-up (default on; skipped when ffmpeg is missing)
 	FFmpegBin          string        // FFMPEG_BIN: the ffmpeg program (default "ffmpeg")
 	MediaDir           string        // MEDIA_DIR: folder with the Discover media files (videos, photos, captions); default ./seed/feed-media
+	Stripe             Stripe        // STRIPE_*: hosted Checkout and webhook; inactive unless every value is set
 	MediaBaseURL       string        // MEDIA_BASE_URL: path prefix of Discover media URLs sent to clients (default /feed-media, rewritten by the web app to /v1/feed-media)
+}
+
+// Stripe holds the payment processor settings. Values come from the environment only and are never logged.
+type Stripe struct {
+	SecretKey, WebhookSecret  string // STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET
+	PriceMonthly, PriceYearly string // STRIPE_PRICE_MONTHLY, STRIPE_PRICE_YEARLY (price ids)
+	SuccessURL, CancelURL     string // STRIPE_SUCCESS_URL, STRIPE_CANCEL_URL (https pages of the web app)
+}
+
+// Enabled reports whether Stripe is fully configured; anything missing keeps billing on the dev path or off.
+func (s Stripe) Enabled() bool {
+	return s.SecretKey != "" && s.WebhookSecret != "" && s.PriceMonthly != "" && s.PriceYearly != "" && s.SuccessURL != "" && s.CancelURL != ""
 }
 
 // IsProduction tells whether strict production rules apply.
@@ -111,7 +124,10 @@ func Load(getenv func(string) string) (Config, error) {
 		MediaOptimize:      get("MEDIA_OPTIMIZE", "true") != "false",
 		FFmpegBin:          get("FFMPEG_BIN", "ffmpeg"),
 		MediaDir:           get("MEDIA_DIR", "./seed/feed-media"),
-		MediaBaseURL:       strings.TrimRight(get("MEDIA_BASE_URL", "/feed-media"), "/"),
+		Stripe: Stripe{SecretKey: get("STRIPE_SECRET_KEY", ""), WebhookSecret: get("STRIPE_WEBHOOK_SECRET", ""),
+			PriceMonthly: get("STRIPE_PRICE_MONTHLY", ""), PriceYearly: get("STRIPE_PRICE_YEARLY", ""),
+			SuccessURL: get("STRIPE_SUCCESS_URL", ""), CancelURL: get("STRIPE_CANCEL_URL", "")},
+		MediaBaseURL: strings.TrimRight(get("MEDIA_BASE_URL", "/feed-media"), "/"),
 	}
 	// Comma separated list -> slice, dropping blanks.
 	for _, o := range strings.Split(get("ALLOWED_ORIGINS", ""), ",") {
@@ -159,6 +175,12 @@ func Load(getenv func(string) string) (Config, error) {
 	}
 	if cfg.JWTSecret == "" && !cfg.IsProduction() {
 		cfg.JWTSecret = devJWTSecret // convenient locally, refused in production below
+	}
+	if st := cfg.Stripe; !st.Enabled() && (st.SecretKey != "" || st.WebhookSecret != "" || st.PriceMonthly != "" || st.PriceYearly != "" || st.SuccessURL != "" || st.CancelURL != "") {
+		errs = append(errs, errors.New("STRIPE_* is half set: set all of STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, STRIPE_PRICE_MONTHLY, STRIPE_PRICE_YEARLY, STRIPE_SUCCESS_URL, STRIPE_CANCEL_URL or none"))
+	}
+	if cfg.Stripe.Enabled() && cfg.IsProduction() && (!strings.HasPrefix(cfg.Stripe.SuccessURL, "https://") || !strings.HasPrefix(cfg.Stripe.CancelURL, "https://")) {
+		errs = append(errs, errors.New("STRIPE_SUCCESS_URL and STRIPE_CANCEL_URL must be https in production"))
 	}
 	if cfg.IsProduction() && len(cfg.JWTSecret) < 32 {
 		errs = append(errs, errors.New("JWT_SECRET is required in production and must be at least 32 characters"))

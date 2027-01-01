@@ -11,6 +11,7 @@ import (
 	"encoding/json"
 	"errors"
 	"net/http"
+	"slices"
 	"strconv"
 	"strings"
 	"time"
@@ -26,6 +27,12 @@ type bulkBody struct {
 	Action    string   `json:"action"`
 	Days      *int     `json:"days"`
 	Note      string   `json:"note"`
+	DryRun    bool     `json:"dry_run"` // run every step, then roll back: a preview with the real outcomes
+	BulkID    string   `json:"bulk_id"` // reverse_grandfather: the run to undo
+	// KeepReasons (end_free): free access grants whose reason is listed are kept.
+	KeepReasons []string `json:"keep_reasons"`
+	// ForceBlock (end_free): end the grant even when the parent then has no access at all.
+	ForceBlock bool `json:"force_block"`
 }
 
 type bulkResult struct {
@@ -33,6 +40,11 @@ type bulkResult struct {
 	Status      string  `json:"status"` // ok, skipped, failed
 	Reason      string  `json:"reason,omitempty"`
 	AccessUntil *string `json:"access_until"`
+	// grandfather preview and result (ids and emails masked)
+	Email       string `json:"email,omitempty"`
+	OldStatus   string `json:"old_status,omitempty"`
+	OldTrialEnd string `json:"old_trial_end,omitempty"`
+	NewTrialEnd string `json:"new_trial_end,omitempty"`
 }
 
 // errSkip marks a parent that is left as it is, with the reason shown to the admin.
@@ -41,6 +53,15 @@ type errSkip string
 func (e errSkip) Error() string { return string(e) }
 
 func (b *bulkBody) validate() error {
+	gf := b.Action == "grandfather_trial" || b.Action == "reverse_grandfather"
+	if gf && len(b.ParentIDs) == 0 { // whole scope; the server lists the parents
+		if b.Action == "reverse_grandfather" {
+			if _, err := uuid.Parse(b.BulkID); err != nil {
+				return bad("bulk_id must be the UUID of the run to reverse")
+			}
+		}
+		return nil
+	}
 	if len(b.ParentIDs) < 1 || len(b.ParentIDs) > maxBulkParents {
 		return bad("parent_ids must hold 1 to 200 ids")
 	}
@@ -58,12 +79,19 @@ func (b *bulkBody) validate() error {
 		if b.Days == nil || *b.Days < 1 || *b.Days > 3650 {
 			return bad("days must be 1 to 3650")
 		}
+	case "grandfather_trial", "reverse_grandfather":
+		if b.Action == "reverse_grandfather" {
+			if _, err := uuid.Parse(b.BulkID); err != nil {
+				return bad("bulk_id must be the UUID of the run to reverse")
+			}
+		}
+		fallthrough
 	case "free", "end_free":
 		if b.Days != nil {
 			return bad("days is only for extend")
 		}
 	default:
-		return bad("action must be extend, free or end_free")
+		return bad("action must be extend, free, end_free, grandfather_trial or reverse_grandfather")
 	}
 	return nil
 }
@@ -78,6 +106,10 @@ func (a *API) bulkSubscription(w http.ResponseWriter, r *http.Request) {
 	}
 	if err := in.validate(); err != nil {
 		a.fail(w, r, err)
+		return
+	}
+	if in.Action == "grandfather_trial" || in.Action == "reverse_grandfather" {
+		a.grandfather(w, r, in)
 		return
 	}
 	bulkID, who := uuid.NewString(), actor(r)
@@ -100,11 +132,17 @@ func (a *API) bulkSubscription(w http.ResponseWriter, r *http.Request) {
 			if blocked {
 				return errSkip("blocked")
 			}
-			return a.bulkOne(r.Context(), tx, in, who, bulkID, &res)
+			if e := a.bulkOne(r.Context(), tx, in, who, bulkID, &res); e != nil {
+				return e
+			}
+			if in.DryRun {
+				return errDryRun
+			}
+			return nil
 		})
 		var skip errSkip
 		switch {
-		case err == nil:
+		case err == nil || errors.Is(err, errDryRun):
 		case errors.As(err, &skip):
 			res.Status, res.Reason = "skipped", string(skip)
 		case errors.Is(err, httpapi.ErrNotFound):
@@ -116,7 +154,7 @@ func (a *API) bulkSubscription(w http.ResponseWriter, r *http.Request) {
 		counts[res.Status]++
 		results = append(results, res)
 	}
-	writeJSON(w, http.StatusOK, map[string]any{"bulk_id": bulkID, "action": in.Action, "counts": counts, "results": results})
+	writeJSON(w, http.StatusOK, map[string]any{"bulk_id": bulkID, "action": in.Action, "dry_run": in.DryRun, "counts": counts, "results": results})
 }
 
 // bulkOne applies the action to one parent inside tx and fills res.AccessUntil.
@@ -142,8 +180,19 @@ func (a *API) bulkOne(ctx context.Context, tx *sql.Tx, in bulkBody, who, bulkID 
 			return fa, describe(old) + " -> " + describe(fa)
 		})
 	default: // end_free
-		if _, ok := s.Extra["free_access"]; !ok {
+		fa, ok := s.Extra["free_access"].(map[string]any)
+		if !ok {
 			return errSkip("not_free")
+		}
+		if reason, _ := fa["reason"].(string); slices.Contains(in.KeepReasons, reason) {
+			return errSkip("kept_by_reason")
+		}
+		if !in.ForceBlock { // never leave a parent instantly blocked: without the grant, is there any access?
+			bare := s
+			bare.Extra = nil
+			if !effective(bare, a.now()).CanPlay {
+				return errSkip("would_block")
+			}
 		}
 		if err := a.applyFreeAccess(tx, who, bulkID, res.ParentID, func(old *freeAccess) (*freeAccess, string) {
 			return nil, describe(old) + " -> none"
