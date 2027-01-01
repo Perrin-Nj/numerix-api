@@ -288,6 +288,9 @@ func (s *Server) CheckoutSubscription(ctx context.Context, req api.CheckoutSubsc
 	if err != nil {
 		return nil, s.plInternalErr(ctx, "payment provider checkout", err)
 	}
+	if sess.Activated && s.Config.IsProduction() { // only the dev provider activates at once; never in production
+		return nil, s.plInternalErr(ctx, "instant activation refused in production", errors.New("activated checkout in production"))
+	}
 	if sess.Activated { // instant provider: activate now. A hosted page leaves the subscription alone until the webhook.
 		now := time.Now()
 		days := 30
