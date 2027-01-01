@@ -1199,6 +1199,94 @@
       ],
       "style": "any",
       "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "mesure",
+      "skill": "MES-E03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C03a",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B10",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 5,
+      "strand": "mesure",
+      "skill": "MES-G02",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-A08",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 6,
+      "strand": "mesure",
+      "skill": "MES-F03",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 6,
+      "strand": "statistique",
+      "skill": "STA-03b",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
+    },
+    {
+      "grade": 6,
+      "strand": "probabilite",
+      "skill": "PRO-08a",
+      "difficulty_range": [
+        1,
+        5
+      ],
+      "style": "any",
+      "source_ref": "curriculum.md s7"
     }
   ],
   "schema": 1
