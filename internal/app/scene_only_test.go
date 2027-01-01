@@ -80,6 +80,7 @@ func sceneFixture(t *testing.T, mutate func(*appconfig.Platform)) feedFixture {
 }
 
 func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}
@@ -102,6 +103,7 @@ func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
 }
 
 func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}
@@ -115,6 +117,7 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 		{"empty list", func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{} }},
 	} {
 		t.Run(c.name, func(t *testing.T) {
+			t.Parallel()
 			f := sceneFixture(t, c.mut)
 			for _, world := range []string{"espace", "echecs"} {
 				r := playScenes(t, f, 3, world, 100)
@@ -131,6 +134,7 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 
 // The approved medecine pool per grade (the 18 shipped 3D scenes): 8, 9, none at grade 3 and 1.
 func TestApprovedMedecinePoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'medecine' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -153,6 +157,7 @@ func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 
 // The approved chess pool per grade (the 44 reviewed 3D scenes): 14, 11, 12 and 7.
 func TestApprovedEchecsPoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'echecs' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -174,6 +179,7 @@ func TestApprovedEchecsPoolPerGrade(t *testing.T) {
 }
 
 func TestApprovedPoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'espace' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -199,6 +205,7 @@ func TestApprovedPoolPerGrade(t *testing.T) {
 // Fail closed: a grade 5 or 6 child of a scene-only world is served approved scene questions of the world's highest
 // year (4 today), never a crash, never a plain question, never a year above the bank.
 func TestSceneOnlyAboveGrade4ServesTopYear(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}

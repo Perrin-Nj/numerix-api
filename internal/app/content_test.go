@@ -176,6 +176,7 @@ func TestBankOnlySkillReServesOldestWhenExhausted(t *testing.T) {
 }
 
 func TestEveryTypeIsGradedWithTheThreeOutcomes(t *testing.T) {
+	t.Parallel()
 	cases := []struct {
 		name, quest, world, skill string
 		correct, typical, random  func(q content.Question) any
@@ -619,6 +620,7 @@ func TestQuestWithTooFewQuestionsForTheGradeIsLockedNotOffered(t *testing.T) {
 
 // Every seeded world carries its hero picture in the API (seed/worlds.json hero_asset), with the media variants.
 func TestSeededWorldsAllReturnAHero(t *testing.T) {
+	t.Parallel()
 	f := newFeedFixture(t, true)
 	files, err := seedload.Read(testSeedDir, seedload.ReadOptions{Only: []string{seedload.ExamplesFile}}) // with the real assets
 	if err != nil {

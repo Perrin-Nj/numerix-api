@@ -10,6 +10,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"strings"
+	"sync"
 	"testing"
 	"time"
 
@@ -139,57 +140,66 @@ func answerJSON(v any) string {
 
 var focus = []string{"echecs", "medecine", "espace"}
 
+// One subtest per grade, each on its own fixture, so the grades run in parallel (the fixtures share nothing).
 func TestPlannerNeverDeadEndsAcrossWorldsAndGrades(t *testing.T) {
 	if testing.Short() {
 		t.Skip("simulation")
 	}
+	t.Parallel()
+	for grade := 1; grade <= 4; grade++ {
+		t.Run(fmt.Sprintf("grade%d", grade), func(t *testing.T) {
+			t.Parallel()
+			plannerNeverDeadEnds(t, grade)
+		})
+	}
+}
+
+func plannerNeverDeadEnds(t *testing.T, grade int) {
 	fastClock(t)
 	f := newFeedFixture(t, true)
 	f.setPlatform(t, func(p *appconfig.Platform) { p.GradeWindow = true })
 	seedFull(t, f)
 	total := &simStats{years: map[int]int{}}
-	for grade := 1; grade <= 4; grade++ {
-		for _, world := range focus {
-			if f.gapCell(t, world, grade) { // a content gap: the world is closed at this grade, cleanly
-				k := f.newKid(t, grade)
-				code, out, _ := f.gcall(t, "POST", "/v1/children/"+k.id+"/sessions", k.tok, fmt.Sprintf(`{"world":%q,"kind":"chapter"}`, world), nil)
-				if code != 422 {
-					t.Errorf("gap cell g%d %s: start session %d %v, want a clean 422", grade, world, code, out)
-				}
-				t.Logf("data gap: %s has no playable content at grade %d", world, grade)
-				continue
+	for _, world := range focus {
+		if f.gapCell(t, world, grade) { // a content gap: the world is closed at this grade, cleanly
+			k := f.newKid(t, grade)
+			code, out, _ := f.gcall(t, "POST", "/v1/children/"+k.id+"/sessions", k.tok, fmt.Sprintf(`{"world":%q,"kind":"chapter"}`, world), nil)
+			if code != 422 {
+				t.Errorf("gap cell g%d %s: start session %d %v, want a clean 422", grade, world, code, out)
 			}
-			for _, mode := range []string{"perfect", "mixed", "random"} {
-				for _, cross := range []bool{false, true} {
-					k := f.newKid(t, grade)
-					label := fmt.Sprintf("%s/cross=%v", mode, cross)
-					st := &simStats{years: map[int]int{}}
-					if cross { // master skills in the other worlds first, like a child who has played elsewhere
-						for _, other := range focus {
-							if other != world && !f.gapCell(t, other, grade) {
-								for c := 0; c < 3; c++ {
-									f.chapter(t, k, other, "perfect", "warmup", st)
-								}
+			t.Logf("data gap: %s has no playable content at grade %d", world, grade)
+			continue
+		}
+		for _, mode := range []string{"perfect", "mixed", "random"} {
+			for _, cross := range []bool{false, true} {
+				k := f.newKid(t, grade)
+				label := fmt.Sprintf("%s/cross=%v", mode, cross)
+				st := &simStats{years: map[int]int{}}
+				if cross { // master skills in the other worlds first, like a child who has played elsewhere
+					for _, other := range focus {
+						if other != world && !f.gapCell(t, other, grade) {
+							for c := 0; c < 3; c++ {
+								f.chapter(t, k, other, "perfect", "warmup", st)
 							}
 						}
 					}
-					st.beats, st.drills, st.above = 0, 0, 0
-					for c := 0; c < 8; c++ { // 40 beats in the world under test
-						f.chapter(t, k, world, mode, label, st)
-					}
-					total.problems = append(total.problems, st.problems...)
-					total.noQuestion += st.noQuestion
-					total.startFail += st.startFail
-					total.above += st.above
-					if k.grade == 4 && st.drills > 0 {
-						t.Errorf("%s grade 4 %s: %d drills", label, world, st.drills)
-					}
-					if k.grade == 3 && st.beats > 0 && st.drills*100 > st.beats*15 {
-						t.Errorf("%s grade 3 %s: %d of %d beats are drills (more than the review share)", label, world, st.drills, st.beats)
-					}
-					if st.beats < 40 {
-						t.Errorf("%s grade %d %s: only %d of 40 beats played", label, k.grade, world, st.beats)
-					}
+				}
+				st.beats, st.drills, st.above = 0, 0, 0
+				for c := 0; c < 8; c++ { // 40 beats in the world under test
+					f.chapter(t, k, world, mode, label, st)
+				}
+				total.problems = append(total.problems, st.problems...)
+				total.noQuestion += st.noQuestion
+				total.startFail += st.startFail
+				total.above += st.above
+				if grade == 4 && st.drills > 0 {
+					t.Errorf("%s grade 4 %s: %d drills", label, world, st.drills)
+				}
+				if grade == 3 && st.beats > 0 && st.drills*100 > st.beats*15 {
+					t.Errorf("%s grade 3 %s: %d of %d beats are drills (more than the review share)", label, world, st.drills, st.beats)
+				}
+				if st.beats < 40 {
+					t.Errorf("%s grade %d %s: only %d of 40 beats played", label, grade, world, st.beats)
 				}
 			}
 		}
@@ -201,6 +211,7 @@ func TestPlannerNeverDeadEndsAcrossWorldsAndGrades(t *testing.T) {
 
 // The journey and the planner agree: every node a child may start (not locked) starts a chapter that serves a beat.
 func TestJourneyAgreesWithThePlanner(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}
@@ -264,8 +275,9 @@ func TestJourneyAgreesWithThePlanner(t *testing.T) {
 func fastClock(t *testing.T) {
 	t.Helper()
 	now := time.Now()
-	testLimiter = httpapi.NewLimiterWithClock(func() time.Time { now = now.Add(time.Second); return now })
-	t.Cleanup(func() { testLimiter = nil })
+	var mu sync.Mutex
+	testLimiters.Store(t.Name(), httpapi.NewLimiterWithClock(func() time.Time { mu.Lock(); defer mu.Unlock(); now = now.Add(time.Second); return now }))
+	t.Cleanup(func() { testLimiters.Delete(t.Name()) })
 }
 
 // gapCell reports whether the world has no published question at or below the grade: a content gap that makes the

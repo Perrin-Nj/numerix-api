@@ -271,6 +271,7 @@ func (f feedFixture) qaSetProfile(t *testing.T, states map[string]*engine.SkillS
 // never 422 "locked", whatever the child's progress. Table-driven: one row per (world, progress state).
 // Go for Spring people: a slice of structs ranged over with t.Run is a JUnit @ParameterizedTest with @MethodSource.
 func TestQAOfferedSkillsAlwaysStart(t *testing.T) {
+	t.Parallel()
 	// each state prepares the child's profile; lockedSkill is a prerequisite-locked skill of the world (may be "")
 	states := []struct {
 		name  string
