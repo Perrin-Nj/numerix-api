@@ -670,6 +670,12 @@ paths:
             application/problem+json:
               schema:
                 $ref: '#/components/schemas/Problem'
+        '422':
+          description: 'validation_failed. Field `skill_id` message `locked: prerequisites` or `locked: grade`. Field `quest_id` message `locked: previous_quest` (the quest before it is not finished) or `unknown or not available yet`.'
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
         '429':
           $ref: '#/components/responses/RateLimited'
         '500':
@@ -2967,8 +2973,7 @@ components:
           example: a_3f9c0b7e21d4a85c6e10
         alt:
           type: string
-          description: Describes what is visible
-          in the request language. Never hints at an answer.: null
+          description: Describes what is visible, in the request language. Never hints at an answer.
         width:
           type: integer
           description: Width of the largest variant
@@ -2977,8 +2982,7 @@ components:
         color:
           type: string
           pattern: ^#[0-9a-fA-F]{6}$
-          description: Dominant colour
-          use it as the background while loading: null
+          description: Dominant colour, use it as the background while loading
         lqip:
           type: string
           description: 'Tiny blurred preview as a data: URI (webp)'
@@ -3416,8 +3420,7 @@ components:
           maxLength: 60
         aaguid:
           type: string
-          description: Authenticator model id (hex
-          32 chars): null
+          description: Authenticator model id (hex, 32 chars)
         transports:
           type: array
           items:
@@ -3992,7 +3995,9 @@ components:
           description: |
             Present only when `state` is `locked`. `prerequisites`: earlier chapters first. `grade`: the quest has fewer
             published questions than the playable threshold (8) for the child's school year, so it is shown but cannot
-            be started yet (starting it answers 422 on `skill_id`). The client shows a soft locked node, never an error.
+            be started yet (starting it answers 422 on `skill_id`). `previous_quest`: the quest before it in the track is
+            not finished yet (worlds listed in `quest_track.worlds` only; starting it answers 422 on `quest_id`).
+            The client shows a soft locked node, never an error.
         position:
           type: object
           required:
@@ -4038,17 +4043,18 @@ components:
           example: La fournée de biscuits
         goal:
           type: string
-          description: What the child practises
-          in the request language: null
+          description: What the child practises, in the request language
         grade:
           type: integer
-          description: School year of the quest on a quest track (spec 004).
+          description: School year of the quest on a quest track. Absent when the world is not on a track.
         stars:
           type: integer
-          description: Best first-try correct count (0 to 5) of a completed chapter of this quest (spec 004).
+          minimum: 0
+          maximum: 5
+          description: Best first-try correct count (0 to 5) of a completed chapter of this quest.
         done_by_level:
           type: boolean
-          description: True when placement opened the quest as done because the child's level is above its band (spec 004); it stays replayable.
+          description: True when placement opened the quest as done because the child's level is above its band. It stays replayable.
     Journey:
       type: object
       required:
@@ -4094,7 +4100,10 @@ components:
             - type: 'null'
         quest_id:
           type: string
-          description: Optional. Play a quest of the quest track (spec 004). Ignored for a world that is not on the track; a locked quest answers 422 `previous_quest`.
+          description: |
+            Optional. Play a quest of the quest track. Ignored for a world that is not listed in `quest_track.worlds`.
+            Without `quest_id` on a track world the server plays the child's current quest (or the first open quest of `skill_id` when given).
+            A locked quest answers 422 `validation_failed` with the field error `quest_id` and message `locked: previous_quest`.
     Session:
       type: object
       required:
@@ -4309,8 +4318,7 @@ components:
             $ref: '#/components/schemas/AnswerValue'
         prompt:
           type: string
-          description: What to answer
-          in the request language (curated questions): null
+          description: What to answer, in the request language (curated questions)
         story:
           type: string
           description: Short story line of the question (curated questions); also the scene text
@@ -5013,12 +5021,10 @@ components:
           type: string
         caption:
           type: string
-          description: The fun fact
-          one or two short sentences.: null
+          description: The fun fact, one or two short sentences.
         alt:
           type: string
-          description: What the picture shows
-          for screen readers.: null
+          description: What the picture shows, for screen readers.
         question:
           type: object
           description: Optional micro question. The child taps to reveal the answer; it is not graded and not stored.
@@ -5049,9 +5055,7 @@ components:
           description: Set for animation and video.
         src:
           type: string
-          description: Photo 960 px webp
-          or the mp4 of an animation or video. Relative to the API base: null
-          served by getFeedMedia.: null
+          description: Photo 960 px webp, or the mp4 of an animation or video. Relative to the API base, served by getFeedMedia.
         src_small:
           type: string
           description: Photo 480 px webp (data saver and small screens).
@@ -5100,8 +5104,7 @@ components:
           type: string
         attribution:
           type: string
-          description: Credit line
-          always shown on the card.: null
+          description: Credit line, always shown on the card.
     DiscoverItem:
       type: object
       required:
