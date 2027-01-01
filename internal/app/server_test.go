@@ -9,6 +9,7 @@ import (
 	"net/http/httptest"
 	"path/filepath"
 	"strings"
+	"sync"
 	"testing"
 
 	"github.com/Perrin-Nj/numerix-api/internal/config"
@@ -31,7 +32,11 @@ func newTestServer(t *testing.T) (http.Handler, *Server) {
 	log := slog.New(slog.NewTextHandler(io.Discard, nil))
 	s := NewServer(db, cfg, log)
 	legacyPlatform(t, s)
-	return httpapi.NewHandler(httpapi.Deps{Impl: s, Config: cfg, Log: log, Issuer: s.Issuer, Limiter: testLimiter}), s
+	var lim *httpapi.Limiter
+	if v, ok := testLimiters.Load(t.Name()); ok {
+		lim = v.(*httpapi.Limiter)
+	}
+	return httpapi.NewHandler(httpapi.Deps{Impl: s, Config: cfg, Log: log, Issuer: s.Issuer, Limiter: lim}), s
 }
 
 // do sends one request through the handler and returns the recorded response.
@@ -179,5 +184,5 @@ func TestConcurrencyLimit(t *testing.T) {
 	}
 }
 
-// testLimiter, when set before newTestServer, replaces the rate limiter (simulations play faster than real time).
-var testLimiter *httpapi.Limiter
+// testLimiters holds, by test name, the rate limiter fastClock gave that test (simulations play faster than real time).
+var testLimiters sync.Map

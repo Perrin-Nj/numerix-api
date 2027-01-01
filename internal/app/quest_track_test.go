@@ -222,6 +222,7 @@ func TestQuestTrackUnlockOrder(t *testing.T) {
 
 // US3: a practised strong child skips the quests below its level but q4 needs the placement mastery; a new child never skips.
 func TestQuestTrackPlacement(t *testing.T) {
+	t.Parallel()
 	f := trackFixture(t, true, true)
 	strong := f.newKid(t, 2)
 	f.setMastery(t, strong.id, 0.8) // target difficulty 1+round(3.2) = 4: t1, t2, t3 (tops 3, 3, 4) are done by level, t4 (top 5) is current
@@ -328,6 +329,7 @@ func (f feedFixture) journeyRaw(t *testing.T, k kid) string {
 // SC-003: 1000 simulated chapters over the four quests and three levels of mastery serve nothing outside the band,
 // the grade or the quest.
 func TestQuestTrackSimulationZeroOutOfBand(t *testing.T) {
+	t.Parallel()
 	f := trackFixture(t, true, true)
 	ctx := context.Background()
 	kids := map[float64]kid{}

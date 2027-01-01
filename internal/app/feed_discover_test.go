@@ -103,6 +103,7 @@ func (f feedFixture) walk(t *testing.T, pages, limit int) (ids, kinds []string, 
 }
 
 func TestDiscoverPagingNoRepeatKindMixAndPuzzles(t *testing.T) {
+	t.Parallel()
 	f, items := discoverFixture(t, 30)
 	// 30 items, all eligible (the fixture child has no grade). Media slots per page of 12: 10 or 11, so 4 pages
 	// hold at least 40 media slots: one full pass (30) plus 10 of the next.
