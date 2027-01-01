@@ -1199,6 +1199,94 @@
       ],
       "style": "any",
       "source_ref": "english world (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B07",
+      "difficulty_range": [
+        2,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 5 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B10",
+      "difficulty_range": [
+        2,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 5 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C02a",
+      "difficulty_range": [
+        2,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 5 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 5,
+      "strand": "arithmetique",
+      "skill": "ARI-OPE-C03a",
+      "difficulty_range": [
+        2,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 5 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-C04",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 6 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B05",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 6 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-B06",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 6 (language content on the closest PDA skill)"
+    },
+    {
+      "grade": 6,
+      "strand": "arithmetique",
+      "skill": "ARI-SEN-A13",
+      "difficulty_range": [
+        3,
+        5
+      ],
+      "style": "any",
+      "source_ref": "francais world grade 6 (language content on the closest PDA skill)"
     }
   ],
   "schema": 1

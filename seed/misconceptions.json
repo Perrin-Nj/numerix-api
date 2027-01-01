@@ -420,6 +420,62 @@
         "fr": "Oublie les petits mots d’une phrase",
         "en": "Forgets the small words of a sentence"
       }
+    },
+    {
+      "code": "mis_fr_participle",
+      "desc": {
+        "fr": "Oublie d’accorder le participe passé ou l’accorde à tort",
+        "en": "Forgets to agree the past participle or agrees it wrongly"
+      }
+    },
+    {
+      "code": "mis_fr_tense",
+      "desc": {
+        "fr": "Confond deux temps de conjugaison",
+        "en": "Mixes up two verb tenses"
+      }
+    },
+    {
+      "code": "mis_fr_homophone",
+      "desc": {
+        "fr": "Confond deux mots qui se prononcent pareil",
+        "en": "Mixes up two words that sound the same"
+      }
+    },
+    {
+      "code": "mis_fr_word_parts",
+      "desc": {
+        "fr": "Se trompe sur le radical, le préfixe ou le suffixe",
+        "en": "Gets the root, prefix or suffix wrong"
+      }
+    },
+    {
+      "code": "mis_fr_figurative",
+      "desc": {
+        "fr": "Prend un sens figuré au sens propre, ou l’inverse",
+        "en": "Reads a figurative sense as literal, or the reverse"
+      }
+    },
+    {
+      "code": "mis_fr_inference",
+      "desc": {
+        "fr": "Choisit une idée que le texte ne permet pas de déduire",
+        "en": "Picks an idea the text does not support"
+      }
+    },
+    {
+      "code": "mis_fr_main_idea",
+      "desc": {
+        "fr": "Prend un détail pour l’idée principale",
+        "en": "Takes a detail for the main idea"
+      }
+    },
+    {
+      "code": "mis_fr_function",
+      "desc": {
+        "fr": "Confond la fonction ou la nature d’un groupe de mots",
+        "en": "Mixes up the function or word class of a group of words"
+      }
     }
   ]
 }

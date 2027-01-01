@@ -4208,6 +4208,3235 @@
         ],
         "misconception": "mis_order"
       }
+    },
+    {
+      "id": "francais.participe.501",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Des filles rentrent de la patinoire.",
+        "en": "Some girls come back from the skating rink."
+      },
+      "prompt": {
+        "fr": "Complète : « Les filles sont ___ à la maison. » Choisis la bonne forme.",
+        "en": "Complete: « Les filles sont ___ à la maison. » Pick the right form."
+      },
+      "hint": {
+        "fr": "Avec le verbe être, le participe passé s’accorde avec le sujet.",
+        "en": "With the verb être, the past participle agrees with the subject."
+      },
+      "explain": {
+        "fr": "Le sujet « les filles » est féminin pluriel, donc le participe prend un e et un s.",
+        "en": "The subject « les filles » is feminine plural, so the participle takes an e and an s."
+      },
+      "tags": [
+        "past-participle",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Regarde le genre et le nombre du sujet.",
+        "en": "Look at the gender and number of the subject."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "arrivées",
+            "en": "arrivées"
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "arrivé",
+            "en": "arrivé"
+          },
+          "misconception": "mis_fr_participle"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "arrivés",
+            "en": "arrivés"
+          },
+          "misconception": "mis_fr_gender"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
+    },
+    {
+      "id": "francais.participe.502",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Lucas corrige un devoir sur les vacances.",
+        "en": "Lucas corrects a homework about the holidays."
+      },
+      "prompt": {
+        "fr": "Il lit : « Mes sœurs sont parties au chalet. » Cette phrase est-elle bien écrite ?",
+        "en": "He reads: « Mes sœurs sont parties au chalet. » Is this sentence written correctly?"
+      },
+      "hint": {
+        "fr": "Regarde qui est parti : le sujet est-il au féminin ou au masculin ?",
+        "en": "Look at who left: is the subject feminine or masculine?"
+      },
+      "explain": {
+        "fr": "Le sujet « mes sœurs » est féminin pluriel : « parties » est bien accordé.",
+        "en": "The subject « mes sœurs » is feminine plural: « parties » is correctly agreed."
+      },
+      "tags": [
+        "past-participle",
+        "être"
+      ],
+      "retry_hint": {
+        "fr": "Vérifie le e et le s à la fin du participe.",
+        "en": "Check the e and the s at the end of the participle."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_fr_participle"
+      }
+    },
+    {
+      "id": "francais.participe.503",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 2,
+      "story": {
+        "fr": "Au marché, les enfants ont choisi des fruits.",
+        "en": "At the market, the children chose some fruit."
+      },
+      "prompt": {
+        "fr": "Quelle phrase est bien écrite ?",
+        "en": "Which sentence is written correctly?"
+      },
+      "hint": {
+        "fr": "Avec avoir, on n’accorde pas le participe avec le sujet.",
+        "en": "With avoir, we do not agree the participle with the subject."
+      },
+      "explain": {
+        "fr": "Le complément « des fruits » est placé après le verbe, donc « mangé » ne change pas.",
+        "en": "The complement « des fruits » comes after the verb, so « mangé » does not change."
+      },
+      "tags": [
+        "past-participle",
+        "avoir"
+      ],
+      "retry_hint": {
+        "fr": "Cherche si un complément est placé avant le verbe.",
+        "en": "Check whether a complement comes before the verb."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Ils ont mangés des fruits.",
+            "en": "Ils ont mangés des fruits."
+          },
+          "misconception": "mis_fr_participle"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Ils ont mangé des fruits.",
+            "en": "Ils ont mangé des fruits."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Ils sont mangé des fruits.",
+            "en": "Ils sont mangé des fruits."
+          },
+          "misconception": "mis_fr_participle"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.participe.504",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Léa regarde son panier de cueillette.",
+        "en": "Léa looks at her picking basket."
+      },
+      "prompt": {
+        "fr": "Complète : « Les pommes que Léa a ___ sont très sucrées. »",
+        "en": "Complete: « Les pommes que Léa a ___ sont très sucrées. »"
+      },
+      "hint": {
+        "fr": "Cherche ce que Léa a cueilli. Ce mot est placé avant le verbe : de quel genre est-il ?",
+        "en": "Find what Léa picked. That word comes before the verb: what gender is it?"
+      },
+      "explain": {
+        "fr": "Le complément « que » remplace « les pommes », féminin pluriel, placé avant avoir : on accorde le participe.",
+        "en": "The word « que » stands for « les pommes », feminine plural and placed before avoir: the participle agrees."
+      },
+      "tags": [
+        "past-participle",
+        "avoir",
+        "complement-before"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot « que » remplace-t-il ?",
+        "en": "Which word does « que » stand for?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "cueilli",
+            "en": "cueilli"
+          },
+          "misconception": "mis_fr_participle"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "cueillis",
+            "en": "cueillis"
+          },
+          "misconception": "mis_fr_gender"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "cueillies",
+            "en": "cueillies"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.participe.505",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "order",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Les mots d’une phrase se sont mélangés.",
+        "en": "The words of a sentence got mixed up."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase correcte.",
+        "en": "Put the words in order to make a correct sentence."
+      },
+      "hint": {
+        "fr": "Commence par le groupe du sujet. Le mot « que » vient juste après ce groupe.",
+        "en": "Start with the subject group. The word « que » comes right after it."
+      },
+      "explain": {
+        "fr": "On lit : Les fleurs que j’ai achetées sont jolies.",
+        "en": "We read: Les fleurs que j’ai achetées sont jolies."
+      },
+      "tags": [
+        "sentences",
+        "past-participle"
+      ],
+      "retry_hint": {
+        "fr": "Qui est joli ? Commence par là.",
+        "en": "Who is pretty? Start there."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "sont",
+            "en": "sont"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "jolies",
+            "en": "jolies"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "j’ai",
+            "en": "j’ai"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "achetées",
+            "en": "achetées"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "Les",
+            "en": "Les"
+          }
+        },
+        {
+          "id": "i6",
+          "text": {
+            "fr": "que",
+            "en": "que"
+          }
+        },
+        {
+          "id": "i7",
+          "text": {
+            "fr": "fleurs",
+            "en": "fleurs"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i5",
+          "i7",
+          "i6",
+          "i3",
+          "i4",
+          "i1",
+          "i2"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.participe.506",
+      "quest": "francais.participe",
+      "skill": "ARI-SEN-B07",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Deux amies se préparent pour un spectacle.",
+        "en": "Two friends get ready for a show."
+      },
+      "prompt": {
+        "fr": "Quelle phrase est bien écrite ?",
+        "en": "Which sentence is written correctly?"
+      },
+      "hint": {
+        "fr": "Avec un verbe pronominal, demande-toi si le complément d’objet est avant ou après le verbe.",
+        "en": "With a pronominal verb, ask yourself whether the object comes before or after the verb."
+      },
+      "explain": {
+        "fr": "Le complément « les mains » est placé après le verbe : le participe « lavé » reste invariable.",
+        "en": "The object « les mains » comes after the verb: the participle « lavé » stays invariable."
+      },
+      "tags": [
+        "past-participle",
+        "pronominal"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le complément d’objet : où se trouve-t-il ?",
+        "en": "Find the object: where is it?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Elles se sont lavées les mains.",
+            "en": "Elles se sont lavées les mains."
+          },
+          "misconception": "mis_fr_participle"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Elles se sont lavé les mains.",
+            "en": "Elles se sont lavé les mains."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Elles se sont lavés les mains.",
+            "en": "Elles se sont lavés les mains."
+          },
+          "misconception": "mis_fr_gender"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.temps.501",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Tom se souvient de son enfance à la campagne.",
+        "en": "Tom remembers his childhood in the country."
+      },
+      "prompt": {
+        "fr": "Complète : « Quand j’étais petit, je ___ toujours avec mon chien. »",
+        "en": "Complete: « Quand j’étais petit, je ___ toujours avec mon chien. »"
+      },
+      "hint": {
+        "fr": "La phrase parle d’une habitude du passé. Quel temps sert à la décrire ?",
+        "en": "The sentence tells of a habit in the past. Which tense describes it?"
+      },
+      "explain": {
+        "fr": "Une habitude du passé s’écrit à l’imparfait : je jouais.",
+        "en": "A habit from the past is written in the imparfait: je jouais."
+      },
+      "tags": [
+        "verbs",
+        "imparfait"
+      ],
+      "retry_hint": {
+        "fr": "Est-ce maintenant, hier ou demain ?",
+        "en": "Is it now, yesterday or tomorrow?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "jouerai",
+            "en": "jouerai"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "joue",
+            "en": "joue"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "jouais",
+            "en": "jouais"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.temps.502",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Inès prépare la semaine qui vient.",
+        "en": "Inès plans the coming week."
+      },
+      "prompt": {
+        "fr": "Complète : « Demain, Inès ___ son sac pour la sortie. »",
+        "en": "Complete: « Demain, Inès ___ son sac pour la sortie. »"
+      },
+      "hint": {
+        "fr": "Le mot « demain » montre que l’action n’a pas encore eu lieu.",
+        "en": "The word « demain » shows the action has not happened yet."
+      },
+      "explain": {
+        "fr": "Demain est dans l’avenir, donc on utilise le futur : elle préparera.",
+        "en": "Tomorrow is in the future, so we use the futur: elle préparera."
+      },
+      "tags": [
+        "verbs",
+        "futur"
+      ],
+      "retry_hint": {
+        "fr": "Ce qui arrive demain se dit au futur.",
+        "en": "What happens tomorrow is said in the future."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "préparait",
+            "en": "préparait"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "a préparé",
+            "en": "a préparé"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "préparera",
+            "en": "préparera"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.temps.503",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "match",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Trois cartes de verbes attendent leur temps.",
+        "en": "Three verb cards wait for their tense."
+      },
+      "prompt": {
+        "fr": "Relie chaque verbe à son temps.",
+        "en": "Match each verb to its tense."
+      },
+      "hint": {
+        "fr": "Repère les terminaisons : -ions, -erons et le verbe avoir suivi d’un participe.",
+        "en": "Spot the endings: -ions, -erons and the verb avoir followed by a participle."
+      },
+      "explain": {
+        "fr": "Nous chantions est à l’imparfait, nous chanterons au futur et nous avons chanté au passé composé.",
+        "en": "Nous chantions is imparfait, nous chanterons is futur and nous avons chanté is passé composé."
+      },
+      "tags": [
+        "verbs",
+        "tenses"
+      ],
+      "retry_hint": {
+        "fr": "Commence par le verbe qui a deux mots.",
+        "en": "Start with the verb that has two words."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "Nous chantions",
+              "en": "Nous chantions"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "Nous chanterons",
+              "en": "Nous chanterons"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "Nous avons chanté",
+              "en": "Nous avons chanté"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": {
+              "fr": "futur",
+              "en": "future"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "passé composé",
+              "en": "passé composé"
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "fr": "imparfait",
+              "en": "imparfait"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.temps.504",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Emma aide sa classe à trier des phrases.",
+        "en": "Emma helps her class sort sentences."
+      },
+      "prompt": {
+        "fr": "Elle dit : « Je mangerais une pizza » est écrit au futur simple. A-t-elle raison ?",
+        "en": "She says: « Je mangerais une pizza » is written in the simple future. Is she right?"
+      },
+      "hint": {
+        "fr": "Compare la terminaison avec celle de « je mangerai ».",
+        "en": "Compare the ending with that of « je mangerai »."
+      },
+      "explain": {
+        "fr": "« Je mangerais » est au conditionnel présent. Le futur s’écrit « je mangerai ».",
+        "en": "« Je mangerais » is in the present conditional. The future is written « je mangerai »."
+      },
+      "tags": [
+        "verbs",
+        "conditionnel"
+      ],
+      "retry_hint": {
+        "fr": "Regarde la fin du verbe : ai ou ais ?",
+        "en": "Look at the end of the verb: ai or ais?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_fr_tense"
+      }
+    },
+    {
+      "id": "francais.temps.505",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Sami rêve de voler comme un oiseau.",
+        "en": "Sami dreams of flying like a bird."
+      },
+      "prompt": {
+        "fr": "Complète : « Si j’avais des ailes, je ___ jusqu’au sommet de la montagne. »",
+        "en": "Complete: « Si j’avais des ailes, je ___ jusqu’au sommet de la montagne. »"
+      },
+      "hint": {
+        "fr": "Le verbe dit ce qui arriverait si un souhait se réalisait.",
+        "en": "The verb tells what would happen if a wish came true."
+      },
+      "explain": {
+        "fr": "Après « si » à l’imparfait, on emploie le conditionnel présent : je volerais.",
+        "en": "After « si » in the imparfait, we use the present conditional: je volerais."
+      },
+      "tags": [
+        "verbs",
+        "conditionnel"
+      ],
+      "retry_hint": {
+        "fr": "Ce n’est pas réel : cherche le temps de ce qui arriverait.",
+        "en": "It is not real: find the tense of what would happen."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "volerai",
+            "en": "volerai"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "volais",
+            "en": "volais"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "volerais",
+            "en": "volerais"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.temps.506",
+      "quest": "francais.temps",
+      "skill": "ARI-SEN-B10",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un orage éclate pendant la nuit.",
+        "en": "A storm breaks during the night."
+      },
+      "prompt": {
+        "fr": "Complète : « Le ciel était gris quand, soudain, la porte ___ . »",
+        "en": "Complete: « Le ciel était gris quand, soudain, la porte ___ . »"
+      },
+      "hint": {
+        "fr": "Le mot « soudain » annonce un fait bref qui interrompt la scène.",
+        "en": "The word « soudain » announces a short event that interrupts the scene."
+      },
+      "explain": {
+        "fr": "Un fait soudain se dit au passé composé : la porte a claqué. L’imparfait décrit le décor.",
+        "en": "A sudden event is said in the passé composé: la porte a claqué. The imparfait describes the scene."
+      },
+      "tags": [
+        "verbs",
+        "passé-composé"
+      ],
+      "retry_hint": {
+        "fr": "Cherche un temps pour une action courte.",
+        "en": "Look for a tense for a short action."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "claquait",
+            "en": "claquait"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "a claqué",
+            "en": "a claqué"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "claquera",
+            "en": "claquera"
+          },
+          "misconception": "mis_fr_tense"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.501",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Nora lit un livre une deuxième fois.",
+        "en": "Nora reads a book a second time."
+      },
+      "prompt": {
+        "fr": "Dans « relire », que veut dire le préfixe « re- » ?",
+        "en": "In « relire », what does the prefix « re- » mean?"
+      },
+      "hint": {
+        "fr": "Pense à ce que tu fais quand tu lis un livre une autre fois.",
+        "en": "Think about what you do when you read a book another time."
+      },
+      "explain": {
+        "fr": "Le préfixe « re- » indique qu’on fait l’action encore une fois.",
+        "en": "The prefix « re- » shows the action is done once more."
+      },
+      "tags": [
+        "prefixes",
+        "word-parts"
+      ],
+      "retry_hint": {
+        "fr": "Que se passe-t-il si on lit deux fois le même livre ?",
+        "en": "What happens if you read the same book twice?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "le contraire",
+            "en": "the opposite"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "de nouveau",
+            "en": "again"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "avant",
+            "en": "before"
+          },
+          "misconception": "mis_fr_word_parts"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.502",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un mot minuscule cache deux façons de l’écrire.",
+        "en": "A tiny word hides two ways to write it."
+      },
+      "prompt": {
+        "fr": "Choisis le bon mot : « Ma sœur ___ mon frère jouent au jardin. »",
+        "en": "Pick the right word: « Ma sœur ___ mon frère jouent au jardin. »"
+      },
+      "hint": {
+        "fr": "Essaie de remplacer le mot par « et puis » : cela doit encore avoir du sens.",
+        "en": "Try replacing the word with « and then »: it should still make sense."
+      },
+      "explain": {
+        "fr": "On écrit « et » pour relier deux personnes. « Est » est une forme du verbe être.",
+        "en": "We write « et » to join two people. « Est » is a form of the verb être."
+      },
+      "tags": [
+        "homophones",
+        "et-est"
+      ],
+      "retry_hint": {
+        "fr": "Quel petit mot relie deux personnes ?",
+        "en": "Which little word joins two people?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "est",
+            "en": "est"
+          },
+          "misconception": "mis_fr_homophone"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "et",
+            "en": "et"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "es",
+            "en": "es"
+          },
+          "misconception": "mis_fr_homophone"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.503",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 3,
+      "story": {
+        "fr": "Au spectacle, le nom d’un métier a perdu sa fin.",
+        "en": "At the show, the name of a job lost its ending."
+      },
+      "prompt": {
+        "fr": "Le suffixe « -eur » nomme souvent une personne qui fait une action. Quel mot désigne celui qui danse ?",
+        "en": "The suffix « -eur » often names a person who does an action. Which word names the one who dances?"
+      },
+      "hint": {
+        "fr": "Cherche le mot qui désigne une personne, pas une action.",
+        "en": "Look for the word that names a person, not an action."
+      },
+      "explain": {
+        "fr": "Le danseur est la personne qui danse. « Danser » est l’action.",
+        "en": "Le danseur is the person who dances. « Danser » is the action."
+      },
+      "tags": [
+        "suffixes",
+        "word-parts"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot parle d’une personne ?",
+        "en": "Which word talks about a person?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "danser",
+            "en": "danser"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "danseur",
+            "en": "danseur"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "dansant",
+            "en": "dansant"
+          },
+          "misconception": "mis_fr_word_parts"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.504",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un texte joue avec les images des mots.",
+        "en": "A text plays with the pictures words make."
+      },
+      "prompt": {
+        "fr": "Dans quelle phrase le mot « pierre » est-il employé au sens figuré ?",
+        "en": "In which sentence is the word « pierre » used in a figurative sense?"
+      },
+      "hint": {
+        "fr": "Demande-toi : peut-on vraiment toucher cette pierre dans la phrase ?",
+        "en": "Ask yourself: can you really touch the stone in the sentence?"
+      },
+      "explain": {
+        "fr": "« Un cœur de pierre » veut dire une personne qui ne ressent rien. Les autres phrases parlent d’une vraie pierre.",
+        "en": "« Un cœur de pierre » means a person who feels nothing. The other sentences talk about a real stone."
+      },
+      "tags": [
+        "figurative",
+        "meaning"
+      ],
+      "retry_hint": {
+        "fr": "Cherche la phrase où la pierre n’est pas un objet.",
+        "en": "Look for the sentence where the stone is not an object."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Cette pierre est très lourde.",
+            "en": "Cette pierre est très lourde."
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il a un cœur de pierre.",
+            "en": "Il a un cœur de pierre."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Elle lance une pierre dans l’eau.",
+            "en": "Elle lance une pierre dans l’eau."
+          },
+          "misconception": "mis_fr_figurative"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.sens.505",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "match",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Trois préfixes cherchent un adjectif.",
+        "en": "Three prefixes look for an adjective."
+      },
+      "prompt": {
+        "fr": "Relie chaque préfixe au mot qui forme un contraire.",
+        "en": "Match each prefix to the word that forms an opposite."
+      },
+      "hint": {
+        "fr": "Regarde la première lettre du mot qui suit le préfixe.",
+        "en": "Look at the first letter of the word after the prefix."
+      },
+      "explain": {
+        "fr": "On écrit inutile, impossible et illisible : le préfixe change selon la lettre qui suit.",
+        "en": "We write inutile, impossible and illisible: the prefix changes with the next letter."
+      },
+      "tags": [
+        "prefixes",
+        "opposites"
+      ],
+      "retry_hint": {
+        "fr": "Essaie de lire le mot à voix haute.",
+        "en": "Try reading the word aloud."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "in-",
+              "en": "in-"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "im-",
+              "en": "im-"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "il-",
+              "en": "il-"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": {
+              "fr": "possible",
+              "en": "possible"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "lisible",
+              "en": "lisible"
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "fr": "utile",
+              "en": "utile"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.sens.506",
+      "quest": "francais.sens",
+      "skill": "ARI-OPE-C02a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un message est plein de petits mots qui se ressemblent.",
+        "en": "A message is full of little words that look alike."
+      },
+      "prompt": {
+        "fr": "Quelle phrase est écrite correctement ?",
+        "en": "Which sentence is written correctly?"
+      },
+      "hint": {
+        "fr": "Remplace « sa » par « ma » et « ça » par « cela » pour tester.",
+        "en": "Replace « sa » with « ma » and « ça » with « cela » to test."
+      },
+      "explain": {
+        "fr": "« Sa sœur » marque la possession, et « ça va » veut dire « cela va ».",
+        "en": "« Sa sœur » shows possession, and « ça va » means « cela va »."
+      },
+      "tags": [
+        "homophones",
+        "sa-ça"
+      ],
+      "retry_hint": {
+        "fr": "Teste chaque petit mot avec « ma » puis « cela ».",
+        "en": "Test each little word with « ma » then « cela »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Ça sœur m’a dit que sa va bien.",
+            "en": "Ça sœur m’a dit que sa va bien."
+          },
+          "misconception": "mis_fr_homophone"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Ça sœur m’a dit que ça va bien.",
+            "en": "Ça sœur m’a dit que ça va bien."
+          },
+          "misconception": "mis_fr_homophone"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Sa sœur m’a dit que ça va bien.",
+            "en": "Sa sœur m’a dit que ça va bien."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.501",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Tom regarde par la fenêtre. Les rues sont blanches et il cherche ses bottes et son bonnet.",
+        "en": "Tom looks out the window. The streets are white and he looks for his boots and his hat."
+      },
+      "prompt": {
+        "fr": "Que peut-on comprendre ?",
+        "en": "What can we understand?"
+      },
+      "hint": {
+        "fr": "Relis les indices : la couleur des rues et ce que Tom cherche.",
+        "en": "Reread the clues: the color of the streets and what Tom looks for."
+      },
+      "explain": {
+        "fr": "Des rues blanches, des bottes et un bonnet montrent qu’il a neigé pendant la nuit.",
+        "en": "White streets, boots and a hat show that it snowed during the night."
+      },
+      "tags": [
+        "reading",
+        "inference"
+      ],
+      "retry_hint": {
+        "fr": "Quel temps demande des bottes et un bonnet ?",
+        "en": "Which weather calls for boots and a hat?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il va à la plage.",
+            "en": "He is going to the beach."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il a neigé pendant la nuit.",
+            "en": "It snowed during the night."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "C’est un jour d’été.",
+            "en": "It is a summer day."
+          },
+          "misconception": "mis_fr_inference"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.lecture.502",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Les abeilles vivent en colonie. Chacune a un travail : nourrir les petits, garder la ruche ou récolter le nectar. Ensemble, elles fabriquent le miel.",
+        "en": "Bees live in a colony. Each has a job: feeding the young, guarding the hive or gathering nectar. Together, they make honey."
+      },
+      "prompt": {
+        "fr": "Quelle est l’idée principale du texte ?",
+        "en": "What is the main idea of the text?"
+      },
+      "hint": {
+        "fr": "L’idée principale résume tout le texte, pas un seul détail.",
+        "en": "The main idea sums up the whole text, not one detail."
+      },
+      "explain": {
+        "fr": "Le texte montre que chaque abeille a un rôle et que toutes travaillent ensemble.",
+        "en": "The text shows that each bee has a role and that all work together."
+      },
+      "tags": [
+        "reading",
+        "main-idea"
+      ],
+      "retry_hint": {
+        "fr": "Quelle phrase couvre les trois tâches et le miel ?",
+        "en": "Which sentence covers the three jobs and the honey?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Le miel est très sucré.",
+            "en": "Honey is very sweet."
+          },
+          "misconception": "mis_fr_main_idea"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Les petits mangent du nectar.",
+            "en": "The young eat nectar."
+          },
+          "misconception": "mis_fr_main_idea"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Les abeilles travaillent ensemble dans la ruche.",
+            "en": "Bees work together in the hive."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.503",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "La vieille maison était silencieuse. Un volet battait au vent et le parquet craquait sous les pas de Mia.",
+        "en": "The old house was silent. A shutter banged in the wind and the floor creaked under Mia’s steps."
+      },
+      "prompt": {
+        "fr": "Quel mot décrit le mieux l’ambiance de ce passage ?",
+        "en": "Which word best describes the mood of this passage?"
+      },
+      "hint": {
+        "fr": "Pense aux bruits et à l’endroit : ils donnent un sentiment.",
+        "en": "Think about the sounds and the place: they give a feeling."
+      },
+      "explain": {
+        "fr": "Le vent, le volet et le parquet qui craque créent une ambiance inquiétante.",
+        "en": "The wind, the shutter and the creaking floor create a worrying mood."
+      },
+      "tags": [
+        "reading",
+        "mood"
+      ],
+      "retry_hint": {
+        "fr": "Imagine-toi à la place de Mia.",
+        "en": "Imagine yourself in Mia’s place."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "joyeuse",
+            "en": "joyful"
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "bruyante",
+            "en": "noisy"
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "inquiétante",
+            "en": "worrying"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.504",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "truefalse",
+      "grade": 5,
+      "difficulty": 4,
+      "story": {
+        "fr": "Camille a oublié son parapluie. À la sortie, elle court sous les gouttes et arrive trempée.",
+        "en": "Camille forgot her umbrella. At the exit, she runs under the drops and arrives soaked."
+      },
+      "prompt": {
+        "fr": "Vrai ou faux : il pleut à la sortie de l’école.",
+        "en": "True or false: it is raining at the school exit."
+      },
+      "hint": {
+        "fr": "Les gouttes et le parapluie sont des indices.",
+        "en": "The drops and the umbrella are clues."
+      },
+      "explain": {
+        "fr": "Camille est trempée et court sous des gouttes : il pleut.",
+        "en": "Camille is soaked and runs under drops: it is raining."
+      },
+      "tags": [
+        "reading",
+        "inference"
+      ],
+      "retry_hint": {
+        "fr": "Relis ce qui arrive à Camille.",
+        "en": "Reread what happens to Camille."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_fr_inference"
+      }
+    },
+    {
+      "id": "francais.lecture.505",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "choice",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Karim a attendu le bus vingt minutes. Quand il est enfin arrivé, le bus a passé sans s’arrêter. Karim a soupiré, puis il a commencé à marcher vers l’école.",
+        "en": "Karim waited for the bus for twenty minutes. When it finally came, the bus drove past without stopping. Karim sighed, then started walking to school."
+      },
+      "prompt": {
+        "fr": "Pourquoi Karim soupire-t-il ?",
+        "en": "Why does Karim sigh?"
+      },
+      "hint": {
+        "fr": "Un soupir montre souvent un sentiment. Cherche ce qui vient de se passer.",
+        "en": "A sigh often shows a feeling. Look for what just happened."
+      },
+      "explain": {
+        "fr": "Le bus ne s’est pas arrêté après une longue attente : Karim est déçu.",
+        "en": "The bus did not stop after a long wait: Karim is disappointed."
+      },
+      "tags": [
+        "reading",
+        "inference",
+        "feelings"
+      ],
+      "retry_hint": {
+        "fr": "Que vient-il d’arriver juste avant le soupir ?",
+        "en": "What just happened before the sigh?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il est fatigué d’avoir couru.",
+            "en": "He is tired from running."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il est content de marcher.",
+            "en": "He is glad to walk."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il est déçu de voir le bus passer.",
+            "en": "He is disappointed to see the bus pass."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lecture.506",
+      "quest": "francais.lecture",
+      "skill": "ARI-OPE-C03a",
+      "type": "order",
+      "grade": 5,
+      "difficulty": 5,
+      "story": {
+        "fr": "Nina quitte sa chambre. Elle ferme la fenêtre, mais elle avait d’abord rangé ses livres. Puis elle prend son sac. Enfin, elle éteint la lumière.",
+        "en": "Nina leaves her room. She closes the window, but she had first put away her books. Then she takes her bag. Finally, she turns off the light."
+      },
+      "prompt": {
+        "fr": "Range les actions de Nina dans l’ordre où elles se passent.",
+        "en": "Put Nina’s actions in the order they happen."
+      },
+      "hint": {
+        "fr": "Attention : l’ordre du texte n’est pas toujours l’ordre des actions.",
+        "en": "Careful: the order of the text is not always the order of the actions."
+      },
+      "explain": {
+        "fr": "Nina a d’abord rangé ses livres, puis fermé la fenêtre, pris son sac et enfin éteint la lumière.",
+        "en": "Nina first put away her books, then closed the window, took her bag and finally turned off the light."
+      },
+      "tags": [
+        "reading",
+        "sequence"
+      ],
+      "retry_hint": {
+        "fr": "Cherche « d’abord » et « enfin ».",
+        "en": "Look for « d’abord » and « enfin »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "Elle éteint la lumière.",
+            "en": "Elle éteint la lumière."
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "Elle ferme la fenêtre.",
+            "en": "Elle ferme la fenêtre."
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "Elle prend son sac.",
+            "en": "Elle prend son sac."
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "Elle range ses livres.",
+            "en": "Elle range ses livres."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i4",
+          "i2",
+          "i3",
+          "i1"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.grammaire.601",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "La maîtresse écrit une phrase au tableau.",
+        "en": "The teacher writes a sentence on the board."
+      },
+      "prompt": {
+        "fr": "Dans « Le chat mange la souris », quel est le rôle du groupe « la souris » ?",
+        "en": "In « Le chat mange la souris », what is the role of the group « la souris »?"
+      },
+      "hint": {
+        "fr": "Pose la question « mange quoi ? » pour trouver ce groupe.",
+        "en": "Ask « eats what? » to find this group."
+      },
+      "explain": {
+        "fr": "« La souris » répond à « mange quoi ? » : c’est le complément direct du verbe.",
+        "en": "« La souris » answers « eats what? »: it is the direct complement of the verb."
+      },
+      "tags": [
+        "grammar",
+        "complement"
+      ],
+      "retry_hint": {
+        "fr": "Essaie la question « quoi ? » après le verbe.",
+        "en": "Try the question « what? » after the verb."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "sujet",
+            "en": "subject"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "complément de phrase",
+            "en": "sentence complement"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "complément direct",
+            "en": "direct complement"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.grammaire.602",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Dans un texte, chaque verbe conjugué forme une proposition.",
+        "en": "In a text, each conjugated verb forms a clause."
+      },
+      "prompt": {
+        "fr": "Combien de propositions contient : « Quand la cloche sonne, les élèves rangent leurs affaires » ?",
+        "en": "How many clauses are in: « Quand la cloche sonne, les élèves rangent leurs affaires »?"
+      },
+      "hint": {
+        "fr": "Compte les verbes conjugués : un verbe conjugué, une proposition.",
+        "en": "Count the conjugated verbs: one conjugated verb, one clause."
+      },
+      "explain": {
+        "fr": "Il y a « sonne » et « rangent » : ce sont deux verbes conjugués, donc deux propositions.",
+        "en": "There are « sonne » and « rangent »: two conjugated verbs, so two clauses."
+      },
+      "tags": [
+        "grammar",
+        "clauses"
+      ],
+      "retry_hint": {
+        "fr": "Cherche les verbes qui changent avec le sujet.",
+        "en": "Look for the verbs that change with the subject."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "une",
+            "en": "one"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "deux",
+            "en": "two"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "trois",
+            "en": "three"
+          },
+          "misconception": "mis_fr_function"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.grammaire.603",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "truefalse",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un élève analyse la phrase d’un exercice.",
+        "en": "A student analyzes a sentence from an exercise."
+      },
+      "prompt": {
+        "fr": "Dans « Mon voisin joue du violon le soir », le groupe « le soir » est un complément de phrase. Est-ce vrai ?",
+        "en": "In « Mon voisin joue du violon le soir », the group « le soir » is a sentence complement. Is that true?"
+      },
+      "hint": {
+        "fr": "Essaie de supprimer « le soir » ou de le déplacer en début de phrase.",
+        "en": "Try removing « le soir » or moving it to the start of the sentence."
+      },
+      "explain": {
+        "fr": "On peut dire « Le soir, mon voisin joue du violon » : c’est un complément de phrase qui indique le temps.",
+        "en": "We can say « Le soir, mon voisin joue du violon »: it is a sentence complement that shows time."
+      },
+      "tags": [
+        "grammar",
+        "complement"
+      ],
+      "retry_hint": {
+        "fr": "Peut-on le supprimer ou le déplacer ?",
+        "en": "Can it be removed or moved?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": true,
+        "misconception": "mis_fr_function"
+      }
+    },
+    {
+      "id": "francais.grammaire.604",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Des enfants jouent et chacun fait une phrase.",
+        "en": "Children play and each makes a sentence."
+      },
+      "prompt": {
+        "fr": "Quelle phrase contient un complément de lieu ?",
+        "en": "Which sentence contains a complement of place?"
+      },
+      "hint": {
+        "fr": "Pose la question « où ? » à la phrase entière.",
+        "en": "Ask « where? » about the whole sentence."
+      },
+      "explain": {
+        "fr": "« Dans la cour » répond à « où ? » : c’est un complément de lieu. « Aux billes » suit le verbe jouer.",
+        "en": "« Dans la cour » answers « where? »: it is a complement of place. « Aux billes » follows the verb jouer."
+      },
+      "tags": [
+        "grammar",
+        "complement-place"
+      ],
+      "retry_hint": {
+        "fr": "Cherche le groupe qui répond à « où ? ».",
+        "en": "Look for the group that answers « where? »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Les enfants jouent aux billes.",
+            "en": "Les enfants jouent aux billes."
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Les enfants jouent joyeusement.",
+            "en": "Les enfants jouent joyeusement."
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Les enfants jouent dans la cour.",
+            "en": "Les enfants jouent dans la cour."
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.grammaire.605",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "La classe étudie la nature des mots.",
+        "en": "The class studies the nature of words."
+      },
+      "prompt": {
+        "fr": "Dans « Elle chante une chanson très douce », quelle est la nature du mot « très » ?",
+        "en": "In « Elle chante une chanson très douce », what is the word class of « très »?"
+      },
+      "hint": {
+        "fr": "Ce mot ne change jamais et il modifie un adjectif.",
+        "en": "This word never changes and it modifies an adjective."
+      },
+      "explain": {
+        "fr": "« Très » ne s’accorde pas et précise « douce » : c’est un adverbe.",
+        "en": "« Très » does not agree and describes « douce »: it is an adverb."
+      },
+      "tags": [
+        "grammar",
+        "word-class"
+      ],
+      "retry_hint": {
+        "fr": "Peut-on mettre « très » au pluriel ?",
+        "en": "Can « très » be made plural?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "adjectif",
+            "en": "adjective"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "nom",
+            "en": "noun"
+          },
+          "misconception": "mis_fr_function"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "adverbe",
+            "en": "adverb"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.grammaire.606",
+      "quest": "francais.grammaire",
+      "skill": "ARI-SEN-C04",
+      "type": "match",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Sara envoie un courrier à son ami.",
+        "en": "Sara sends mail to her friend."
+      },
+      "prompt": {
+        "fr": "Dans « Hier, Sara a écrit une lettre à Paul. », relie chaque groupe à sa fonction.",
+        "en": "In « Hier, Sara a écrit une lettre à Paul. », match each group to its function."
+      },
+      "hint": {
+        "fr": "Pose les questions « quoi ? », « à qui ? » et « quand ? ».",
+        "en": "Ask « what? », « to whom? » and « when? »."
+      },
+      "explain": {
+        "fr": "« Une lettre » répond à « quoi ? », « à Paul » à « à qui ? » et « hier » à « quand ? ».",
+        "en": "« Une lettre » answers « what? », « à Paul » answers « to whom? » and « hier » answers « when? »."
+      },
+      "tags": [
+        "grammar",
+        "functions"
+      ],
+      "retry_hint": {
+        "fr": "Commence par le groupe qui dit quand.",
+        "en": "Start with the group that tells when."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "Hier",
+              "en": "Hier"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "une lettre",
+              "en": "une lettre"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "à Paul",
+              "en": "à Paul"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": {
+              "fr": "complément direct",
+              "en": "direct complement"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "complément indirect",
+              "en": "indirect complement"
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "fr": "complément de temps",
+              "en": "complement of time"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.conjugaison.601",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 3,
+      "story": {
+        "fr": "Un grand-père donne une consigne à sa petite-fille.",
+        "en": "A grandfather gives an instruction to his granddaughter."
+      },
+      "prompt": {
+        "fr": "Quelle phrase est à l’impératif présent ?",
+        "en": "Which sentence is in the present imperative?"
+      },
+      "hint": {
+        "fr": "L’impératif donne un ordre ou un conseil et n’a pas de sujet écrit.",
+        "en": "The imperative gives an order or advice and has no written subject."
+      },
+      "explain": {
+        "fr": "« Écris ta réponse » donne un ordre, sans sujet : c’est l’impératif.",
+        "en": "« Écris ta réponse » gives an order, with no subject: it is the imperative."
+      },
+      "tags": [
+        "verbs",
+        "imperatif"
+      ],
+      "retry_hint": {
+        "fr": "Cherche la phrase qui commande sans dire qui.",
+        "en": "Look for the sentence that commands without saying who."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il écrit sa réponse.",
+            "en": "Il écrit sa réponse."
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Écris ta réponse.",
+            "en": "Écris ta réponse."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Tu écrivais ta réponse.",
+            "en": "Tu écrivais ta réponse."
+          },
+          "misconception": "mis_fr_tense"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.conjugaison.602",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Au cinéma, Jules arrive en retard.",
+        "en": "At the cinema, Jules arrives late."
+      },
+      "prompt": {
+        "fr": "Choisis l’auxiliaire qui convient : « Quand je suis arrivé, le film ___ déjà commencé. »",
+        "en": "Choose the right auxiliary: « Quand je suis arrivé, le film ___ déjà commencé. »"
+      },
+      "hint": {
+        "fr": "Le film a commencé avant l’arrivée de Jules : c’est un passé plus ancien.",
+        "en": "The film started before Jules arrived: it is an older past."
+      },
+      "explain": {
+        "fr": "Pour dire qu’une action s’est passée avant une autre, on emploie le plus-que-parfait : le film avait commencé.",
+        "en": "To say an action happened before another, we use the plus-que-parfait: le film avait commencé."
+      },
+      "tags": [
+        "verbs",
+        "plus-que-parfait"
+      ],
+      "retry_hint": {
+        "fr": "Quelle action a eu lieu en premier ?",
+        "en": "Which action happened first?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "a",
+            "en": "a"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "avait",
+            "en": "avait"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "aura",
+            "en": "aura"
+          },
+          "misconception": "mis_fr_tense"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.conjugaison.603",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un règlement de classe demande un effort à chacun.",
+        "en": "A classroom rule asks each person for an effort."
+      },
+      "prompt": {
+        "fr": "Complète : « Il faut que tu ___ ta leçon ce soir. »",
+        "en": "Complete: « Il faut que tu ___ ta leçon ce soir. »"
+      },
+      "hint": {
+        "fr": "Après « il faut que », on emploie le subjonctif présent.",
+        "en": "After « il faut que », we use the present subjunctive."
+      },
+      "explain": {
+        "fr": "Après « il faut que », le verbe apprendre se met au subjonctif : que tu apprennes.",
+        "en": "After « il faut que », the verb apprendre takes the subjunctive: que tu apprennes."
+      },
+      "tags": [
+        "verbs",
+        "subjonctif"
+      ],
+      "retry_hint": {
+        "fr": "Quelle forme a deux n ?",
+        "en": "Which form has two n’s?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "apprends",
+            "en": "apprends"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "apprendras",
+            "en": "apprendras"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "apprennes",
+            "en": "apprennes"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.conjugaison.604",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Dans un conte, le narrateur raconte une vieille légende.",
+        "en": "In a tale, the narrator tells an old legend."
+      },
+      "prompt": {
+        "fr": "« Le roi ouvrit la porte » est écrit à quel temps ?",
+        "en": "« Le roi ouvrit la porte » is written in which tense?"
+      },
+      "hint": {
+        "fr": "Ce temps s’emploie surtout dans les contes et les romans pour une action terminée.",
+        "en": "This tense is mostly used in tales and novels for a finished action."
+      },
+      "explain": {
+        "fr": "« Ouvrit » est au passé simple, un temps du récit écrit.",
+        "en": "« Ouvrit » is in the passé simple, a tense of written stories."
+      },
+      "tags": [
+        "verbs",
+        "passé-simple"
+      ],
+      "retry_hint": {
+        "fr": "Compare avec « il ouvrait » et « il a ouvert ».",
+        "en": "Compare with « il ouvrait » and « il a ouvert »."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "imparfait",
+            "en": "imparfait"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "passé composé",
+            "en": "passé composé"
+          },
+          "misconception": "mis_fr_tense"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "passé simple",
+            "en": "passé simple"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.conjugaison.605",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "order",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Deux amis font des plans irréalisables.",
+        "en": "Two friends make impossible plans."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour former la phrase.",
+        "en": "Put the words in order to form the sentence."
+      },
+      "hint": {
+        "fr": "Une phrase avec une condition commence par la condition, puis donne le résultat.",
+        "en": "A sentence with a condition starts with the condition, then gives the result."
+      },
+      "explain": {
+        "fr": "On lit : Si tu venais, nous jouerions au ballon.",
+        "en": "We read: Si tu venais, nous jouerions au ballon."
+      },
+      "tags": [
+        "verbs",
+        "conditionnel",
+        "sentences"
+      ],
+      "retry_hint": {
+        "fr": "Commence par la condition, puis le résultat.",
+        "en": "Start with the condition, then the result."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "jouerions",
+            "en": "jouerions"
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "Si",
+            "en": "Si"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "au",
+            "en": "au"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "nous",
+            "en": "nous"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "venais,",
+            "en": "venais,"
+          }
+        },
+        {
+          "id": "i6",
+          "text": {
+            "fr": "ballon",
+            "en": "ballon"
+          }
+        },
+        {
+          "id": "i7",
+          "text": {
+            "fr": "tu",
+            "en": "tu"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i2",
+          "i7",
+          "i5",
+          "i4",
+          "i1",
+          "i3",
+          "i6"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.conjugaison.606",
+      "quest": "francais.conjugaison",
+      "skill": "ARI-SEN-B05",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un enfant écrit une phrase longue avec beaucoup de mots entre le sujet et le verbe.",
+        "en": "A child writes a long sentence with many words between the subject and the verb."
+      },
+      "prompt": {
+        "fr": "Complète : « Les enfants de la voisine qui habite près du parc ___ toujours en retard. »",
+        "en": "Complete: « Les enfants de la voisine qui habite près du parc ___ toujours en retard. »"
+      },
+      "hint": {
+        "fr": "Trouve le vrai sujet : qui est toujours en retard ?",
+        "en": "Find the real subject: who is always late?"
+      },
+      "explain": {
+        "fr": "Le sujet est « les enfants », au pluriel : le verbe s’écrit « arrivent ».",
+        "en": "The subject is « les enfants », plural: the verb is written « arrivent »."
+      },
+      "tags": [
+        "verbs",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Ne te laisse pas guider par le mot juste avant le verbe.",
+        "en": "Do not be guided by the word right before the verb."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "arrive",
+            "en": "arrive"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "arrives",
+            "en": "arrives"
+          },
+          "misconception": "mis_fr_number"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "arrivent",
+            "en": "arrivent"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lexique.601",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un atelier de mots étudie les familles de mots.",
+        "en": "A word workshop studies word families."
+      },
+      "prompt": {
+        "fr": "Quel mot appartient à la famille du mot « terre » ?",
+        "en": "Which word belongs to the family of the word « terre »?"
+      },
+      "hint": {
+        "fr": "Les mots d’une même famille partagent le même radical et la même idée.",
+        "en": "Words of a same family share the same root and the same idea."
+      },
+      "explain": {
+        "fr": "« Atterrir » veut dire se poser sur la terre. « Terrible » n’a aucun rapport avec la terre.",
+        "en": "« Atterrir » means to land on the ground. « Terrible » has nothing to do with earth."
+      },
+      "tags": [
+        "vocabulary",
+        "word-family"
+      ],
+      "retry_hint": {
+        "fr": "Un mot ressemble parfois à un autre sans avoir le même sens.",
+        "en": "A word sometimes looks like another without the same meaning."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "terrible",
+            "en": "terrible"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "tirer",
+            "en": "tirer"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "atterrir",
+            "en": "atterrir"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lexique.602",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Un chevalier affronte un dragon dans un récit.",
+        "en": "A knight faces a dragon in a story."
+      },
+      "prompt": {
+        "fr": "Quel mot est un synonyme de « courageux » ?",
+        "en": "Which word is a synonym of « courageux »?"
+      },
+      "hint": {
+        "fr": "Un synonyme a presque le même sens. Attention à ne pas choisir un contraire.",
+        "en": "A synonym has almost the same meaning. Be careful not to choose an opposite."
+      },
+      "explain": {
+        "fr": "« Vaillant » veut dire courageux. « Peureux » est le contraire.",
+        "en": "« Vaillant » means brave. « Peureux » is the opposite."
+      },
+      "tags": [
+        "vocabulary",
+        "synonyms"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot pourrait remplacer « courageux » dans la phrase ?",
+        "en": "Which word could replace « courageux » in the sentence?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "peureux",
+            "en": "fearful"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "prudent",
+            "en": "careful"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "vaillant",
+            "en": "brave"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lexique.603",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 4,
+      "story": {
+        "fr": "Les expressions imagées rendent un texte vivant.",
+        "en": "Colorful expressions bring a text to life."
+      },
+      "prompt": {
+        "fr": "Que veut dire « avoir le cœur sur la main » ?",
+        "en": "What does « avoir le cœur sur la main » mean?"
+      },
+      "hint": {
+        "fr": "Le sens n’est pas celui des mots pris un par un.",
+        "en": "The meaning is not that of the words taken one by one."
+      },
+      "explain": {
+        "fr": "Cette expression veut dire être généreux, toujours prêt à donner.",
+        "en": "This expression means to be generous, always ready to give."
+      },
+      "tags": [
+        "vocabulary",
+        "expressions"
+      ],
+      "retry_hint": {
+        "fr": "Que fait une personne qui a le cœur sur la main ?",
+        "en": "What does a person with a heart on the hand do?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "être malade",
+            "en": "to be ill"
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "avoir mal à la main",
+            "en": "to have a sore hand"
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "être généreux",
+            "en": "to be generous"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.lexique.604",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un orage arrive et la météo prévient tout le monde.",
+        "en": "A storm is coming and the weather forecast warns everybody."
+      },
+      "prompt": {
+        "fr": "Choisis le bon mot : « Un orage ___ approche : il va éclater d’une minute à l’autre. »",
+        "en": "Pick the right word: « Un orage ___ approche : il va éclater d’une minute à l’autre. »"
+      },
+      "hint": {
+        "fr": "Ces deux mots se ressemblent mais n’ont pas le même sens. Pense à ce qui va arriver dans un instant.",
+        "en": "These two words look alike but do not mean the same. Think of what will happen in a moment."
+      },
+      "explain": {
+        "fr": "« Imminent » veut dire qui va arriver très bientôt. « Éminent » veut dire très important.",
+        "en": "« Imminent » means about to happen very soon. « Éminent » means very important."
+      },
+      "tags": [
+        "vocabulary",
+        "paronyms"
+      ],
+      "retry_hint": {
+        "fr": "Lequel parle de ce qui va se produire très vite ?",
+        "en": "Which one talks about what will happen very soon?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "éminent",
+            "en": "éminent"
+          },
+          "misconception": "mis_fr_meaning"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "imminent",
+            "en": "imminent"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "immanent",
+            "en": "immanent"
+          },
+          "misconception": "mis_fr_meaning"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.lexique.605",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "match",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Trois expressions imagées cherchent leur sens.",
+        "en": "Three colorful expressions look for their meaning."
+      },
+      "prompt": {
+        "fr": "Relie chaque expression à son sens.",
+        "en": "Match each expression to its meaning."
+      },
+      "hint": {
+        "fr": "Imagine la scène de chaque expression, puis cherche ce qu’elle raconte vraiment.",
+        "en": "Picture each expression, then find what it really tells."
+      },
+      "explain": {
+        "fr": "« Tomber des nues » veut dire être très surpris. « Passer du coq à l’âne » change de sujet. « Poser un lapin » veut dire ne pas venir.",
+        "en": "« Tomber des nues » means to be very surprised. « Passer du coq à l’âne » changes the subject. « Poser un lapin » means not to show up."
+      },
+      "tags": [
+        "vocabulary",
+        "expressions"
+      ],
+      "retry_hint": {
+        "fr": "Commence par l’expression que tu connais le mieux.",
+        "en": "Start with the expression you know best."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": {
+              "fr": "Tomber des nues",
+              "en": "Tomber des nues"
+            }
+          },
+          {
+            "id": "l2",
+            "text": {
+              "fr": "Passer du coq à l’âne",
+              "en": "Passer du coq à l’âne"
+            }
+          },
+          {
+            "id": "l3",
+            "text": {
+              "fr": "Poser un lapin",
+              "en": "Poser un lapin"
+            }
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": {
+              "fr": "Changer de sujet sans transition",
+              "en": "Change the subject without a link"
+            }
+          },
+          {
+            "id": "r2",
+            "text": {
+              "fr": "Ne pas venir à un rendez-vous",
+              "en": "Not to come to an appointment"
+            }
+          },
+          {
+            "id": "r3",
+            "text": {
+              "fr": "Être très surpris",
+              "en": "To be very surprised"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "kind": "match",
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ],
+        "misconception": "mis_match"
+      }
+    },
+    {
+      "id": "francais.lexique.606",
+      "quest": "francais.lexique",
+      "skill": "ARI-SEN-B06",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un jeu de mots cherche un mot construit avec deux morceaux ajoutés.",
+        "en": "A word game looks for a word built with two added pieces."
+      },
+      "prompt": {
+        "fr": "Quel mot est formé d’un préfixe et d’un suffixe autour du radical « raison » ?",
+        "en": "Which word is built from a prefix and a suffix around the root « raison »?"
+      },
+      "hint": {
+        "fr": "Cherche un morceau avant le radical et un morceau après.",
+        "en": "Look for a piece before the root and a piece after it."
+      },
+      "explain": {
+        "fr": "« Déraisonnable » = dé + raison + able : un préfixe, un radical et un suffixe.",
+        "en": "« Déraisonnable » = dé + raison + able: a prefix, a root and a suffix."
+      },
+      "tags": [
+        "vocabulary",
+        "prefix-suffix"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot a un début et une fin ajoutés ?",
+        "en": "Which word has a start and an end added?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "raisonner",
+            "en": "raisonner"
+          },
+          "misconception": "mis_fr_word_parts"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "déraisonnable",
+            "en": "déraisonnable"
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "raisonnement",
+            "en": "raisonnement"
+          },
+          "misconception": "mis_fr_word_parts"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.inference.601",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Lina referme son livre et jette un coup d’œil à l’horloge. Il est déjà minuit. Elle éteint sa lampe avec un grand sourire, même si le réveil sonnera tôt demain.",
+        "en": "Lina closes her book and glances at the clock. It is already midnight. She turns off her lamp with a big smile, even though the alarm will ring early tomorrow."
+      },
+      "prompt": {
+        "fr": "Que peut-on déduire de Lina ?",
+        "en": "What can we infer about Lina?"
+      },
+      "hint": {
+        "fr": "Regarde son sourire et ce qu’elle faisait avant de dormir.",
+        "en": "Look at her smile and what she was doing before sleeping."
+      },
+      "explain": {
+        "fr": "Elle sourit malgré l’heure tardive : elle a passé un bon moment avec son livre.",
+        "en": "She smiles despite the late hour: she had a good time with her book."
+      },
+      "tags": [
+        "reading",
+        "inference"
+      ],
+      "retry_hint": {
+        "fr": "Que montre le sourire de Lina ?",
+        "en": "What does Lina’s smile show?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Elle déteste lire.",
+            "en": "She hates reading."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Elle a passé un bon moment à lire.",
+            "en": "She enjoyed her reading time."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Elle est fâchée d’être en retard.",
+            "en": "She is angry about being late."
+          },
+          "misconception": "mis_fr_inference"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.inference.602",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Chaque jour, une famille jette des dizaines d’objets. Beaucoup pourraient servir encore : un pot devient vase, une caisse devient étagère. Réparer et réutiliser protège la planète.",
+        "en": "Every day, a family throws away dozens of objects. Many could still be used: a jar becomes a vase, a crate becomes a shelf. Repairing and reusing protects the planet."
+      },
+      "prompt": {
+        "fr": "Quelle phrase résume le mieux le texte ?",
+        "en": "Which sentence sums up the text best?"
+      },
+      "hint": {
+        "fr": "Un bon résumé garde l’idée de tout le texte, pas un seul exemple.",
+        "en": "A good summary keeps the idea of the whole text, not a single example."
+      },
+      "explain": {
+        "fr": "Le texte explique que réutiliser les objets est un bon geste pour la planète.",
+        "en": "The text explains that reusing objects is a good action for the planet."
+      },
+      "tags": [
+        "reading",
+        "main-idea",
+        "summary"
+      ],
+      "retry_hint": {
+        "fr": "Quelle phrase vaut pour tous les exemples ?",
+        "en": "Which sentence fits all the examples?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Les familles jettent trop de pots.",
+            "en": "Families throw away too many jars."
+          },
+          "misconception": "mis_fr_main_idea"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Réutiliser les objets est un bon geste pour la planète.",
+            "en": "Reusing objects is a good action for the planet."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il faut acheter des étagères.",
+            "en": "We must buy shelves."
+          },
+          "misconception": "mis_fr_main_idea"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "b"
+      }
+    },
+    {
+      "id": "francais.inference.603",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Le vent hurlait contre les vitres et la maison tremblait comme une feuille.",
+        "en": "The wind howled against the windows and the house trembled like a leaf."
+      },
+      "prompt": {
+        "fr": "Que fait l’auteur en écrivant « la maison tremblait comme une feuille » ?",
+        "en": "What does the author do by writing « la maison tremblait comme une feuille »?"
+      },
+      "hint": {
+        "fr": "Le mot « comme » relie deux choses qui n’ont rien en commun, sauf un point.",
+        "en": "The word « comme » links two things that have nothing in common, except one point."
+      },
+      "explain": {
+        "fr": "L’auteur compare la maison à une feuille pour montrer qu’elle tremble fort : c’est une comparaison.",
+        "en": "The author compares the house to a leaf to show it shakes hard: it is a comparison."
+      },
+      "tags": [
+        "reading",
+        "figures-of-speech"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot de la phrase sert à comparer ?",
+        "en": "Which word in the sentence is used to compare?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "une question",
+            "en": "a question"
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "un dialogue",
+            "en": "a dialogue"
+          },
+          "misconception": "mis_fr_figurative"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "une comparaison",
+            "en": "a comparison"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "c"
+      }
+    },
+    {
+      "id": "francais.inference.604",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "truefalse",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Un élève corrige une dictée difficile.",
+        "en": "A student corrects a hard dictation."
+      },
+      "prompt": {
+        "fr": "Il lit : « Les lettres qu’ils ont écrit hier sont arrivées. » Cette phrase est-elle bien orthographiée ?",
+        "en": "He reads: « Les lettres qu’ils ont écrit hier sont arrivées. » Is this sentence spelled correctly?"
+      },
+      "hint": {
+        "fr": "Cherche le complément d’objet direct : est-il placé avant le verbe ?",
+        "en": "Look for the direct object: is it placed before the verb?"
+      },
+      "explain": {
+        "fr": "Le complément « que » remplace « les lettres », féminin pluriel, placé avant le verbe : il faut écrire « écrites ».",
+        "en": "The word « que » stands for « les lettres », feminine plural, placed before the verb: we must write « écrites »."
+      },
+      "tags": [
+        "past-participle",
+        "agreement"
+      ],
+      "retry_hint": {
+        "fr": "Quel mot « que » remplace-t-il ?",
+        "en": "Which word does « que » stand for?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "answer": {
+        "kind": "truefalse",
+        "value": false,
+        "misconception": "mis_fr_participle"
+      }
+    },
+    {
+      "id": "francais.inference.605",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "order",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "Une phrase du soir attend ses mots.",
+        "en": "An evening sentence waits for its words."
+      },
+      "prompt": {
+        "fr": "Remets les mots dans l’ordre pour faire une phrase.",
+        "en": "Put the words in order to make a sentence."
+      },
+      "hint": {
+        "fr": "Les majuscules et les virgules te disent où la phrase commence et où elle se coupe.",
+        "en": "Capital letters and commas tell you where the sentence starts and where it breaks."
+      },
+      "explain": {
+        "fr": "On lit : Dès que la nuit tombe, les étoiles apparaissent.",
+        "en": "We read: Dès que la nuit tombe, les étoiles apparaissent."
+      },
+      "tags": [
+        "sentences",
+        "punctuation"
+      ],
+      "retry_hint": {
+        "fr": "Trouve le mot qui commence et le mot qui finit la première partie.",
+        "en": "Find the word that starts and the word that ends the first part."
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "items": [
+        {
+          "id": "i1",
+          "text": {
+            "fr": "apparaissent.",
+            "en": "apparaissent."
+          }
+        },
+        {
+          "id": "i2",
+          "text": {
+            "fr": "étoiles",
+            "en": "étoiles"
+          }
+        },
+        {
+          "id": "i3",
+          "text": {
+            "fr": "Dès",
+            "en": "Dès"
+          }
+        },
+        {
+          "id": "i4",
+          "text": {
+            "fr": "les",
+            "en": "les"
+          }
+        },
+        {
+          "id": "i5",
+          "text": {
+            "fr": "tombe,",
+            "en": "tombe,"
+          }
+        },
+        {
+          "id": "i6",
+          "text": {
+            "fr": "la",
+            "en": "la"
+          }
+        },
+        {
+          "id": "i7",
+          "text": {
+            "fr": "que",
+            "en": "que"
+          }
+        },
+        {
+          "id": "i8",
+          "text": {
+            "fr": "nuit",
+            "en": "nuit"
+          }
+        }
+      ],
+      "answer": {
+        "kind": "order",
+        "sequence": [
+          "i3",
+          "i7",
+          "i6",
+          "i8",
+          "i5",
+          "i4",
+          "i2",
+          "i1"
+        ],
+        "misconception": "mis_order"
+      }
+    },
+    {
+      "id": "francais.inference.606",
+      "quest": "francais.inference",
+      "skill": "ARI-SEN-A13",
+      "type": "choice",
+      "grade": 6,
+      "difficulty": 5,
+      "story": {
+        "fr": "« Quel but incroyable ! Il est trop fort, ce gars ! », lance Ali en regardant son ami marquer.",
+        "en": "« What an incredible goal! He is so good, that guy! », shouts Ali as he watches his friend score."
+      },
+      "prompt": {
+        "fr": "Que ressent Ali ?",
+        "en": "What does Ali feel?"
+      },
+      "hint": {
+        "fr": "Regarde les mots qu’il crie et ce que fait son ami.",
+        "en": "Look at the words he shouts and what his friend does."
+      },
+      "explain": {
+        "fr": "Ali crie des mots de compliment après le but : il admire son ami.",
+        "en": "Ali shouts words of praise after the goal: he admires his friend."
+      },
+      "tags": [
+        "reading",
+        "inference",
+        "feelings"
+      ],
+      "retry_hint": {
+        "fr": "Les mots d’Ali sont-ils gentils ou méchants ?",
+        "en": "Are Ali’s words kind or unkind?"
+      },
+      "status": "published",
+      "author": "numerix-francais",
+      "version": 1,
+      "choices": [
+        {
+          "id": "a",
+          "text": {
+            "fr": "Il admire son ami.",
+            "en": "He admires his friend."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "fr": "Il se moque de son ami.",
+            "en": "He makes fun of his friend."
+          },
+          "misconception": "mis_fr_inference"
+        },
+        {
+          "id": "c",
+          "text": {
+            "fr": "Il est fâché contre son ami.",
+            "en": "He is angry with his friend."
+          },
+          "misconception": "mis_fr_inference"
+        }
+      ],
+      "answer": {
+        "kind": "choice",
+        "correct": "a"
+      }
     }
   ]
 }

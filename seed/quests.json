@@ -2193,6 +2193,188 @@
       "grade_min": 3,
       "grade_max": 4,
       "target_count": 6
+    },
+    {
+      "id": "francais.participe",
+      "world": "francais",
+      "ord": 9,
+      "skill": "ARI-SEN-B07",
+      "name": {
+        "fr": "Les participes passés",
+        "en": "The past participles"
+      },
+      "goal": {
+        "fr": "Accorder le participe passé avec être et avoir",
+        "en": "Agree the past participle with être and avoir"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "francais.temps",
+      "world": "francais",
+      "ord": 10,
+      "skill": "ARI-SEN-B10",
+      "name": {
+        "fr": "Le voyage des temps",
+        "en": "The journey of tenses"
+      },
+      "goal": {
+        "fr": "Reconnaître l’imparfait, le passé composé, le futur et le conditionnel",
+        "en": "Recognize the imparfait, passé composé, future and conditional"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        3,
+        4
+      ],
+      "requires": "francais.participe"
+    },
+    {
+      "id": "francais.sens",
+      "world": "francais",
+      "ord": 11,
+      "skill": "ARI-OPE-C02a",
+      "name": {
+        "fr": "L’atelier du sens",
+        "en": "The meaning workshop"
+      },
+      "goal": {
+        "fr": "Préfixes, suffixes, homophones et sens figuré",
+        "en": "Prefixes, suffixes, homophones and figurative meaning"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "francais.temps"
+    },
+    {
+      "id": "francais.lecture",
+      "world": "francais",
+      "ord": 12,
+      "skill": "ARI-OPE-C03a",
+      "name": {
+        "fr": "Le carnet de lecture",
+        "en": "The reading notebook"
+      },
+      "goal": {
+        "fr": "Comprendre un texte : indices et idée principale",
+        "en": "Understand a text: clues and main idea"
+      },
+      "grade_min": 5,
+      "grade_max": 5,
+      "target_count": 6,
+      "grade": 5,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "francais.sens"
+    },
+    {
+      "id": "francais.grammaire",
+      "world": "francais",
+      "ord": 13,
+      "skill": "ARI-SEN-C04",
+      "name": {
+        "fr": "La phrase en pièces",
+        "en": "The sentence in pieces"
+      },
+      "goal": {
+        "fr": "Trouver les compléments, les propositions et la nature des mots",
+        "en": "Find complements, clauses and word classes"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "francais.conjugaison",
+      "world": "francais",
+      "ord": 14,
+      "skill": "ARI-SEN-B05",
+      "name": {
+        "fr": "Le laboratoire des verbes",
+        "en": "The verb laboratory"
+      },
+      "goal": {
+        "fr": "Impératif, plus-que-parfait, subjonctif, passé simple et conditionnel",
+        "en": "Imperative, plus-que-parfait, subjunctive, passé simple and conditional"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        3,
+        5
+      ],
+      "requires": "francais.grammaire"
+    },
+    {
+      "id": "francais.lexique",
+      "world": "francais",
+      "ord": 15,
+      "skill": "ARI-SEN-B06",
+      "name": {
+        "fr": "Le grand lexique",
+        "en": "The great lexicon"
+      },
+      "goal": {
+        "fr": "Familles de mots, synonymes, expressions et paronymes",
+        "en": "Word families, synonyms, expressions and paronyms"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        4,
+        5
+      ],
+      "requires": "francais.conjugaison"
+    },
+    {
+      "id": "francais.inference",
+      "world": "francais",
+      "ord": 16,
+      "skill": "ARI-SEN-A13",
+      "name": {
+        "fr": "Le détective des textes",
+        "en": "The text detective"
+      },
+      "goal": {
+        "fr": "Lire entre les lignes, résumer et accorder avec soin",
+        "en": "Read between the lines, summarize and agree with care"
+      },
+      "grade_min": 6,
+      "grade_max": 6,
+      "target_count": 6,
+      "grade": 6,
+      "band": [
+        5,
+        5
+      ],
+      "requires": "francais.lexique"
     }
   ]
 }
