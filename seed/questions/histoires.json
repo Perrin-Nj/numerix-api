@@ -3419,7 +3419,7 @@
       "difficulty": 2,
       "style": "context",
       "story": {
-        "fr": "Une tisserande du Ghana prépare une bande de kenté de 6 m.",
+        "fr": "Un tisserand du Ghana prépare une bande de kenté de 6 m.",
         "en": "A weaver in Ghana prepares a strip of kente cloth that is 6 m long."
       },
       "prompt": {
@@ -3699,11 +3699,11 @@
       "difficulty": 3,
       "style": "context",
       "story": {
-        "fr": "La tisserande coupe 3 morceaux de 15 cm chacun.",
+        "fr": "Le tisserand coupe 3 morceaux de 15 cm chacun.",
         "en": "The weaver cuts 3 pieces of 15 cm each."
       },
       "prompt": {
-        "fr": "Quelle longueur coupe-t-elle en tout, en mm ?",
+        "fr": "Quelle longueur coupe-t-il en tout, en mm ?",
         "en": "How much does she cut in all, in mm?"
       },
       "answer": {
@@ -4219,8 +4219,8 @@
         "en": "A necklace has 9 beads of the same size. Kofi takes 1."
       },
       "prompt": {
-        "fr": "Laquelle de ces fractions est proche de 0 ?",
-        "en": "Which of these fractions is close to 0?"
+        "fr": "Kofi prend peu de perles. Quelle fraction des perles prend-il ?",
+        "en": "Kofi takes only a few beads. What fraction of the beads does he take?"
       },
       "choices": [
         {
@@ -4260,8 +4260,8 @@
         "correct": "b"
       },
       "hint": {
-        "fr": "Une petite part d’un grand tout est près de 0.",
-        "en": "A small part of a big whole is near 0."
+        "fr": "Il prend 1 perle sur 9 : une petite part du tout.",
+        "en": "He takes 1 bead out of 9: a small part of the whole."
       },
       "explain": {
         "fr": "1/9 est une très petite part du tout : c’est proche de 0.",
@@ -4285,8 +4285,8 @@
       "difficulty": 4,
       "style": "context",
       "story": {
-        "fr": "Un marché a 6 stands. Tous les stands de fruits sont ouverts.",
-        "en": "A market has 6 stands. All the fruit stands are open."
+        "fr": "Un marché a 6 stands. Tous les stands sont ouverts.",
+        "en": "A market has 6 stands. All the stands are open."
       },
       "prompt": {
         "fr": "Quelle fraction montre que tous les stands sont ouverts ?",
@@ -4831,8 +4831,8 @@
       "difficulty": 3,
       "style": "context",
       "story": {
-        "fr": "Un champ de mil du Mali est un rectangle de 12 m sur 8 m.",
-        "en": "A millet field in Mali is a rectangle 12 m by 8 m."
+        "fr": "Un champ de mil du Mali est un rectangle de 25 m sur 12 m.",
+        "en": "A millet field in Mali is a rectangle 25 m by 12 m."
       },
       "prompt": {
         "fr": "Quelle est son aire, en m² ?",
@@ -4840,12 +4840,12 @@
       },
       "answer": {
         "kind": "numeric",
-        "value": 96,
-        "calc": "12*8"
+        "value": 300,
+        "calc": "25*12"
       },
       "common_errors": [
         {
-          "value": 40,
+          "value": 74,
           "misconception": "mis_perimeter_area",
           "feedback": {
             "fr": "Tu as calculé le tour. On cherche l’aire.",
@@ -4853,8 +4853,8 @@
           }
         },
         {
-          "value": 20,
-          "misconception": "mis_add_instead_of_subtract",
+          "value": 37,
+          "misconception": "mis_add_instead_of_multiply",
           "feedback": {
             "fr": "Pour l’aire, on multiplie les deux côtés.",
             "en": "For area, multiply the two sides."
@@ -4862,12 +4862,12 @@
         }
       ],
       "hint": {
-        "fr": "Combien de rangées de 12 carrés d’un mètre ?",
-        "en": "How many rows of 12 one-metre squares?"
+        "fr": "Pense à 12 rangées de 25 carrés d’un mètre.",
+        "en": "Think of 12 rows of 25 one-metre squares."
       },
       "explain": {
-        "fr": "Aire = 12 × 8 = 96 m².",
-        "en": "Area = 12 × 8 = 96 m²."
+        "fr": "Aire = 25 × 12 = 300 m².",
+        "en": "Area = 25 × 12 = 300 m²."
       },
       "tags": [
         "area",
@@ -4887,8 +4887,8 @@
       "difficulty": 3,
       "style": "context",
       "story": {
-        "fr": "Un carré de kenté mesure 9 dm de côté.",
-        "en": "A square of kente cloth has sides of 9 dm."
+        "fr": "Un carré de kenté mesure 15 dm de côté.",
+        "en": "A square of kente cloth has sides of 15 dm."
       },
       "prompt": {
         "fr": "Quelle est son aire, en dm² ?",
@@ -4896,12 +4896,12 @@
       },
       "answer": {
         "kind": "numeric",
-        "value": 81,
-        "calc": "9*9"
+        "value": 225,
+        "calc": "15*15"
       },
       "common_errors": [
         {
-          "value": 36,
+          "value": 60,
           "misconception": "mis_perimeter_area",
           "feedback": {
             "fr": "Tu as calculé le tour. On cherche l’aire.",
@@ -4909,7 +4909,7 @@
           }
         },
         {
-          "value": 18,
+          "value": 30,
           "misconception": "mis_add_instead_of_multiply",
           "feedback": {
             "fr": "Pour l’aire, multiplie au lieu d’additionner.",
@@ -4922,8 +4922,8 @@
         "en": "A square has four equal sides. Multiply two sides."
       },
       "explain": {
-        "fr": "Aire = 9 × 9 = 81 dm².",
-        "en": "Area = 9 × 9 = 81 dm²."
+        "fr": "Aire = 15 × 15 = 225 dm².",
+        "en": "Area = 15 × 15 = 225 dm²."
       },
       "tags": [
         "area",
@@ -5184,7 +5184,7 @@
           "value": 120,
           "misconception": "mis_wrong_operation",
           "feedback": {
-            "fr": "Un terme manquant d’un produit se trouve en divisant.",
+            "fr": "Un facteur manquant d’un produit se trouve en divisant.",
             "en": "A missing factor is found by dividing."
           }
         },
@@ -5240,7 +5240,7 @@
           "value": 425,
           "misconception": "mis_wrong_operation",
           "feedback": {
-            "fr": "Un terme manquant d’un produit se trouve en divisant.",
+            "fr": "Un facteur manquant d’un produit se trouve en divisant.",
             "en": "A missing factor is found by dividing."
           }
         },
@@ -5352,7 +5352,7 @@
           "value": 84,
           "misconception": "mis_wrong_operation",
           "feedback": {
-            "fr": "Un terme manquant d’un produit se trouve en divisant.",
+            "fr": "Un facteur manquant d’un produit se trouve en divisant.",
             "en": "A missing factor is found by dividing."
           }
         },
@@ -5408,7 +5408,7 @@
           "value": 368,
           "misconception": "mis_wrong_operation",
           "feedback": {
-            "fr": "Un terme manquant d’un produit se trouve en divisant.",
+            "fr": "Un facteur manquant d’un produit se trouve en divisant.",
             "en": "A missing factor is found by dividing."
           }
         },
@@ -5858,14 +5858,6 @@
           "feedback": {
             "fr": "Chaque couleur va avec chaque motif : on multiplie.",
             "en": "Each colour goes with each pattern: we multiply."
-          }
-        },
-        {
-          "value": 1,
-          "misconception": "mis_partial_result",
-          "feedback": {
-            "fr": "Écris tous les choix possibles un par un.",
-            "en": "List all the possible choices one by one."
           }
         }
       ],
