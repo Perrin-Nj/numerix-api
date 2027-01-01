@@ -12,6 +12,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/Perrin-Nj/numerix-api/internal/access"
 	"github.com/Perrin-Nj/numerix-api/internal/httpapi"
 	"github.com/google/uuid"
 )
@@ -78,21 +79,36 @@ func effective(s subRow, now time.Time) subJSON {
 		out.Method = m
 	}
 	out.MarkedByAdmin, _ = s.Extra["marked_by_admin"].(bool)
+	parse := func(v string) *time.Time {
+		if t, err := time.Parse(time.RFC3339, v); err == nil {
+			return &t
+		}
+		return nil
+	}
+	in := access.Sub{Status: s.Status, TrialEnds: parse(s.TrialEnds), PeriodEnd: parse(s.PeriodEnd)}
+	var fa freeAccess
+	if raw, ok := s.Extra["free_access"]; ok {
+		bb, _ := json.Marshal(raw)
+		if json.Unmarshal(bb, &fa) == nil {
+			in.FreeAccess = true
+			if fa.Until != nil { // a bad date counts as ended, never as open ended
+				if in.FreeUntil = parse(*fa.Until); in.FreeUntil == nil {
+					in.FreeUntil = &time.Time{}
+				}
+			}
+		}
+	}
+	r := access.Effective(in, now)
+	out.Status, out.CanPlay = r.Status, r.CanPlay
+	if s.ID == "" {
+		out.Status = "expired"
+	}
 	end := ""
 	switch s.Status {
 	case "trial":
 		end, out.TrialEndsAt = s.TrialEnds, s.TrialEnds
-		if out.CanPlay = after(end, now); !out.CanPlay {
-			out.Status = "expired"
-		}
-	case "active":
+	case "active", "canceled":
 		end, out.RenewsAt = s.PeriodEnd, s.PeriodEnd
-		if out.CanPlay = end == "" || after(end, now); !out.CanPlay {
-			out.Status = "expired"
-		}
-	case "canceled":
-		end, out.RenewsAt = s.PeriodEnd, s.PeriodEnd
-		out.CanPlay = after(end, now)
 	case "unpaid":
 		out.RenewsAt = s.PeriodEnd
 	}
@@ -100,15 +116,8 @@ func effective(s subRow, now time.Time) subJSON {
 		d := int((t.Sub(now) + day - 1) / day) // ceil, like the mock
 		out.DaysLeft = &d
 	}
-	if raw, ok := s.Extra["free_access"]; ok { // an admin grant opens play until it ends
-		b, _ := json.Marshal(raw)
-		var fa freeAccess
-		if json.Unmarshal(b, &fa) == nil {
-			out.FreeAccess = &fa
-			if fa.Until == nil || after(*fa.Until, now) {
-				out.CanPlay = true
-			}
-		}
+	if in.FreeAccess {
+		out.FreeAccess = &fa // the admin sees the grant next to the real status
 	}
 	return out
 }

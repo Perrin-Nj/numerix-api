@@ -34,7 +34,7 @@ func (s *Server) plAutoNotes(ctx context.Context, parentID, locale string) error
 	if err != nil {
 		return err
 	}
-	v := plView(sub, time.Now())
+	v := plView(sub, s.plNow())
 	kind, key := "", ""
 	switch {
 	case v.Status == "unpaid" || v.Status == "expired":

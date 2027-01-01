@@ -18,6 +18,7 @@ import (
 	"github.com/google/uuid"
 
 	"github.com/Perrin-Nj/numerix-api/api"
+	"github.com/Perrin-Nj/numerix-api/internal/access"
 	"github.com/Perrin-Nj/numerix-api/internal/appconfig"
 	"github.com/Perrin-Nj/numerix-api/internal/httpapi"
 )
@@ -181,36 +182,28 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 	return sub, nil
 }
 
-// plView computes the effective status, can_play and days_left (guide 8.2, same rules as the mock's subView).
+// plNow is the one clock of the billing rules (tests replace it through the game state).
+func (s *Server) plNow() time.Time { return s.game().now() }
+
+// plAccess maps the stored row to the shared access rule input.
+func (sub plSub) access() access.Sub {
+	return access.Sub{Status: sub.Status, TrialEnds: plNullTime(sub.TrialEnds), PeriodEnd: plNullTime(sub.RenewsAt),
+		FreeAccess: sub.FreeAccess, FreeUntil: sub.FreeUntil}
+}
+
+// plView computes the effective status, can_play and days_left (guide 8.2) through access.Effective.
 func plView(sub plSub, now time.Time) api.SubscriptionView {
 	trialEnd, renews := plNullTime(sub.TrialEnds), plNullTime(sub.RenewsAt)
-	status, can := sub.Status, false
-	var end *time.Time
-	switch sub.Status {
-	case "trial":
-		end = trialEnd
-		can = end != nil && end.After(now)
-		if !can {
-			status = "expired"
-		}
-	case "active":
-		end = renews
-		can = end == nil || end.After(now)
-		if !can {
-			status = "expired"
-		}
-	case "canceled":
-		end = renews
-		can = end != nil && end.After(now)
-	}
-	if sub.FreeAccess && (sub.FreeUntil == nil || sub.FreeUntil.After(now)) { // an admin grant opens play until it ends
-		can, end = true, sub.FreeUntil
+	r := access.Effective(sub.access(), now)
+	status, end := r.Status, r.End
+	if r.FreeOn { // an admin grant opens play until it ends
+		end = sub.FreeUntil
 		if status == "expired" || status == "unpaid" {
 			status = "active"
 		}
 	}
 	v := api.SubscriptionView{
-		Status: api.SubscriptionViewStatus(status), Plan: api.SubscriptionViewPlan(sub.PlanID), CanPlay: can,
+		Status: api.SubscriptionViewStatus(status), Plan: api.SubscriptionViewPlan(sub.PlanID), CanPlay: r.CanPlay,
 		TrialEndsAt: trialEnd, RenewsAt: renews,
 	}
 	if end != nil {
@@ -229,7 +222,7 @@ func plView(sub plSub, now time.Time) api.SubscriptionView {
 // the other real states, with one neutral end date (`access_until`). can_play is the real answer.
 func plPublicView(sub plSub, now time.Time) api.SubscriptionView {
 	v := plView(sub, now)
-	freeOn := sub.FreeAccess && (sub.FreeUntil == nil || sub.FreeUntil.After(now))
+	freeOn := access.Effective(sub.access(), now).FreeOn
 	switch {
 	case freeOn:
 		v.AccessUntil = sub.FreeUntil
@@ -255,7 +248,7 @@ func (s *Server) GetSubscription(ctx context.Context, _ api.GetSubscriptionReque
 	if err != nil {
 		return nil, err
 	}
-	return api.GetSubscription200JSONResponse(plPublicView(sub, time.Now())), nil
+	return api.GetSubscription200JSONResponse(plPublicView(sub, s.plNow())), nil
 }
 
 // CheckoutSubscription starts a paid plan through the payment provider (BE-24).
@@ -320,7 +313,7 @@ func (s *Server) CheckoutSubscription(ctx context.Context, req api.CheckoutSubsc
 	if err != nil {
 		return nil, err
 	}
-	v := plPublicView(sub, time.Now())
+	v := plPublicView(sub, s.plNow())
 	out := api.CheckoutResult{
 		CanPlay: v.CanPlay, MarkedByAdmin: v.MarkedByAdmin, Method: v.Method, AccessUntil: v.AccessUntil,
 		Plan: api.CheckoutResultPlan(v.Plan), RenewsAt: v.RenewsAt, Status: api.CheckoutResultStatus(v.Status),
@@ -341,7 +334,7 @@ func (s *Server) CancelSubscription(ctx context.Context, _ api.CancelSubscriptio
 	if err != nil {
 		return nil, err
 	}
-	now := time.Now()
+	now := s.plNow()
 	switch plView(sub, now).Status {
 	case "canceled":
 		return api.CancelSubscription200JSONResponse(plPublicView(sub, now)), nil // already canceled: same answer
