@@ -4309,8 +4309,7 @@
       "version": 1,
       "answer": {
         "kind": "truefalse",
-        "value": true,
-        "misconception": "mis_fr_participle"
+        "value": true
       }
     },
     {
@@ -4846,8 +4845,8 @@
         "en": "Emma helps her class sort sentences."
       },
       "prompt": {
-        "fr": "Elle dit : « Je mangerais une pizza » est écrit au futur simple. A-t-elle raison ?",
-        "en": "She says: « Je mangerais une pizza » is written in the simple future. Is she right?"
+        "fr": "Emma dit que « Je mangerais une pizza » est au futur simple. A-t-elle raison ?",
+        "en": "Emma says « Je mangerais une pizza » is in the simple future. Is she right?"
       },
       "hint": {
         "fr": "Compare la terminaison avec celle de « je mangerai ».",
@@ -5074,8 +5073,8 @@
       "grade": 5,
       "difficulty": 3,
       "story": {
-        "fr": "Un mot minuscule cache deux façons de l’écrire.",
-        "en": "A tiny word hides two ways to write it."
+        "fr": "Un mot de deux lettres s’écrit de deux façons.",
+        "en": "A two-letter word is written in two ways."
       },
       "prompt": {
         "fr": "Choisis le bon mot : « Ma sœur ___ mon frère jouent au jardin. »",
@@ -5138,8 +5137,8 @@
       "grade": 5,
       "difficulty": 3,
       "story": {
-        "fr": "Au spectacle, le nom d’un métier a perdu sa fin.",
-        "en": "At the show, the name of a job lost its ending."
+        "fr": "Au spectacle, on parle d’un métier.",
+        "en": "At the show, people talk about a job."
       },
       "prompt": {
         "fr": "Le suffixe « -eur » nomme souvent une personne qui fait une action. Quel mot désigne celui qui danse ?",
@@ -5663,8 +5662,8 @@
       "grade": 5,
       "difficulty": 5,
       "story": {
-        "fr": "Karim a attendu le bus vingt minutes. Quand il est enfin arrivé, le bus a passé sans s’arrêter. Karim a soupiré, puis il a commencé à marcher vers l’école.",
-        "en": "Karim waited for the bus for twenty minutes. When it finally came, the bus drove past without stopping. Karim sighed, then started walking to school."
+        "fr": "Karim a attendu le bus vingt minutes. Quand le bus est enfin arrivé, il est passé sans s’arrêter. Karim a soupiré, puis il a commencé à marcher vers l’école.",
+        "en": "Karim waited for the bus for twenty minutes. When the bus finally came, it drove past without stopping. Karim sighed, then started walking to school."
       },
       "prompt": {
         "fr": "Pourquoi Karim soupire-t-il ?",
@@ -5736,8 +5735,8 @@
         "en": "Put Nina’s actions in the order they happen."
       },
       "hint": {
-        "fr": "Attention : l’ordre du texte n’est pas toujours l’ordre des actions.",
-        "en": "Careful: the order of the text is not always the order of the actions."
+        "fr": "Relis le mot « d’abord ».",
+        "en": "Reread the word « d’abord »."
       },
       "explain": {
         "fr": "Nina a d’abord rangé ses livres, puis fermé la fenêtre, pris son sac et enfin éteint la lumière.",
@@ -6055,8 +6054,8 @@
         "word-class"
       ],
       "retry_hint": {
-        "fr": "Peut-on mettre « très » au pluriel ?",
-        "en": "Can « très » be made plural?"
+        "fr": "Essaie d’accorder « très » : change-t-il ?",
+        "en": "Try agreeing « très »: does it change?"
       },
       "status": "published",
       "author": "numerix-francais",
@@ -6294,8 +6293,8 @@
         {
           "id": "a",
           "text": {
-            "fr": "a",
-            "en": "a"
+            "fr": "aurait",
+            "en": "aurait"
           },
           "misconception": "mis_fr_tense"
         },
@@ -6820,8 +6819,8 @@
         "en": "Pick the right word: « Un orage ___ approche : il va éclater d’une minute à l’autre. »"
       },
       "hint": {
-        "fr": "Ces deux mots se ressemblent mais n’ont pas le même sens. Pense à ce qui va arriver dans un instant.",
-        "en": "These two words look alike but do not mean the same. Think of what will happen in a moment."
+        "fr": "Ces mots se ressemblent mais n’ont pas le même sens. Pense à ce qui va arriver dans un instant.",
+        "en": "These words look alike but do not mean the same. Think of what will happen in a moment."
       },
       "explain": {
         "fr": "« Imminent » veut dire qui va arriver très bientôt. « Éminent » veut dire très important.",
@@ -6857,8 +6856,8 @@
         {
           "id": "c",
           "text": {
-            "fr": "immanent",
-            "en": "immanent"
+            "fr": "prochain",
+            "en": "next"
           },
           "misconception": "mis_fr_meaning"
         }
