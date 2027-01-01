@@ -3752,7 +3752,7 @@
       "skill": "ARI-OPE-A07a",
       "type": "numeric",
       "grade": 5,
-      "difficulty": 2,
+      "difficulty": 3,
       "style": "context",
       "story": {
         "fr": "Le marché de Bamako reçoit 4 camions. Chaque camion porte 120 sacs de mil.",
@@ -4088,7 +4088,7 @@
       "skill": "ARI-SEN-B07",
       "type": "choice",
       "grade": 5,
-      "difficulty": 3,
+      "difficulty": 4,
       "style": "context",
       "story": {
         "fr": "Une calebasse est partagée en 8 parts égales. Aya en mange 5.",
@@ -4150,7 +4150,7 @@
       "skill": "ARI-SEN-B07",
       "type": "choice",
       "grade": 5,
-      "difficulty": 3,
+      "difficulty": 4,
       "style": "context",
       "story": {
         "fr": "Un champ est divisé en 10 parts égales. On sème du mil sur 5 parts.",
@@ -4492,7 +4492,7 @@
       "skill": "ARI-OPE-C03a",
       "type": "numeric",
       "grade": 5,
-      "difficulty": 3,
+      "difficulty": 4,
       "style": "context",
       "story": {
         "fr": "Une vendeuse du Ghana pèse 2,5 kg de mangues et 1,4 kg d’ananas.",
