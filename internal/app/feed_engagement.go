@@ -384,6 +384,9 @@ func (s *Server) GetCollection(ctx context.Context, req api.GetCollectionRequest
 	return api.GetCollection200JSONResponse{Items: cards}, nil
 }
 
+// homeRecentCards caps Home.recent_cards server-side so the landing screen stays short.
+const homeRecentCards = 4
+
 // GetHome answers GET /children/{childId}/home: everything the landing screen needs in one request.
 func (s *Server) GetHome(ctx context.Context, req api.GetHomeRequestObject) (api.GetHomeResponseObject, error) {
 	p, err := plCaller(ctx)
@@ -403,7 +406,7 @@ func (s *Server) GetHome(ctx context.Context, req api.GetHomeRequestObject) (api
 	if err != nil {
 		return nil, s.plInternalErr(ctx, "load sessions", err)
 	}
-	cards, err := s.feedCards(ctx, c, en, nil, 5)
+	cards, err := s.feedCards(ctx, c, en, nil, homeRecentCards)
 	if err != nil {
 		return nil, s.plInternalErr(ctx, "load cards", err)
 	}

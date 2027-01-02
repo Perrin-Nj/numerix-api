@@ -112,6 +112,12 @@ func gameLang(accept *string, childLocale string) string {
 // gameChild resolves the caller and loads the child they may act on (parent: own child; child: itself).
 // requirePlay also enforces the play rules: active consent, parent not blocked, subscription allows play.
 func (s *Server) gameChild(ctx context.Context, childID string, requirePlay bool) (plChild, auth.Principal, error) {
+	return s.gameChildMid(ctx, childID, requirePlay, false)
+}
+
+// gameChildMid is gameChild; midChapter lets a chapter that already has a beat finish even if the subscription ended
+// (consent, block and maintenance still hold). Only a new chapter is refused with 402.
+func (s *Server) gameChildMid(ctx context.Context, childID string, requirePlay, midChapter bool) (plChild, auth.Principal, error) {
 	p, err := plCaller(ctx)
 	if err != nil {
 		return plChild{}, p, err
@@ -124,7 +130,7 @@ func (s *Server) gameChild(ctx context.Context, childID string, requirePlay bool
 		if !c.Consented {
 			return c, p, httpapi.NewError(http.StatusForbidden, "consent_missing", "A parent must give consent before this child can play.")
 		}
-		if err := s.gamePlayAllowed(ctx, c.ParentID); err != nil {
+		if err := s.gamePlayGate(ctx, c.ParentID, midChapter); err != nil {
 			return c, p, err
 		}
 	}
@@ -134,6 +140,11 @@ func (s *Server) gameChild(ctx context.Context, childID string, requirePlay bool
 // gamePlayAllowed refuses a blocked parent (403) and an inactive subscription unless the platform policy
 // is "allow" (402). The start gate is can_play OR unpaid_policy allow (contract SubscriptionView).
 func (s *Server) gamePlayAllowed(ctx context.Context, parentID string) error {
+	return s.gamePlayGate(ctx, parentID, false)
+}
+
+// gamePlayGate is gamePlayAllowed; midChapter skips only the subscription check (never maintenance or block).
+func (s *Server) gamePlayGate(ctx context.Context, parentID string, midChapter bool) error {
 	if m := appconfig.Get[appconfig.Maintenance](ctx, s.Cfg, appconfig.NSMaintenance); m.Enabled && m.BlockPlay {
 		return httpapi.NewError(http.StatusServiceUnavailable, "maintenance", m.Message.EN) // the admin closed play for maintenance
 	}
@@ -144,11 +155,14 @@ func (s *Server) gamePlayAllowed(ctx context.Context, parentID string) error {
 	if blocked.Valid && blocked.String != "" {
 		return httpapi.NewError(http.StatusForbidden, "account_blocked", "This account is blocked.")
 	}
+	if midChapter {
+		return nil
+	}
 	sub, err := s.plLoadSub(ctx, parentID)
 	if err != nil {
 		return err
 	}
-	if plView(sub, s.game().now()).CanPlay || s.plConfig(ctx).UnpaidPolicy == "allow" {
+	if plView(sub, s.plNow()).CanPlay || s.plConfig(ctx).UnpaidPolicy == "allow" {
 		return nil
 	}
 	return httpapi.NewError(http.StatusPaymentRequired, "subscription_inactive", "Your family's subscription is paused.")
@@ -156,14 +170,16 @@ func (s *Server) gamePlayAllowed(ctx context.Context, parentID string) error {
 
 // sessData is the JSON kept in sessions.json. The feed module reads $.kind from it.
 type sessData struct {
-	Kind     string `json:"kind"`
-	Skill    string `json:"skill_id"`
-	Seed     uint32 `json:"seed"`
-	Length   int    `json:"length"`
-	TitleIdx int    `json:"title_idx"`
-	Reason   string `json:"reason"`
-	Lang     string `json:"lang"`           // language of the story title stored on the card
-	Idem     string `json:"idem,omitempty"` // Idempotency-Key of the start request (a retry returns the same session)
+	Kind     string   `json:"kind"`
+	Skill    string   `json:"skill_id"`
+	Seed     uint32   `json:"seed"`
+	Length   int      `json:"length"`
+	TitleIdx int      `json:"title_idx"`
+	Reason   string   `json:"reason"`
+	Lang     string   `json:"lang"`               // language of the story title stored on the card
+	Idem     string   `json:"idem,omitempty"`     // Idempotency-Key of the start request (a retry returns the same session)
+	Placed   []string `json:"placed,omitempty"`   // quests opened as done by level when the child entered the grade (spec 004)
+	QuestID  string   `json:"quest_id,omitempty"` // quest of a track world (spec 004); absent for every other session
 	// Variants are the client's recent scene ids (last maxVariantHistory), kept so a reload keeps the no-repeat rule.
 	Variants []string `json:"variants,omitempty"`
 }

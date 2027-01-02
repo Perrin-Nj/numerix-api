@@ -84,8 +84,20 @@ func (s *Server) StartSession(ctx context.Context, req api.StartSessionRequestOb
 	if err != nil {
 		return nil, err
 	}
-	skill, reason := "", "choisie"
-	if req.Body.SkillId != nil {
+	skill, reason, questID := "", "choisie", ""
+	var placedIDs []string
+	if qt, on := s.trackOn(ctx, world); on { // quest track (spec 004): a quest decides the skill, unlock and band
+		tq, placed, terr := s.chooseQuest(ctx, c.ID, world, s.childGrade(ctx, c), *req.Body, prof, qt, now)
+		if terr != nil {
+			return nil, terr
+		}
+		if tq != nil {
+			skill, questID, placedIDs = tq.Skill, tq.ID, placed
+		}
+	}
+	if questID != "" {
+		// the quest is chosen and unlocked above
+	} else if req.Body.SkillId != nil {
 		sk, gerr := g.graph.Get(*req.Body.SkillId)
 		if gerr != nil || !g.graph.PlayableFor(world, sk.ID, s.childGrade(ctx, c)) { // also refuses a chapter this grade has too few questions for
 			return nil, httpapi.Validation(plField("skill_id", "unknown or not available yet"))
@@ -109,7 +121,7 @@ func (s *Server) StartSession(ctx context.Context, req api.StartSessionRequestOb
 		skill, reason = sel.SkillID, sel.Reason
 	}
 	seed := uint32(g.seed())
-	data := sessData{Kind: string(req.Body.Kind), Skill: skill, Seed: seed, Length: chapterLength, TitleIdx: narrator.TitleIndex(seed), Reason: reason, Lang: lang, Idem: idem}
+	data := sessData{Kind: string(req.Body.Kind), Skill: skill, Seed: seed, Length: chapterLength, TitleIdx: narrator.TitleIndex(seed), Reason: reason, Lang: lang, Idem: idem, QuestID: questID, Placed: placedIDs}
 	raw, _ := json.Marshal(data)
 	id := newID()
 	err = s.Store.WithWriteTx(ctx, func(tx *sql.Tx) error {
@@ -409,7 +421,11 @@ func (s *Server) NextBeat(ctx context.Context, req api.NextBeatRequestObject) (a
 	if err != nil {
 		return nil, err
 	}
-	if _, _, err := s.gameChild(ctx, r.ChildID, true); err != nil { // consent and subscription still hold
+	var started int // a chapter that already has a beat always finishes, even when the subscription ends meanwhile
+	if err := s.Store.R.QueryRowContext(ctx, `SELECT COUNT(*) FROM beats WHERE session_id = ?`, r.ID).Scan(&started); err != nil {
+		return nil, s.plInternalErr(ctx, "count beats", err)
+	}
+	if _, _, err := s.gameChildMid(ctx, r.ChildID, true, started > 0); err != nil { // consent and block still hold
 		return nil, err
 	}
 	lang := gameLang(req.Params.AcceptLanguage, c.Locale)
@@ -444,7 +460,12 @@ func (s *Server) NextBeat(ctx context.Context, req api.NextBeatRequestObject) (a
 		}
 		var last string
 		_ = tx.QueryRowContext(ctx, `SELECT COALESCE(json_extract(json,'$.shape'),'') FROM beats WHERE session_id = ? ORDER BY idx DESC LIMIT 1`, r.ID).Scan(&last)
-		qid, shape, e := s.pickQuestion(ctx, tx, r.ID, r.ChildID, r.World, r.Data.Skill, s.childGrade(ctx, c), last)
+		var qid, shape string
+		if r.Data.QuestID != "" { // a quest session serves only its own band
+			qid, shape, e = s.pickInBand(ctx, tx, r.ID, r.ChildID, r.World, r.Data.QuestID, last)
+		} else {
+			qid, shape, e = s.pickQuestion(ctx, tx, r.ID, r.ChildID, r.World, r.Data.Skill, s.childGrade(ctx, c), last)
+		}
 		if e != nil {
 			return e
 		}
@@ -495,13 +516,16 @@ func paramsHash(skill, statement string) string {
 func (s *Server) pickQuestion(ctx context.Context, tx *sql.Tx, sessionID, childID, world, skill string, grade int, avoidShape string) (id, shape string, err error) {
 	now := plTS(s.game().now())
 	var curated bool
-	if sceneOnlyWorld(s.plConfig(ctx), world) { // only approved scene questions; ok is false when the world has none, then it plays as before
+	if sceneOnlyWorld(s.plConfig(ctx), world) { // only approved scene questions, never a plain one
 		var reserved bool
 		if id, shape, reserved, curated, err = s.pickSceneOnly(ctx, tx, sessionID, childID, world, skill, grade, avoidShape); err != nil {
 			return "", "", err
 		}
 		if reserved {
 			return id, shape, nil
+		}
+		if !curated { // no approved scene question for this child: a locked chapter (409), not a fall-through to plain questions
+			return "", "", plConflict("no_question_available", "No question is available for this chapter yet.")
 		}
 	}
 	if !curated {
@@ -531,7 +555,7 @@ func (s *Server) pickQuestion(ctx context.Context, tx *sql.Tx, sessionID, childI
 // bankOnlyWorlds are the worlds whose questions all come from the written bank (each has its own diagram and reaction).
 // When a child has seen every bank question of a skill there, an old one is served again; a generated question,
 // which has no matching diagram or reaction, is only the last resort.
-var bankOnlyWorlds = []string{"echecs", "medecine", "espace"}
+var bankOnlyWorlds = []string{"echecs", "medecine", "espace", "histoires", "english", "francais"}
 
 // reserveBank serves again the least recently seen bank question of this skill in this world (ok false when the child has seen none).
 func (s *Server) reserveBank(ctx context.Context, tx *sql.Tx, sessionID string, grade int, childID, world, skill, avoidShape, now string) (id, shape string, ok bool, err error) {
@@ -596,8 +620,8 @@ func (s *Server) pickGenerated(ctx context.Context, tx *sql.Tx, sessionID string
 	case errors.Is(gerr, engine.ErrNoFreshProblem), errors.Is(gerr, engine.ErrNotImplemented):
 		// 3. everything seen, or no generator for this skill: re-serve the oldest question of this world, preferring another shape
 		err = tx.QueryRowContext(ctx, `SELECT q.id, q.shape FROM questions q JOIN child_questions cq ON cq.question_id = q.id
-			WHERE q.skill_id = ? AND cq.child_id = ? AND (q.origin = 'generated' OR q.bank_id IN (SELECT id FROM bank_questions WHERE world_id = ?))
-			ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 1`, skill, childID, world, avoidShape).Scan(&id, &shape)
+			WHERE q.skill_id = ? AND cq.child_id = ? AND (q.origin = 'generated' OR q.bank_id IN (SELECT id FROM bank_questions WHERE world_id = ? AND grade >= ?))
+			ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 1`, skill, childID, world, g.graph.GradeFloor(world, grade), avoidShape).Scan(&id, &shape)
 		if errors.Is(err, sql.ErrNoRows) {
 			return "", "", false, plConflict("no_question_available", "No question is available for this chapter yet.")
 		}
@@ -618,9 +642,9 @@ func (s *Server) pickGenerated(ctx context.Context, tx *sql.Tx, sessionID string
 func (s *Server) reserveBankGradeTrue(ctx context.Context, tx *sql.Tx, sessionID string, grade int, childID, world, skill, avoidShape, now string) (id, shape string, ok bool, err error) {
 	rows, err := tx.QueryContext(ctx, `SELECT q.id, q.shape, b.grade, COALESCE(json_extract(b.content_json, '$.style'), '')
 		FROM questions q JOIN child_questions cq ON cq.question_id = q.id JOIN bank_questions b ON b.id = q.bank_id
-		WHERE q.skill_id = ? AND cq.child_id = ? AND b.world_id = ? AND b.status = 'published' AND b.grade <= ?
+		WHERE q.skill_id = ? AND cq.child_id = ? AND b.world_id = ? AND b.status = 'published' AND b.grade <= ? AND b.grade >= ?
 		  AND q.id NOT IN (SELECT question_id FROM beats WHERE session_id = ?)
-		ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 60`, skill, childID, world, grade, sessionID, avoidShape)
+		ORDER BY (q.shape = ?), cq.served_at ASC LIMIT 60`, skill, childID, world, s.game().graph.EffectiveGrade(world, grade), s.game().graph.GradeFloor(world, grade), sessionID, avoidShape)
 	if err != nil {
 		return "", "", false, err
 	}

@@ -75,7 +75,7 @@ func (s *Server) CreateChild(ctx context.Context, req api.CreateChildRequestObje
 	if n := utf8.RuneCountInString(name); n < 1 || n > 30 {
 		bad = append(bad, plField("display_name", "1 to 30 characters"))
 	}
-	if b.Grade < 1 || b.Grade > 4 {
+	if b.Grade < 1 || b.Grade > 6 {
 		bad = append(bad, plField("grade", "1 to 4"))
 	}
 	if b.AvatarId == "" || len(b.AvatarId) > 40 {
@@ -170,7 +170,7 @@ func (s *Server) UpdateChild(ctx context.Context, req api.UpdateChildRequestObje
 			bad = append(bad, plField("display_name", "1 to 30 characters"))
 		}
 	}
-	if b.Grade != nil && (*b.Grade < 1 || *b.Grade > 4) {
+	if b.Grade != nil && (*b.Grade < 1 || *b.Grade > 6) {
 		bad = append(bad, plField("grade", "1 to 4"))
 	}
 	if b.AvatarId != nil && (*b.AvatarId == "" || len(*b.AvatarId) > 40) {

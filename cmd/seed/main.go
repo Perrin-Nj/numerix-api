@@ -41,8 +41,8 @@ func main() {
 
 // options are the parsed command line flags.
 type options struct {
-	db, seedDir, backupDir, rollback, actor, only, world, exclude            string
-	dryRun, validateOnly, noBackup, allowRetire, strict, asJSON, reportStyle bool
+	db, seedDir, backupDir, rollback, actor, only, world, exclude, trackWorlds string
+	dryRun, validateOnly, noBackup, allowRetire, strict, asJSON, reportStyle   bool
 }
 
 // run is the whole program; it returns the process exit code (0 ok, 1 failure, 2 bad usage).
@@ -57,6 +57,7 @@ func run(args []string, stdout, stderr io.Writer, getenv func(string) string) in
 	fs.StringVar(&o.actor, "actor", envOr(getenv, "USER", envOr(getenv, "USERNAME", "seed")), "who runs it (audit)")
 	fs.StringVar(&o.only, "only", "", "comma separated kinds to apply: worlds,quests,questions,assets")
 	fs.StringVar(&o.world, "world", "", "restrict questions to one world id")
+	fs.StringVar(&o.trackWorlds, "quest-track-worlds", "", "comma separated worlds listed in platform.quest_track.worlds: their track rules are errors, for other worlds warnings")
 	fs.StringVar(&o.exclude, "exclude", "", "comma separated question file stems to skip, for example _examples")
 	fs.BoolVar(&o.dryRun, "dry-run", false, "compute the changes on a copy of the database and write nothing")
 	fs.BoolVar(&o.validateOnly, "validate-only", false, "validate the seed files and stop (no database access)")
@@ -112,6 +113,7 @@ func execute(ctx context.Context, o options, stdout, stderr io.Writer, getenv fu
 		return fmt.Errorf("read seed files: %w", err)
 	}
 	files.StrictGradeQuota = o.strict
+	files.QuestTrackWorlds = splitList(o.trackWorlds)
 	if o.reportStyle {
 		return reportStyle(stdout, files)
 	}

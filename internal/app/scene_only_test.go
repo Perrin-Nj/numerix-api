@@ -80,6 +80,7 @@ func sceneFixture(t *testing.T, mutate func(*appconfig.Platform)) feedFixture {
 }
 
 func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}
@@ -102,6 +103,7 @@ func TestSceneOnlyWorldServesOnlyApprovedWithoutDeadEnds(t *testing.T) {
 }
 
 func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
+	t.Parallel()
 	if testing.Short() {
 		t.Skip("simulation")
 	}
@@ -115,6 +117,7 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 		{"empty list", func(p *appconfig.Platform) { p.ScenesEnabled = true; p.ScenesOnlyWorlds = []string{} }},
 	} {
 		t.Run(c.name, func(t *testing.T) {
+			t.Parallel()
 			f := sceneFixture(t, c.mut)
 			for _, world := range []string{"espace", "echecs"} {
 				r := playScenes(t, f, 3, world, 100)
@@ -126,35 +129,12 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 	}
 }
 
-// A listed world with no approved question keeps playing as before (a world outside the three released ones has none).
-func TestSceneOnlyListedWorldWithoutApprovedPlaysAsBefore(t *testing.T) {
-	if testing.Short() {
-		t.Skip("simulation")
-	}
-	f := sceneFixture(t, func(p *appconfig.Platform) {
-		p.ScenesEnabled = true
-		p.ScenesOnlyWorlds = []string{"nature"}
-		p.ReadyWorlds = []string{"echecs", "medecine", "espace", "nature"}
-		p.DefaultWorlds = []string{"echecs", "medecine", "espace", "nature"}
-	})
-	for grade := 1; grade <= 4; grade++ {
-		r := playScenes(t, f, grade, "nature", 40)
-		if r.beats < 40 || len(r.problems) > 0 {
-			t.Fatalf("nature grade %d: %d beats %v", grade, r.beats, r.problems)
-		}
-		if r.plain == 0 {
-			t.Fatalf("nature grade %d served only scene questions: it has no approved scene, the rule must not apply", grade)
-		}
-	}
-	for id := range approvedScenes {
-		if strings.HasPrefix(id, "nature.") {
-			t.Fatalf("nature id %s is approved", id)
-		}
-	}
-}
+// A listed world with no approved question is locked, never played with plain questions: see
+// TestSceneOnlyWorldWithoutApprovedNeverServesPlain (serve_grade56_test.go).
 
 // The approved medecine pool per grade (the 46 shipped 3D scenes): 12, 23, 2 and 9.
 func TestApprovedMedecinePoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'medecine' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -177,6 +157,7 @@ func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 
 // The approved chess pool per grade (the 44 reviewed 3D scenes): 14, 11, 12 and 7.
 func TestApprovedEchecsPoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'echecs' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -198,6 +179,7 @@ func TestApprovedEchecsPoolPerGrade(t *testing.T) {
 }
 
 func TestApprovedPoolPerGrade(t *testing.T) {
+	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
 	rows, err := f.s.Store.R.QueryContext(context.Background(), `SELECT id, grade FROM bank_questions WHERE world_id = 'espace' AND status = 'published' AND COALESCE(scene,'') <> ''`)
 	if err != nil {
@@ -217,5 +199,30 @@ func TestApprovedPoolPerGrade(t *testing.T) {
 	var _ content.Question
 	if per[1] == 0 || per[2] == 0 || per[3] == 0 || per[4] == 0 {
 		t.Fatalf("a grade has no approved scene question: %v", per)
+	}
+}
+
+// Fail closed: a grade 5 or 6 child of a scene-only world is served approved scene questions of the world's highest
+// year (4 today), never a crash, never a plain question, never a year above the bank.
+func TestSceneOnlyAboveGrade4ServesTopYear(t *testing.T) {
+	t.Parallel()
+	if testing.Short() {
+		t.Skip("simulation")
+	}
+	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
+	for _, world := range []string{"espace", "echecs", "medecine"} {
+		for _, grade := range []int{5, 6} {
+			r := playScenes(t, f, grade, world, 30)
+			if r.noQuestion+r.startFail > 0 || len(r.problems) > 0 || r.beats < 30 || r.plain > 0 {
+				t.Fatalf("%s grade %d: %d beats, plain=%d %v", world, grade, r.beats, r.plain, r.problems)
+			}
+			for id := range r.ids {
+				var g int
+				_ = f.s.Store.R.QueryRow(`SELECT grade FROM bank_questions WHERE id = ?`, id).Scan(&g)
+				if g > 4 {
+					t.Fatalf("%s grade %d child got a grade %d question", world, grade, g)
+				}
+			}
+		}
 	}
 }

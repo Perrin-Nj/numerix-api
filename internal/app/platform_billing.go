@@ -18,6 +18,7 @@ import (
 	"github.com/google/uuid"
 
 	"github.com/Perrin-Nj/numerix-api/api"
+	"github.com/Perrin-Nj/numerix-api/internal/access"
 	"github.com/Perrin-Nj/numerix-api/internal/appconfig"
 	"github.com/Perrin-Nj/numerix-api/internal/httpapi"
 )
@@ -32,6 +33,8 @@ type CheckoutRequest struct {
 	ParentID string
 	Plan     string // family_monthly or family_yearly
 	Method   string // card, interac, ...
+	// CustomerID is the provider's customer when we know it (reuse it, never create a second one).
+	CustomerID string
 }
 
 // CheckoutSession is the provider's answer: either the payment is already done (Activated) or the
@@ -156,7 +159,9 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 				Until *time.Time `json:"until"`
 			} `json:"free_access"`
 		}
-		_ = json.Unmarshal([]byte(raw), &j)
+		if json.Unmarshal([]byte(raw), &j) != nil { // a half read document (bad grant date) must never leave an open ended grant
+			j.FreeAccess = nil
+		}
 		sub.Method, sub.MarkedByAdmin = j.Method, j.MarkedByAdmin
 		if j.FreeAccess != nil {
 			sub.FreeAccess, sub.FreeUntil = true, j.FreeAccess.Until
@@ -165,7 +170,7 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 	}
 	sub, err := scan(s.Store.R.QueryRowContext(ctx, q, parentID))
 	if errors.Is(err, sql.ErrNoRows) {
-		end := plTS(time.Now().Add(time.Duration(s.plConfig(ctx).TrialDays) * plDay))
+		end := plTS(s.plNow().Add(time.Duration(s.plConfig(ctx).TrialDays) * plDay))
 		err = s.Store.WithWriteTx(ctx, func(tx *sql.Tx) error {
 			_, e := tx.ExecContext(ctx, `INSERT OR IGNORE INTO subscriptions (id, parent_id, plan_id, status, trial_ends_at) VALUES (?, ?, 'free', 'trial', ?)`,
 				uuid.NewString(), parentID, end)
@@ -181,36 +186,29 @@ func (s *Server) plLoadSub(ctx context.Context, parentID string) (plSub, error) 
 	return sub, nil
 }
 
-// plView computes the effective status, can_play and days_left (guide 8.2, same rules as the mock's subView).
+// plNow is the one clock of the billing rules (tests replace it through the game state).
+func (s *Server) plNow() time.Time { return s.game().now() }
+
+// plAccess maps the stored row to the shared access rule input.
+func (sub plSub) access() access.Sub {
+	return access.Sub{Status: sub.Status, TrialEnds: plNullTime(sub.TrialEnds), PeriodEnd: plNullTime(sub.RenewsAt),
+		FreeAccess: sub.FreeAccess, FreeUntil: sub.FreeUntil, OpenEnded: sub.MarkedByAdmin,
+		PeriodBad: sub.RenewsAt.Valid && sub.RenewsAt.String != "" && plNullTime(sub.RenewsAt) == nil}
+}
+
+// plView computes the effective status, can_play and days_left (guide 8.2) through access.Effective.
 func plView(sub plSub, now time.Time) api.SubscriptionView {
 	trialEnd, renews := plNullTime(sub.TrialEnds), plNullTime(sub.RenewsAt)
-	status, can := sub.Status, false
-	var end *time.Time
-	switch sub.Status {
-	case "trial":
-		end = trialEnd
-		can = end != nil && end.After(now)
-		if !can {
-			status = "expired"
-		}
-	case "active":
-		end = renews
-		can = end == nil || end.After(now)
-		if !can {
-			status = "expired"
-		}
-	case "canceled":
-		end = renews
-		can = end != nil && end.After(now)
-	}
-	if sub.FreeAccess && (sub.FreeUntil == nil || sub.FreeUntil.After(now)) { // an admin grant opens play until it ends
-		can, end = true, sub.FreeUntil
+	r := access.Effective(sub.access(), now)
+	status, end := r.Status, r.End
+	if r.FreeOn { // an admin grant opens play until it ends
+		end = sub.FreeUntil
 		if status == "expired" || status == "unpaid" {
 			status = "active"
 		}
 	}
 	v := api.SubscriptionView{
-		Status: api.SubscriptionViewStatus(status), Plan: api.SubscriptionViewPlan(sub.PlanID), CanPlay: can,
+		Status: api.SubscriptionViewStatus(status), Plan: api.SubscriptionViewPlan(sub.PlanID), CanPlay: r.CanPlay,
 		TrialEndsAt: trialEnd, RenewsAt: renews,
 	}
 	if end != nil {
@@ -229,7 +227,7 @@ func plView(sub plSub, now time.Time) api.SubscriptionView {
 // the other real states, with one neutral end date (`access_until`). can_play is the real answer.
 func plPublicView(sub plSub, now time.Time) api.SubscriptionView {
 	v := plView(sub, now)
-	freeOn := sub.FreeAccess && (sub.FreeUntil == nil || sub.FreeUntil.After(now))
+	freeOn := access.Effective(sub.access(), now).FreeOn
 	switch {
 	case freeOn:
 		v.AccessUntil = sub.FreeUntil
@@ -255,7 +253,7 @@ func (s *Server) GetSubscription(ctx context.Context, _ api.GetSubscriptionReque
 	if err != nil {
 		return nil, err
 	}
-	return api.GetSubscription200JSONResponse(plPublicView(sub, time.Now())), nil
+	return api.GetSubscription200JSONResponse(plPublicView(sub, s.plNow())), nil
 }
 
 // CheckoutSubscription starts a paid plan through the payment provider (BE-24).
@@ -291,9 +289,21 @@ func (s *Server) CheckoutSubscription(ctx context.Context, req api.CheckoutSubsc
 	if prov == nil {
 		return nil, httpapi.NewError(http.StatusServiceUnavailable, "service_unavailable", "Payments are not available yet.")
 	}
-	sess, err := prov.Checkout(ctx, CheckoutRequest{ParentID: p.ParentID, Plan: string(req.Body.Plan), Method: string(req.Body.Method)})
+	cur, err := s.plLoadSub(ctx, p.ParentID)
+	if err != nil {
+		return nil, err
+	}
+	if cur.Status == "active" && cur.ProviderRef.Valid && plView(cur, s.plNow()).CanPlay { // already paying: no second subscription
+		return nil, plConflict("already_subscribed", "This family already has an active subscription.")
+	}
+	var cust sql.NullString
+	_ = s.Store.R.QueryRowContext(ctx, `SELECT stripe_customer_id FROM subscriptions WHERE parent_id = ?`, p.ParentID).Scan(&cust)
+	sess, err := prov.Checkout(ctx, CheckoutRequest{ParentID: p.ParentID, Plan: string(req.Body.Plan), Method: string(req.Body.Method), CustomerID: cust.String})
 	if err != nil {
 		return nil, s.plInternalErr(ctx, "payment provider checkout", err)
+	}
+	if sess.Activated && s.Config.IsProduction() { // only the dev provider activates at once; never in production
+		return nil, s.plInternalErr(ctx, "instant activation refused in production", errors.New("activated checkout in production"))
 	}
 	if sess.Activated { // instant provider: activate now. A hosted page leaves the subscription alone until the webhook.
 		now := time.Now()
@@ -320,7 +330,7 @@ func (s *Server) CheckoutSubscription(ctx context.Context, req api.CheckoutSubsc
 	if err != nil {
 		return nil, err
 	}
-	v := plPublicView(sub, time.Now())
+	v := plPublicView(sub, s.plNow())
 	out := api.CheckoutResult{
 		CanPlay: v.CanPlay, MarkedByAdmin: v.MarkedByAdmin, Method: v.Method, AccessUntil: v.AccessUntil,
 		Plan: api.CheckoutResultPlan(v.Plan), RenewsAt: v.RenewsAt, Status: api.CheckoutResultStatus(v.Status),
@@ -341,7 +351,7 @@ func (s *Server) CancelSubscription(ctx context.Context, _ api.CancelSubscriptio
 	if err != nil {
 		return nil, err
 	}
-	now := time.Now()
+	now := s.plNow()
 	switch plView(sub, now).Status {
 	case "canceled":
 		return api.CancelSubscription200JSONResponse(plPublicView(sub, now)), nil // already canceled: same answer

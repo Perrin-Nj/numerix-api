@@ -79,6 +79,13 @@ func (s *Server) syncBank(ctx context.Context) {
 		entries[i] = engine.BankEntry{World: c.World, Skill: c.Skill, Published: c.Published, ByGrade: c.ByGrade}
 	}
 	s.game().graph.SetBank(entries)
+	if ws, werr := s.Content.Worlds(ctx, s.Store.R); werr == nil { // worlds.grade_max caps a grade 5 or 6 child
+		wm := map[string]int{}
+		for _, w := range ws {
+			wm[w.ID] = w.GradeMax
+		}
+		s.game().graph.SetWorldGradeMax(wm)
+	}
 }
 
 // toAPIMedia converts the store's MediaRef to the generated type (same JSON shape).
@@ -217,6 +224,8 @@ func (s *Server) pickCurated(ctx context.Context, tx *sql.Tx, childID, world, sk
 	cfg := s.plConfig(ctx)
 	s.game().graph.SetGradeWindow(cfg.GradeWindow)
 	flagOn := cfg.GradeWindow
+	floor := s.game().graph.GradeFloor(world, grade) // grade 5 and 6 only: never below the year before the effective grade
+	grade = s.game().graph.EffectiveGrade(world, grade)
 	windowed := flagOn && s.game().graph.WindowFor(world, grade)
 	prof, err := s.profileFrom(ctx, tx, childID)
 	if err != nil {
@@ -240,7 +249,11 @@ func (s *Server) pickCurated(ctx context.Context, tx *sql.Tx, childID, world, sk
 		if !windowed {
 			lo = 0
 		}
-		for _, from := range []int{lo, 0} {
+		froms := []int{lo, 0}
+		if floor > 0 {
+			froms = []int{floor}
+		}
+		for _, from := range froms {
 			cands, e := s.Content.CandidatesWindow(ctx, tx, childID, world, skill, from, grade)
 			if e != nil {
 				return "", "", false, e
