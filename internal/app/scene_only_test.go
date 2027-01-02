@@ -132,7 +132,7 @@ func TestSceneOnlyOffOrNotListedIsUnchanged(t *testing.T) {
 // A listed world with no approved question is locked, never played with plain questions: see
 // TestSceneOnlyWorldWithoutApprovedNeverServesPlain (serve_grade56_test.go).
 
-// The approved medecine pool per grade (the 18 shipped 3D scenes): 8, 9, none at grade 3 and 1.
+// The approved medecine pool per grade (the 46 shipped 3D scenes): 12, 23, 2 and 9.
 func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 	t.Parallel()
 	f := sceneFixture(t, func(p *appconfig.Platform) { p.ScenesEnabled = true })
@@ -150,7 +150,7 @@ func TestApprovedMedecinePoolPerGrade(t *testing.T) {
 			per[g]++
 		}
 	}
-	if want := map[int]int{1: 8, 2: 9, 4: 1}; fmt.Sprint(per) != fmt.Sprint(want) {
+	if want := map[int]int{1: 12, 2: 23, 3: 2, 4: 9}; fmt.Sprint(per) != fmt.Sprint(want) {
 		t.Fatalf("approved medecine scene questions per grade = %v, want %v", per, want)
 	}
 }
